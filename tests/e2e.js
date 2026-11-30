@@ -17,7 +17,7 @@ const homePhoneCount = data.filter((p) => p.category === 'iphone' && p.featured)
 const homeMoreCount = data.filter((p) => (p.category === 'mac' || p.category === 'ipad') && p.featured).length;
 const priceOf = (id, condition) => data.find((p) => p.id === id).variants.find((v) => v.condition === condition).price;
 const ugx = (n) => 'UGX ' + n.toLocaleString('en-US');
-const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.xml': 'application/xml', '.txt': 'text/plain', '.json': 'application/json' };
+const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.xml': 'application/xml', '.txt': 'text/plain', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.jpg': 'image/jpeg', '.ico': 'image/x-icon' };
 
 const server = http.createServer((req, res) => {
   let p = decodeURIComponent(req.url.split('?')[0]);
@@ -83,7 +83,7 @@ function ok(cond, name, extra) {
       const heads = [...document.querySelectorAll('main h1, main h2, main h3, main h4')].filter((h) => !h.closest('[hidden]')).map((h) => +h.tagName[1]);
       let skip = false;
       heads.forEach((h, i) => { if (i && h - heads[i - 1] > 1) skip = i; });
-      const named = (e) => (e.getAttribute('aria-label') || e.textContent || '').trim();
+      const named = (e) => (e.getAttribute('aria-label') || e.textContent.trim() || e.querySelector('img[alt]')?.alt || '').trim();
       return {
         title: document.title,
         desc: document.querySelector('meta[name=description]')?.content,
@@ -455,6 +455,34 @@ function ok(cond, name, extra) {
   page = await open('/');
   ok(await page.locator('.model-links a').count() === repairs.iphones.length, 'homepage links every repair page');
   await page.context().close();
+
+  /* ── Branding: logos, icons and sharing images load ── */
+  for (const url of ['/', '/iphones-uganda.html', '/repairs/iphone-13-pro-max-repair.html', '/404.html']) {
+    for (const width of [320, 1280]) {
+      page = await open(url);
+      await page.setViewportSize({ width, height: 800 });
+      await page.evaluate(() => Promise.all([...document.querySelectorAll('img[src*="/brand/"]')].map((i) => { i.loading = 'eager'; return i.decode().catch(() => {}); })));
+      const state = await page.evaluate(async () => {
+        const logos = [...document.querySelectorAll('img[src*="/brand/"]')];
+        const links = [...document.querySelectorAll('link[rel="icon"], link[rel="apple-touch-icon"], link[rel="manifest"]')].map((l) => l.href);
+        const share = new URL(document.querySelector('meta[property="og:image"]').content).pathname;
+        const icons = (await (await fetch('/site.webmanifest')).json()).icons.map((i) => i.src);
+        const nav = document.querySelector('.nav-mark img').getBoundingClientRect();
+        const cart = [...document.querySelectorAll('#mainNav .cart-icon-btn')].map((e) => e.getBoundingClientRect()).filter((r) => r.width);
+        return { logos: logos.length, broken: logos.filter((i) => !i.naturalWidth).map((i) => i.src), files: [...links, share, ...icons], share, clear: cart.every((r) => r.left >= nav.right), ratio: nav.width / nav.height };
+      });
+      /* Requested outside the page: Chromium refuses an in-page fetch of /favicon.ico while routes are intercepted. */
+      state.bad = [];
+      for (const file of state.files) {
+        const response = await page.context().request.get(new URL(file, page.url()).href);
+        if (!response.ok() || !(await response.body()).length) state.bad.push(file);
+      }
+      ok(state.files.length >= 8 && state.logos >= 2 && !state.broken.length && !state.bad.length, `${url} ${width}px brand files load`, state);
+      ok(state.clear && Math.abs(state.ratio - 797 / 181) < 0.1, `${url} ${width}px header logo undistorted and clear of the cart`, state);
+      ok(state.share.endsWith(url.includes('repair') ? 'share-light.jpg' : 'og-dark.jpg'), `${url} sharing image`, state.share);
+      await page.context().close();
+    }
+  }
 
   /* ── Landing page cart ── */
   page = await open('/macbooks-uganda.html');

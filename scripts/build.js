@@ -67,7 +67,7 @@ function business() {
     name: site.name,
     url: site.url + '/',
     logo: site.url + '/logo.png',
-    image: site.url + '/assets/img/og-image.png',
+    image: site.url + '/assets/img/brand/og-dark.jpg',
     telephone: site.phoneE164,
     description: 'Independent shop in Kampala selling brand new and UK used Apple products, with buying, selling, swapping and repair services.',
     address: { '@type': 'PostalAddress', streetAddress: ['Kisa Maria', site.street].filter(Boolean).join(', '), addressLocality: 'Kampala', addressCountry: 'UG' },
@@ -275,7 +275,7 @@ ${P.head(site, notFound)}
 <body class="landing">
 ${P.shopOverlays(site)}
 ${P.top(site, false)}
-<main id="main"><div class="page-hero"><h1>Page not found</h1><p class="page-intro">That page does not exist. Browse our products or ask us on WhatsApp.</p>
+<main id="main"><div class="page-hero"><img class="notfound-logo" src="/assets/img/brand/logo-stacked.svg" alt="" width="220" height="164"><h1>Page not found</h1><p class="page-intro">That page does not exist. Browse our products or ask us on WhatsApp.</p>
 <div class="page-actions"><a class="btn-dark" href="/">Go to Homepage</a><a class="btn-ghost" href="/#catalog">Search Products</a></div></div></main>
 ${P.bottom(site)}
 </body>

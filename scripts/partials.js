@@ -29,7 +29,8 @@ function jsonLd(graph) {
 
 function head(site, page) {
   const url = site.url + page.path;
-  const image = site.url + '/assets/img/og-image.png';
+  /* Repair pages are shared with the light banner, everything else with the dark one. */
+  const image = site.url + '/assets/img/brand/' + (page.repair ? 'share-light.jpg' : 'og-dark.jpg');
   const lines = [
     '<meta charset="UTF-8">',
     '<meta name="viewport" content="width=device-width, initial-scale=1">',
@@ -51,14 +52,16 @@ function head(site, page) {
     `<meta property="og:image" content="${esc(image)}">`,
     '<meta property="og:image:width" content="1200">',
     '<meta property="og:image:height" content="630">',
-    `<meta property="og:image:alt" content="${esc(site.name)} - we sell, we buy, we fix. Kampala.">`,
+    `<meta property="og:image:alt" content="${esc(site.name)} logo with iPhones, a MacBook, AirPods and an Apple Watch">`,
     '<meta name="twitter:card" content="summary_large_image">',
     `<meta name="twitter:title" content="${esc(page.title)}">`,
     `<meta name="twitter:description" content="${esc(page.description)}">`,
     `<meta name="twitter:image" content="${esc(image)}">`,
     '<meta name="theme-color" content="#0a0a0a">',
-    '<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">',
-    '<link rel="apple-touch-icon" href="/logo.png">',
+    '<link rel="icon" href="/favicon.ico" sizes="48x48">',
+    '<link rel="icon" href="/assets/img/brand/favicon.svg" type="image/svg+xml">',
+    '<link rel="apple-touch-icon" href="/assets/img/brand/apple-touch-icon.png">',
+    '<link rel="manifest" href="/site.webmanifest">',
     '<link rel="preconnect" href="https://fonts.googleapis.com">',
     '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
     '<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;700&amp;family=Unbounded:wght@200;400;700;900&amp;display=swap" rel="stylesheet">',
@@ -80,7 +83,7 @@ function top(site, isHome) {
 <div class="slogan-bar" aria-hidden="true"><div class="slogan-bar-inner">${ticker}${ticker}</div></div>
 <header>
 <nav id="mainNav" aria-label="Main">
-  <a class="nav-mark" href="/">🍎 APPLE<span>STORE</span> · UG</a>
+  <a class="nav-mark" href="/"><img src="/assets/img/brand/logo-horizontal.svg" alt="Apple Store Uganda" width="176" height="40"></a>
   <div class="nav-right">
     <a href="/iphones-uganda.html"${open('page-iphone')}>iPhone</a>
     <a href="${h}#catalog">Catalog</a>
@@ -148,7 +151,7 @@ function bottom(site, opts) {
   const email = site.email ? `<br><a href="mailto:${esc(site.email)}">${esc(site.email)}</a>` : '';
   return `<footer>
   <nav class="footer-links" aria-label="Shop and repair pages"><ul>${pages}</ul></nav>
-  <div class="footer-brand">🍎 APPLE STORE <span>·</span> UGANDA - ${esc(site.location)}</div>
+  <div class="footer-brand"><img src="/assets/img/brand/logo-primary-white.svg" alt="Apple Store Uganda. Premium, innovative, trusted" width="300" height="69" loading="lazy"><span>${esc(site.location)}</span></div>
   <address class="footer-contact">Call or WhatsApp <a href="tel:${esc(site.phoneE164)}">${esc(site.phoneDisplay).replace(/ /g, '&nbsp;')}</a>${email}</address>
   <div class="footer-slogan">WE SELL <strong>·</strong> WE BUY <strong>·</strong> WE FIX</div>
   <div class="store-links">${related}</div>
