@@ -1,0 +1,20 @@
+{
+  "name": "Apple Store Uganda",
+  "url": "https://apple-store-uganda.vercel.app",
+  "phoneDisplay": "0756 922 058",
+  "phoneE164": "+256756922058",
+  "whatsapp": "256756922058",
+  "email": "",
+  "location": "Kisa Maria, Kampala, Uganda",
+  "street": "William Street",
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kisa+Maria+William+Street+Kampala+Uganda",
+  "googleSiteVerification": "MMtgqjg8LyjQGnbiL6awXiJKh3kJniG1yC9AWoKxS-w",
+  "gaMeasurementId": "",
+  "supabaseUrl": "",
+  "supabaseAnonKey": "",
+  "relatedStores": [
+    { "label": "Samsung Store", "url": "https://samsung-store-uganda.vercel.app/" },
+    { "label": "All Stores", "url": "https://tech-store-uganda.vercel.app/" }
+  ],
+  "lastUpdated": "2026-11-30"
+}
