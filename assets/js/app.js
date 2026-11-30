@@ -393,7 +393,7 @@
     var ok = !!(v && C.validPrice(v.price) && v.stock !== 'out_of_stock');
     return {
       id: line.id, condition: line.condition, qty: line.qty, available: ok,
-      name: p ? p.name + (p.storage ? ' ' + p.storage : '') : line.id,
+      name: p ? C.title(p) : line.id,
       emoji: p ? p.emoji : '❔',
       price: ok ? v.price : 0
     };

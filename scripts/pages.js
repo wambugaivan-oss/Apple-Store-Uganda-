@@ -9,11 +9,11 @@ module.exports = [
   {
     path: '/iphones-uganda.html',
     crumb: 'iPhones',
-    title: 'iPhones for Sale in Uganda | Apple Store Uganda',
-    description: 'Compare brand new and UK used iPhone models with listed prices in UGX. Ask about storage, colour and availability on WhatsApp. Kisa Maria, Kampala.',
+    title: 'iPhone Prices in Uganda | 18 Pro Max, 17, 16 & More',
+    description: 'iPhone prices in UGX: iPhone 18 Pro Max, 18 Pro, Duo, 17, 16, 15 and UK used models back to the iPhone 6s. WhatsApp to confirm. Kisa Maria, Kampala.',
     eyebrow: 'Shop · Kampala',
     h1: 'iPhones for sale in Uganda',
-    intro: 'Browse iPhone models from the iPhone 11 to the iPhone 16 Pro Max, listed with brand new and UK used prices where we have them. Tell us the model, storage and colour you want and we will confirm what is available.',
+    intro: 'Compare guide prices from the iPhone 6s and iPhone SE up to the iPhone 18 Pro Max and iPhone Duo, brand new and UK used where we have them. Tell us the model, storage and colour you want and we will confirm what is available.',
     image: ['/assets/img/smartphone-illustration.svg', 'Illustration of a smartphone'],
     wa: 'Hello Apple Store Uganda, I am looking for an iPhone. What is available?',
     lists: [list('models', 'iPhone models and listed prices', 'data-categories="iphone"')],
@@ -21,11 +21,13 @@ module.exports = [
     body: `
 <h2>How to choose an iPhone</h2>
 <h3>Start with the charging port</h3>
-<p>iPhone 15 and iPhone 16 models charge with USB-C. iPhone 14 and earlier, including the iPhone SE (3rd generation), use Lightning. If you already own cables or a car charger, this affects what else you will need to buy.</p>
+<p>The iPhone 15 and every newer model, including the iPhone Duo, charge with USB-C. The iPhone 14 and earlier, including every iPhone SE, use Lightning. If you already own cables or a car charger, this affects what else you will need to buy.</p>
 <h3>Pro or standard?</h3>
-<p>Pro models add features such as a telephoto camera, and from the iPhone 13 Pro onwards a smoother ProMotion display. Standard models cover everyday calls, photos, social media and mobile money apps at a lower price.</p>
+<p>Pro models add features such as a telephoto camera. The smoother ProMotion display came to Pro models with the iPhone 13 Pro, and to the iPhone 17 and iPhone Air in 2025. Standard models cover everyday calls, photos, social media and mobile money apps at a lower price.</p>
 <h3>Storage cannot be added later</h3>
 <p>iPhones have no memory card slot. If you record a lot of video or keep many WhatsApp files, ask for a larger storage option before you buy.</p>
+<h3>Is there an iPhone 18?</h3>
+<p>Apple announced the iPhone 18 Pro, iPhone 18 Pro Max and iPhone Duo in September 2026. A standard iPhone 18 had not been announced when this page was updated, so be careful with anyone offering one.</p>
 <h3>New or UK used</h3>
 <p>A brand new phone costs more and should arrive sealed. A <a href="/uk-used-iphones-uganda.html">UK used iPhone</a> can give you a higher model for the same money, but its condition and battery health vary from one handset to the next. See our <a href="/brand-new-iphones-uganda.html">brand new iPhone</a> page for what to check on a sealed box.</p>`,
     faq: [
@@ -103,16 +105,16 @@ module.exports = [
   {
     path: '/macbooks-uganda.html',
     crumb: 'MacBooks',
-    title: 'MacBooks in Uganda | MacBook Air & Pro Prices',
-    description: 'MacBook Air and MacBook Pro models with listed UGX prices, memory and storage, plus iMac and Mac mini. Enquire on WhatsApp. Kisa Maria, Kampala.',
+    title: 'MacBook Prices in Uganda | Neo, Air & Pro, iMac',
+    description: 'MacBook Neo, MacBook Air and MacBook Pro prices in UGX, plus iMac, Mac mini and Mac Studio. Enquire on WhatsApp. Kisa Maria, Kampala.',
     eyebrow: 'Mac · New & UK Used',
     h1: 'MacBooks for sale in Uganda',
-    intro: 'Compare MacBook Air and MacBook Pro configurations by chip, memory and storage. Desktop Macs are listed further down. Message us to confirm the exact configuration and condition.',
+    intro: 'Compare MacBook Neo, MacBook Air and MacBook Pro configurations by chip, memory and storage. Desktop Macs are listed further down. Message us to confirm the exact configuration and condition.',
     image: ['/assets/img/laptop-illustration.svg', 'Illustration of an open laptop'],
     wa: 'Hello Apple Store Uganda, I am looking for a MacBook. What is available?',
     lists: [
       list('macbooks', 'MacBook models and listed prices', 'data-categories="mac" data-groups="macbook-pro,macbook-air"'),
-      list('desktops', 'iMac and Mac mini', 'data-categories="mac" data-groups="imac"')
+      list('desktops', 'iMac, Mac mini and Mac Studio', 'data-categories="mac" data-groups="imac"')
     ],
     schemaCategories: ['mac'],
     body: `
@@ -156,14 +158,14 @@ module.exports = [
 <h3>Apple Pencil and keyboard</h3>
 <p>Pencils and keyboards only work with particular iPad generations. Tell us the exact iPad model before buying an accessory.</p>
 <h3>Connector</h3>
-<p>The iPad 9th generation uses Lightning. The 10th generation and the newer Air, mini and Pro models listed here use USB-C.</p>
+<p>The iPad 9th generation uses Lightning. The 10th generation, the A16 iPad and the newer Air, mini and Pro models listed here use USB-C.</p>
 <h2>Buying a used iPad</h2>
 <p>Confirm there is no Activation Lock or management profile, test the touchscreen edge to edge, check both cameras and speakers, and look for bending or screen marks.</p>`,
     faq: [
       ['Which iPad is suitable for a student?', 'The standard iPad covers notes, reading and video. Choose an Air or Pro if you draw often, edit video or want to keep it for many years.'],
       ['Can I add storage later?', 'No. iPads have fixed internal storage, although iCloud can hold copies of files.']
     ],
-    related: ['/macbooks-uganda.html', '/iphones-uganda.html', '/airpods-uganda.html']
+    related: ['/ipad-repair-uganda.html', '/macbooks-uganda.html', '/iphones-uganda.html', '/airpods-uganda.html']
   },
   {
     path: '/airpods-uganda.html',
@@ -196,7 +198,7 @@ module.exports = [
       ['Do AirPods work with Android phones?', 'They connect as ordinary Bluetooth earphones. Several features need an Apple device.'],
       ['Can one lost earbud be replaced?', 'Message us with the exact model and which side you need. A replacement must match your model.']
     ],
-    related: ['/iphones-uganda.html', '/apple-watch-uganda.html', '/ipads-uganda.html']
+    related: ['/iphones-uganda.html', '/apple-watch-uganda.html', '/ipads-uganda.html', '/iphone-repair-kampala.html']
   },
   {
     path: '/apple-watch-uganda.html',
@@ -224,32 +226,21 @@ module.exports = [
       ['Is the charger included with a used watch?', 'It depends on the unit. Ask what is in the package.'],
       ['Can I swim with it?', 'Water resistance differs by model and can weaken with age, damage or repair. Do not assume a used watch is still sealed.']
     ],
-    related: ['/iphones-uganda.html', '/airpods-uganda.html', '/uk-used-iphones-uganda.html']
+    related: ['/apple-watch-repair-uganda.html', '/iphones-uganda.html', '/airpods-uganda.html', '/uk-used-iphones-uganda.html']
   },
   {
     path: '/iphone-repair-kampala.html',
     crumb: 'iPhone Repair',
-    title: 'iPhone Repair in Kampala | Screen & Battery',
-    description: 'iPhone screen, battery, charging port, camera and water damage repair at Kisa Maria, Kampala. Estimates are confirmed after inspection.',
+    title: 'iPhone Screen & Battery Repair Prices, Kampala',
+    description: 'iPhone screen replacement and battery prices for iPhone 5 to 18 Pro Max, plus charging port, camera and water damage repair in Kampala. 0756 922 058.',
     eyebrow: 'Repairs · Kisa Maria, Kampala',
     h1: 'iPhone repair in Kampala',
-    intro: 'Cracked screen, weak battery, charging trouble or water damage? Send us your model and the fault. The prices below are starting estimates; the final quote follows an inspection of your phone.',
+    intro: 'Cracked screen, weak battery, quiet earpiece, charging trouble or water damage? Find your iPhone below, from the iPhone 5 to the iPhone 18 Pro Max. Prices are guides; the final quote follows an inspection of your phone.',
     image: ['/assets/img/phone-repair-illustration.svg', 'Illustration of a smartphone with repair tools'],
     wa: 'Hello Apple Store Uganda, I need an iPhone repair. My model and problem are:',
     repair: true,
     serviceType: 'iPhone repair',
     lists: [],
-    prices: [
-      ['Screen replacement', 'From UGX 120,000'],
-      ['Battery replacement', 'From UGX 80,000'],
-      ['Software repair', 'From UGX 50,000'],
-      ['Network unlock enquiry', 'From UGX 40,000'],
-      ['Charging port repair', 'From UGX 60,000'],
-      ['Camera repair', 'From UGX 90,000'],
-      ['Water damage', 'From UGX 100,000'],
-      ['Data recovery', 'From UGX 70,000'],
-      ['Back glass replacement', 'From UGX 80,000']
-    ],
     body: `
 <h2>Before you bring your iPhone</h2>
 <ol class="check-list">
@@ -258,6 +249,16 @@ module.exports = [
 <li><strong>Ask about Find My.</strong> Some service work requires it to be switched off by you.</li>
 <li><strong>Ask about the part.</strong> Find out whether it is original or aftermarket, what warranty it carries and whether the iPhone will show a parts notice afterwards.</li>
 </ol>
+<h2>Common iPhone faults we can quote for</h2>
+<ul>
+<li>Cracked screen, green lines, black display or touch not working</li>
+<li>Battery draining, swollen battery or sudden shutdowns</li>
+<li>Not charging, or a loose Lightning or USB-C port</li>
+<li>Low call volume (earpiece), no ringtone (loudspeaker) or a microphone fault</li>
+<li>Rear camera, front camera or cracked camera lens glass</li>
+<li>Face ID, Home button, power button, volume buttons, vibration and SIM tray</li>
+<li>Water damage, boot loops, data recovery and logic board faults</li>
+</ul>
 <h2>Water or liquid damage</h2>
 <p>Switch the phone off and do not charge it. Do not heat it or rely on rice, which does not remove residue inside. Bring it in as soon as you can. Recovery is not guaranteed, because corrosion may already have started.</p>
 <h2>How a repair request works</h2>
@@ -267,22 +268,21 @@ module.exports = [
       ['How long does a repair take?', 'It depends on the fault and whether the part is available. Ask for the expected time when you receive the quote.'],
       ['Can every network lock be removed?', 'No. Send the model and network it is locked to, and ask whether an unlock is possible before paying anything.']
     ],
-    related: ['/macbook-repair-uganda.html', '/uk-used-iphones-uganda.html', '/iphones-uganda.html']
+    related: ['/ipad-repair-uganda.html', '/apple-watch-repair-uganda.html', '/macbook-repair-uganda.html', '/uk-used-iphones-uganda.html', '/iphones-uganda.html']
   },
   {
     path: '/macbook-repair-uganda.html',
     crumb: 'MacBook Repair',
-    title: 'MacBook Repair in Uganda | Kampala Diagnosis',
-    description: 'MacBook not starting, damaged screen, battery or liquid spill? Request a repair at Kisa Maria, Kampala. Quotes are confirmed after inspection.',
+    title: 'MacBook Repair Prices in Uganda | Screen & Battery',
+    description: 'MacBook screen, battery, keyboard, trackpad and logic board repair prices in UGX. Kisa Maria, Kampala. Quotes confirmed after inspection.',
     eyebrow: 'Repairs · MacBook',
     h1: 'MacBook repair in Uganda',
-    intro: 'Tell us your MacBook model and what it is doing. MacBook repairs are listed from UGX 150,000 as a starting estimate, and the real cost is quoted only after the machine has been inspected.',
+    intro: 'Tell us your MacBook model and what it is doing. Diagnosis and repair start from UGX 150,000, the table below gives guide prices for common parts, and the final cost is quoted after the machine has been inspected.',
     image: ['/assets/img/laptop-repair-illustration.svg', 'Illustration of a laptop with repair tools'],
     wa: 'Hello Apple Store Uganda, I need a MacBook repair. My model and problem are:',
     repair: true,
     serviceType: 'MacBook repair',
     lists: [],
-    prices: [['MacBook diagnosis and repair', 'From UGX 150,000']],
     body: `
 <h2>Faults you can report</h2>
 <ul>
@@ -303,6 +303,64 @@ module.exports = [
       ['Can you recover files from a dead MacBook?', 'Sometimes, but not always. On newer Macs the storage is built into the main board, so a recent backup is the safest protection.'],
       ['Is it worth repairing an older MacBook?', 'Compare the quote with the price of a replacement. See <a href="/macbooks-uganda.html">MacBooks for sale</a> or ask about a swap.']
     ],
-    related: ['/iphone-repair-kampala.html', '/macbooks-uganda.html', '/ipads-uganda.html']
+    related: ['/iphone-repair-kampala.html', '/ipad-repair-uganda.html', '/macbooks-uganda.html']
+  },
+  {
+    path: '/ipad-repair-uganda.html',
+    crumb: 'iPad Repair',
+    title: 'iPad Repair Prices in Uganda | Screen & Battery',
+    description: 'iPad, iPad Air and iPad Pro screen, battery, charging port and speaker repair prices in UGX. Kisa Maria, Kampala. WhatsApp 0756 922 058.',
+    eyebrow: 'Repairs · iPad',
+    h1: 'iPad repair in Kampala',
+    intro: 'Cracked iPad screen, weak battery or charging trouble? Check the guide prices below, then send us your exact model so we can confirm the part and the price.',
+    image: ['/assets/img/tablet-illustration.svg', 'Illustration of a tablet with a stylus'],
+    wa: 'Hello Apple Store Uganda, I need an iPad repair. My model and problem are:',
+    repair: true,
+    serviceType: 'iPad repair',
+    lists: [],
+    body: `
+<h2>Find your exact model first</h2>
+<p>Parts differ between iPad generations and sizes. Open Settings, General, About and send us the model name, or the model number printed on the back of the iPad. The price table groups models by family, so some generations and sizes will need their own quote.</p>
+<h2>Common iPad faults</h2>
+<ul>
+<li>Cracked glass, touch not responding or lines on the display</li>
+<li>Battery draining quickly, swelling or shutting down</li>
+<li>Not charging, or a loose Lightning or USB-C port</li>
+<li>Quiet or distorted speakers</li>
+<li>Bent frame, damaged back or liquid spills</li>
+</ul>
+<h2>Before you bring it in</h2>
+<p>Back up to iCloud or a computer if the iPad still works, and keep your passcode private. A swollen battery should not be charged. Ask which part will be fitted and approve the price before work starts.</p>`,
+    faq: [
+      ['Is it only the glass that gets replaced?', 'It depends on the model. On some iPads the glass and the display are separate parts, on others they are bonded together. We tell you which applies in your quote.'],
+      ['Can you repair an iPad mini?', 'Send us the model and fault on WhatsApp and we will tell you whether the part is available and what it costs.']
+    ],
+    related: ['/ipads-uganda.html', '/iphone-repair-kampala.html', '/macbook-repair-uganda.html', '/apple-watch-repair-uganda.html']
+  },
+  {
+    path: '/apple-watch-repair-uganda.html',
+    crumb: 'Apple Watch Repair',
+    title: 'Apple Watch Repair Prices in Uganda | Kampala',
+    description: 'Apple Watch screen, battery, button, crown and back repair prices in UGX for SE, Series and Ultra. Kampala. WhatsApp 0756 922 058.',
+    eyebrow: 'Repairs · Apple Watch',
+    h1: 'Apple Watch repair in Kampala',
+    intro: 'Cracked watch screen, short battery life or a stuck crown? Compare the guide prices below and send us your model and size for a quote.',
+    image: ['/assets/img/smartwatch-illustration.svg', 'Illustration of a round smartwatch'],
+    wa: 'Hello Apple Store Uganda, I need an Apple Watch repair. My model, size and problem are:',
+    repair: true,
+    serviceType: 'Apple Watch repair',
+    lists: [],
+    body: `
+<h2>Tell us the model and size</h2>
+<p>Open the Watch app on your iPhone, then General, About, or check the engraving on the back. Series number and case size both affect which part fits.</p>
+<h2>Water resistance after repair</h2>
+<p>Opening a watch can weaken its seal. Do not assume a repaired watch is safe for swimming, and ask what the repair covers before you approve it.</p>
+<h2>Before you bring it in</h2>
+<p>Unpair the watch from your iPhone if it still works, which creates a backup. Bring the charger, and stop using a watch whose screen is lifting, because the battery may be swollen.</p>`,
+    faq: [
+      ['Can a cracked Apple Watch screen be replaced?', 'Ask us with your model and size. The price table shows a guide price by watch family.'],
+      ['How long does it take?', 'It depends on the part and whether it is in stock. Ask for the expected time with your quote.']
+    ],
+    related: ['/apple-watch-uganda.html', '/iphone-repair-kampala.html', '/ipad-repair-uganda.html']
   }
 ];

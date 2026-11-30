@@ -12,6 +12,11 @@ const { chromium } = require('playwright');
 const root = path.join(__dirname, '..');
 const data = JSON.parse(fs.readFileSync(path.join(root, 'data/products.json'))).products;
 const site = JSON.parse(fs.readFileSync(path.join(root, 'data/site.json')));
+const repairs = JSON.parse(fs.readFileSync(path.join(root, 'data/repairs.json')));
+const homePhoneCount = data.filter((p) => p.category === 'iphone' && p.featured).length;
+const homeMoreCount = data.filter((p) => (p.category === 'mac' || p.category === 'ipad') && p.featured).length;
+const priceOf = (id, condition) => data.find((p) => p.id === id).variants.find((v) => v.condition === condition).price;
+const ugx = (n) => 'UGX ' + n.toLocaleString('en-US');
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.xml': 'application/xml', '.txt': 'text/plain', '.json': 'application/json' };
 
 const server = http.createServer((req, res) => {
@@ -55,7 +60,7 @@ function ok(cond, name, extra) {
 
   /* ── Every page: errors, layout, metadata, links, accessibility basics ── */
   const urls = [...fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace(site.url, ''));
-  ok(urls.length === 10, 'sitemap lists 10 pages', urls.length);
+  ok(urls.length === 12 + repairs.iphones.length, 'sitemap lists every page', urls.length);
   const titles = new Set();
   const descriptions = new Set();
   const links = new Set();
@@ -119,6 +124,7 @@ function ok(cond, name, extra) {
       const text = JSON.stringify(graph);
       ok(graph.length > 0, url + ' structured data parses');
       ok(!/aggregateRating|"review"|InStock/.test(text), url + ' no ratings or stock claims');
+      ok(!/"Offer"/.test(text), url + ' no price markup before prices are confirmed');
       if (!is404 && url !== '/') ok(graph.some((n) => n['@type'] === 'BreadcrumbList'), url + ' breadcrumb data');
     } catch (e) { ok(false, url + ' structured data parses', e.message); }
     info.links.forEach((l) => links.add(l.startsWith('#') ? url + l : l));
@@ -127,7 +133,7 @@ function ok(cond, name, extra) {
     ok(!/Kyaparamara|12-Month|Free Delivery|100% Genuine|Brian K|0701234567|0789876543|samsungstoreug|24\/7|Order Placed/i.test(text), url + ' no removed claims');
     await page.context().close();
   }
-  ok(titles.size === 10 && descriptions.size === 10, 'titles and descriptions unique');
+  ok(titles.size === urls.length && descriptions.size === urls.length, 'titles and descriptions unique', [titles.size, descriptions.size, urls.length]);
 
   const idCache = {};
   const htmlIds = (file) => (idCache[file] = idCache[file] || new Set([...fs.readFileSync(path.join(root, file), 'utf8').matchAll(/\sid="([^"]+)"/g)].map((m) => m[1])));
@@ -146,27 +152,27 @@ function ok(cond, name, extra) {
 
   /* ── Without JavaScript ── */
   let page = await open('/', { js: false });
-  ok(await visibleCount(page, '.prod-item-price') === 14, 'no-JS: homepage prices visible');
+  ok(await visibleCount(page, '.prod-item-price') === homePhoneCount + homeMoreCount, 'no-JS: homepage prices visible', await visibleCount(page, '.prod-item-price'));
   ok(await page.locator('#phones').isVisible() && (await page.locator('.about').evaluate((e) => getComputedStyle(e).opacity)) === '1', 'no-JS: sections visible');
   await page.context().close();
 
   /* ── Mobile prices and filters ── */
   page = await open('/');
-  ok(await visibleCount(page, '.prod-item-price') === 14, 'mobile: homepage prices visible');
-  ok(await visibleCount(page, '#iphone16 .ci-price-new') === 4, 'mobile: catalogue prices visible');
-  ok(await page.locator('#iphone16 .ci-spec').first().isVisible(), 'mobile: specs visible');
+  ok(await visibleCount(page, '.prod-item-price') === homePhoneCount + homeMoreCount, 'mobile: homepage prices visible');
+  ok(await visibleCount(page, '#iphone18 .ci-price-new') === data.filter((p) => p.group === 'iphone-18').length, 'mobile: catalogue prices visible');
+  ok(await page.locator('#iphone18 .ci-spec').first().isVisible(), 'mobile: specs visible');
   for (const f of ['flagship', 'midrange', 'older', 'all']) {
     await page.click(`#phones [data-filter="${f}"]`);
     const n = await visibleCount(page, '#phonesGrid .prod-item');
-    ok(f === 'all' ? n === 8 : n > 0 && n < 8, 'iPhone filter ' + f, n);
+    ok(f === 'all' ? n === homePhoneCount : n > 0 && n < homePhoneCount, 'iPhone filter ' + f, n);
   }
   for (const f of ['laptop', 'imac', 'tablet', 'all']) {
     await page.click(`#laptops [data-filter="${f}"]`);
     const n = await visibleCount(page, '#laptopGrid .prod-item');
-    ok(f === 'all' ? n === 6 : n > 0, 'Mac/iPad filter ' + f, n);
+    ok(f === 'all' ? n === homeMoreCount : n > 0, 'Mac/iPad filter ' + f, n);
   }
   const tabs = await page.locator('.catalog-tab').evaluateAll((l) => l.map((b) => b.dataset.tab));
-  ok(tabs.length === 7, 'seven catalogue tabs', tabs);
+  ok(tabs.join() === 'iphone18,iphone17,iphone16,iphone15,iphone14,mac-cat,ipads,airpods-cat,accessories-cat', 'catalogue tabs', tabs);
   let listed = 0;
   for (const id of tabs) {
     await page.click(`[data-tab="${id}"]`);
@@ -192,10 +198,12 @@ function ok(cond, name, extra) {
     return page.locator('#searchResults .catalog-item').evaluateAll((l) => l.map((e) => e.dataset.view));
   };
   let r = await results('iPhone 16 Pro Max');
-  ok(r.includes('ip16pm') && !r.includes('ip16'), 'search by name', r);
+  ok(r.includes('ip16pm') && r.includes('ip16pm-512gb') && r.every((i) => i.includes('ip16pm')), 'search by name', r);
+  r = await results('iPhone 18 Pro Max');
+  ok(r.length === 4 && r.every((i) => i.startsWith('ip18pm')), 'search newest model', r);
   r = await results('512GB');
-  ok(r.length === 4 && r.includes('mbp14m4'), 'search by storage', r);
-  ok((await results('512 gb')).length === 4, 'search storage with space');
+  ok(r.length > 10 && r.every((i) => /512/.test(JSON.stringify(data.find((p) => p.id === i)))), 'search by storage', r);
+  ok((await results('512 gb')).length === r.length, 'search storage with space');
   r = await results('M3 macbook');
   ok(r.includes('mba15m3'), 'search by model', r);
   r = await results('tablet');
@@ -216,7 +224,7 @@ function ok(cond, name, extra) {
   ok(r.length === 0, 'no brand new iPhone 13 is listed', r);
   ok(await page.locator('#searchResults .empty-state').isVisible(), 'empty result message');
   r = await results('', 'watch', 'new');
-  ok(r.length === 4, 'category and condition selects', r);
+  ok(r.length === data.filter((p) => p.category === 'watch' && p.variants.some((v) => v.condition === 'new')).length, 'category and condition selects', r);
   await results('<img src=x onerror="window.__xss=1">');
   ok(!(await page.evaluate(() => window.__xss)) && await page.locator('#searchResults img').count() === 0, 'search is XSS safe');
   await results('zzzz');
@@ -261,21 +269,24 @@ function ok(cond, name, extra) {
   await page.click('.nav-mobile [data-cart-open]');
   ok(await page.locator('.cart-empty').isVisible() && await page.locator('#checkoutButton').isHidden(), 'empty cart has no checkout');
   await page.click('[data-cart-close]');
-  await page.click('#phonesGrid [data-add="ip16"][data-condition="new"]');
-  await page.click('#phonesGrid [data-add="ip16"][data-condition="new"]');
-  await page.click('#phonesGrid [data-add="ip16"][data-condition="uk-used"]');
+  const A = priceOf('ip16pm-256gb', 'new');
+  const B = priceOf('ip13', 'uk-used');
+  const T = ugx(2 * A + B);
+  await page.click('#phonesGrid [data-add="ip16pm-256gb"][data-condition="new"]');
+  await page.click('#phonesGrid [data-add="ip16pm-256gb"][data-condition="new"]');
+  await page.click('#phonesGrid [data-add="ip13"][data-condition="uk-used"]');
   await page.click('.nav-mobile [data-cart-open]');
-  ok(await total() === 'UGX 10,200,000', 'cart total', await total());
-  ok(await page.locator('.cart-item-card').count() === 2, 'new and used are separate lines');
+  ok(await total() === T, 'cart total', await total());
+  ok(await page.locator('.cart-item-card').count() === 2, 'different items are separate lines');
   ok((await page.locator('.nav-mobile .cart-badge').innerText()) === '3', 'badge count');
   await page.click('[data-step="1"][data-line="1"]');
-  ok(await total() === 'UGX 12,800,000', 'plus', await total());
+  ok(await total() === ugx(2 * A + 2 * B), 'plus', await total());
   await page.click('[data-step="-1"][data-line="1"]');
   const qty = page.locator('input.cart-qty-num').first();
   for (const bad of ['0', '-3', '2.5', '']) {
     await qty.fill(bad);
     await qty.dispatchEvent('change');
-    ok(await qty.inputValue() === '2' && await total() === 'UGX 10,200,000', 'invalid quantity rejected: "' + bad + '"', await qty.inputValue());
+    ok(await qty.inputValue() === '2' && await total() === T, 'invalid quantity rejected: "' + bad + '"', await qty.inputValue());
   }
   await qty.fill('999');
   await qty.dispatchEvent('change');
@@ -284,11 +295,11 @@ function ok(cond, name, extra) {
   await page.locator('input.cart-qty-num').first().dispatchEvent('change');
   await page.reload();
   await page.click('.nav-mobile [data-cart-open]');
-  ok(await total() === 'UGX 10,200,000', 'cart survives reload');
+  ok(await total() === T, 'cart survives reload');
   await page.click('#cartWaButton');
   let msg = await lastMessage(page);
-  ok(/iPhone 16 \(Brand New\) x 2 @ UGX 3,800,000 = UGX 7,600,000/.test(msg) && /iPhone 16 \(UK Used\) x 1 @ UGX 2,600,000/.test(msg) && /Total at listed prices: UGX 10,200,000/.test(msg), 'quick WhatsApp summary', msg);
-  ok(await total() === 'UGX 10,200,000', 'quick WhatsApp keeps cart');
+  ok(msg.includes(`iPhone 16 Pro Max 256GB (Brand New) x 2 @ ${ugx(A)} = ${ugx(2 * A)}`) && msg.includes(`iPhone 13 (UK Used) x 1 @ ${ugx(B)}`) && msg.includes('Total at listed prices: ' + T), 'quick WhatsApp summary', msg);
+  ok(await total() === T, 'quick WhatsApp keeps cart');
 
   /* ── Checkout ── */
   await page.click('#checkoutButton');
@@ -314,7 +325,7 @@ function ok(cond, name, extra) {
   await page.click('#checkoutForm [type=submit]');
   await page.click('#sendOrder');
   msg = await lastMessage(page);
-  ok(/Delivery to Ntinda/.test(msg) && /Phone: 0772 123 456/.test(msg) && /Black & 128GB\?/.test(msg) && /UGX 10,200,000/.test(msg), 'order message', msg);
+  ok(/Delivery to Ntinda/.test(msg) && /Phone: 0772 123 456/.test(msg) && /Black & 128GB\?/.test(msg) && msg.includes(T), 'order message', msg);
   ok((await page.evaluate(() => JSON.parse(localStorage.asu_cart_v1).length)) === 2, 'opening WhatsApp keeps cart');
   await page.click('#notSent');
   ok((await page.evaluate(() => JSON.parse(localStorage.asu_cart_v1).length)) === 2, '"not yet" keeps cart');
@@ -328,7 +339,7 @@ function ok(cond, name, extra) {
   await page.evaluate(() => { localStorage.asu_cart_v1 = '{bad json'; });
   await page.reload();
   ok(!page.__errors.length, 'corrupt cart storage handled', page.__errors);
-  await page.evaluate(() => { localStorage.asu_cart_v1 = JSON.stringify([{ id: 'gone', condition: 'new', qty: 1 }, { id: 'ip16', condition: 'new', qty: -5 }]); });
+  await page.evaluate(() => { localStorage.asu_cart_v1 = JSON.stringify([{ id: 'gone', condition: 'new', qty: 1 }, { id: 'ip13', condition: 'uk-used', qty: -5 }]); });
   await page.reload();
   await page.click('.nav-mobile [data-cart-open]');
   ok(await page.locator('.cart-item-card.unavailable').count() === 1 && await page.locator('#checkoutButton').isHidden(), 'unavailable item cannot be ordered');
@@ -356,7 +367,8 @@ function ok(cond, name, extra) {
   await page.click('#step4 [data-next]');
   ok(/wear/.test(await page.locator('#causesText').innerText()), 'causes shown');
   await page.click('#step5 [data-next]');
-  ok(/70,000/.test(await page.locator('#costRange').innerText()), 'phone estimate');
+  const battery = repairs.iphones.map((m) => m.prices.battery).filter(Boolean);
+  ok((await page.locator('#costRange').innerText()).includes(`${ugx(Math.min(...battery))} to ${ugx(Math.max(...battery))}`), 'unknown model shows a range');
   ok(/estimate subject to inspection/i.test(await page.locator('#step6').innerText()), 'estimate disclaimer');
   for (const n of [6, 5, 4, 3, 2]) await page.click(`#step${n} [data-back]`);
   ok(await page.locator('#step1 [data-value="Phone"].selected').count() === 1, 'device retained');
@@ -373,7 +385,26 @@ function ok(cond, name, extra) {
   for (const n of [7, 6, 5, 4, 3, 2]) await page.click(`#step${n} [data-back]`);
   await page.click('#step1 [data-value="Laptop"]');
   for (const n of [1, 2, 3, 4, 5]) await page.click(`#step${n} [data-next]`);
-  ok(/after inspection/.test(await page.locator('#costRange').innerText()), 'laptop quoted after inspection');
+  ok(/after inspection/.test(await page.locator('#costRange').innerText()), 'non-iPhone quoted after inspection');
+  const quote = async (model, issue) => {
+    await page.goto(base + '/', { waitUntil: 'load' });
+    await page.click('#step1 [data-value="Phone"]');
+    await page.click('#step1 [data-next]');
+    await page.click('#step2 [data-value="iPhone"]');
+    await page.click('#step2 [data-next]');
+    await page.fill('#modelInput', model);
+    await page.click('#step3 [data-next]');
+    await page.click(`#step4 [data-value="${issue}"]`);
+    await page.click('#step4 [data-next]');
+    await page.click('#step5 [data-next]');
+    return page.locator('#costRange').innerText();
+  };
+  const price = (name, key) => ugx(repairs.iphones.find((m) => m.name === name).prices[key]);
+  for (const [typed, name, issue, key] of [['iphone 13 pro max', 'iPhone 13 Pro Max', 'Screen Broken', 'screen'], ['13PROMAX', 'iPhone 13 Pro Max', 'Battery Issues', 'battery'], ['iPhone SE 3', 'iPhone SE 2022', 'Battery Issues', 'battery'], ['iphone xr', 'iPhone XR', 'Not Charging', 'charging']]) {
+    const shown = await quote(typed, issue);
+    ok(shown.includes(price(name, key)) && shown.includes(name), `booking estimate for "${typed}"`, shown);
+  }
+  ok(/after inspection/.test(await quote('iPhone Air', 'Screen Broken')), 'no invented price for a model without one');
 
   /* ── Sell form ── */
   let before = await page.evaluate(() => window.__opened.length);
@@ -393,7 +424,7 @@ function ok(cond, name, extra) {
 
   /* ── Swap calculator ── */
   const options = await page.locator('#swapDesired option').evaluateAll((l) => l.map((o) => [o.value, +o.dataset.price]));
-  ok(options.length === 8, 'swap options', options.length);
+  ok(options.length === data.filter((p) => p.swap_option).length, 'swap options', options.length);
   for (const [id, price] of options) {
     const listedNew = data.find((p) => p.id === id).variants.find((v) => v.condition === 'new').price;
     await page.selectOption('#swapDesired', id);
@@ -411,11 +442,25 @@ function ok(cond, name, extra) {
   ok(!page.__errors.length, 'homepage flows: no console errors', page.__errors);
   await page.context().close();
 
+  /* ── Repair pages carry the right prices ── */
+  for (const m of repairs.iphones) {
+    const slug = m.name.toLowerCase().replace(/[()"]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    const html = fs.readFileSync(path.join(root, 'repairs', slug + '-repair.html'), 'utf8');
+    const table = html.slice(html.indexOf('id="estimates"'), html.indexOf('</table>'));
+    const shown = [...table.matchAll(/<span class="price-value">UGX ([\d,]+)<\/span>/g)].map((x) => +x[1].replace(/,/g, '')).sort((a, b) => a - b);
+    const listed = Object.values(m.prices).sort((a, b) => a - b);
+    ok(JSON.stringify(shown) === JSON.stringify(listed), m.name + ' page shows exactly the listed prices', { shown, listed });
+    ok(html.includes(`<title>${m.name.replace(/&/g, '&amp;')} `) && html.includes(`href="${site.url}/repairs/${slug}-repair.html"`), m.name + ' title and canonical');
+  }
+  page = await open('/');
+  ok(await page.locator('.model-links a').count() === repairs.iphones.length, 'homepage links every repair page');
+  await page.context().close();
+
   /* ── Landing page cart ── */
   page = await open('/macbooks-uganda.html');
-  await page.click('[data-add="mbp14m4"][data-condition="new"]');
+  await page.click('[data-add="mba15m3"][data-condition="new"]');
   await page.click('.nav-mobile [data-cart-open]');
-  ok(await page.locator('#cartTotal').innerText() === 'UGX 8,800,000', 'landing page cart');
+  ok(await page.locator('#cartTotal').innerText() === ugx(priceOf('mba15m3', 'new')), 'landing page cart');
   await page.context().close();
 
   /* ── Supabase (stubbed) ── */
@@ -454,8 +499,8 @@ function ok(cond, name, extra) {
     seen = [];
     page = await open('/', remote(KEY, handler, seen));
     await page.waitForTimeout(label === 'timeout' ? 5600 : 600);
-    ok(await page.locator('#phonesGrid .prod-item').count() === 8, 'Supabase ' + label + ' keeps built-in catalogue');
-    await page.click('#phonesGrid [data-add="ip16"][data-condition="new"]');
+    ok(await page.locator('#phonesGrid .prod-item').count() === homePhoneCount, 'Supabase ' + label + ' keeps built-in catalogue');
+    await page.click('#phonesGrid [data-add="ip16pm-256gb"][data-condition="new"]');
     ok((await page.locator('.nav-mobile .cart-badge').innerText()) === '1', 'cart works after ' + label);
     await page.context().close();
   }
@@ -487,7 +532,7 @@ function ok(cond, name, extra) {
   await page.fill('#catalogSearch', 'iphone 0772123456');
   await page.waitForTimeout(1200);
   await page.fill('#catalogSearch', '');
-  await page.click('#phonesGrid [data-add="ip16"][data-condition="new"]');
+  await page.click('#phonesGrid [data-add="ip16pm-256gb"][data-condition="new"]');
   await page.click('.nav-mobile [data-cart-open]');
   await page.click('#checkoutButton');
   await page.fill('#co-name', 'Private Person');

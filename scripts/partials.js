@@ -14,7 +14,9 @@ const PAGE_LINKS = [
   ['/airpods-uganda.html', 'AirPods'],
   ['/apple-watch-uganda.html', 'Apple Watches'],
   ['/iphone-repair-kampala.html', 'iPhone repair'],
-  ['/macbook-repair-uganda.html', 'MacBook repair']
+  ['/macbook-repair-uganda.html', 'MacBook repair'],
+  ['/ipad-repair-uganda.html', 'iPad repair'],
+  ['/apple-watch-repair-uganda.html', 'Apple Watch repair']
 ];
 
 const waIcon = (size) => `<svg width="${size || 18}" height="${size || 18}" fill="currentColor" aria-hidden="true" focusable="false"><use href="#i-wa"></use></svg>`;
@@ -157,7 +159,7 @@ function bottom(site, opts) {
 <script src="/assets/js/config.js" defer></script>
 <script src="/assets/js/catalog-data.js" defer></script>
 <script src="/assets/js/catalog.js" defer></script>
-<script src="/assets/js/app.js" defer></script>${opts.forms ? '\n<script src="/assets/js/forms.js" defer></script>' : ''}`;
+<script src="/assets/js/app.js" defer></script>${opts.forms ? '\n<script src="/assets/js/repair-data.js" defer></script>\n<script src="/assets/js/forms.js" defer></script>' : ''}`;
 }
 
 module.exports = { head, top, bottom, shopOverlays, waIcon, PAGE_LINKS };

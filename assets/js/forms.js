@@ -35,22 +35,40 @@
       'Other': 'Describe the problem in your message. A technician needs to check the device to find the cause.'
     };
 
-    var phoneEstimates = {
-      'Screen Broken': 'UGX 120,000 – 280,000',
-      'Not Charging': 'UGX 50,000 – 120,000',
-      'Battery Issues': 'UGX 70,000 – 150,000',
-      'No Display': 'UGX 80,000 – 200,000',
-      'Water Damage': 'UGX 100,000 – 350,000',
-      'Software Error': 'UGX 40,000 – 80,000',
-      'Camera Fault': 'UGX 90,000 – 200,000',
-      'Other': 'UGX 40,000 – 350,000'
-    };
+    /* iPhone guide prices come from data/repairs.json. Everything else is quoted after inspection. */
+    var repairs = window.ASU_REPAIRS || { general: {}, iphones: [] };
 
-    /* The listed ranges are for phones. Everything else is quoted after inspection. */
+    /* "iPhone 13 pro max", "13 Pro Max" and "13promax" all mean the same model. */
+    var modelKey = function (text) {
+      var key = String(text).toLowerCase().replace(/apple|iphone|generation|\bgen\b/g, '').replace(/[^a-z0-9]/g, '');
+      var aliases = { se: '', se1: 'se2016', se1st: 'se2016', se2: 'se2020', se2nd: 'se2020', se3: 'se2022', se3rd: 'se2022' };
+      return Object.prototype.hasOwnProperty.call(aliases, key) ? aliases[key] : key;
+    };
+    var findModel = function (text) {
+      var key = modelKey(text);
+      return key ? repairs.iphones.filter(function (row) { return modelKey(row[0]) === key; })[0] : undefined;
+    };
+    var from = function (value) { return value ? 'From ' + C.formatUGX(value) : 'Quoted after inspection'; };
+
     var estimate = function () {
-      if (data.device === 'Phone' && phoneEstimates[data.issue]) return phoneEstimates[data.issue];
-      if (data.device === 'Laptop') return 'Quoted after inspection (MacBook repairs listed from UGX 150,000)';
-      return 'Quoted after inspection';
+      if (data.brand === 'MacBook' && repairs.general.macbook) return from(repairs.general.macbook) + ' (final price after inspection)';
+      if (data.brand !== 'iPhone' || data.device !== 'Phone') return 'Quoted after inspection';
+      if (data.issue === 'Water Damage') return from(repairs.general.water);
+      if (data.issue === 'Software Error') return from(repairs.general.software);
+      var column = { 'Screen Broken': 1, 'Battery Issues': 2, 'Not Charging': 3, 'Camera Fault': 4 }[data.issue];
+      if (!column) return 'Quoted after inspection';
+      var row = findModel(data.model);
+      if (column === 4) {
+        if (row && (row[4] || row[5])) {
+          return [row[4] ? 'Front camera ' + C.formatUGX(row[4]) : '', row[5] ? 'Rear camera ' + C.formatUGX(row[5]) : ''].filter(Boolean).join(', ') + ' (' + row[0] + ' guide)';
+        }
+      } else if (row && row[column]) {
+        return C.formatUGX(row[column]) + ' (' + row[0] + ' guide price)';
+      }
+      if (row) return 'Quoted after inspection (' + row[0] + ')';
+      var all = [];
+      repairs.iphones.forEach(function (r) { (column === 4 ? [r[4], r[5]] : [r[column]]).forEach(function (v) { if (v) all.push(v); }); });
+      return all.length ? C.formatUGX(Math.min.apply(null, all)) + ' to ' + C.formatUGX(Math.max.apply(null, all)) + ', depending on the model' : 'Quoted after inspection';
     };
 
     var show = function (step) {

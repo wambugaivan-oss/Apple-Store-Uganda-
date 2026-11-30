@@ -48,6 +48,11 @@
     return validPrice(variant.price) ? formatUGX(variant.price) : 'Price on request';
   }
 
+  /* Display name including the storage size, for listings that are priced per size. */
+  function title(p) {
+    return p.storage && p.name.indexOf(p.storage) === -1 ? p.name + ' ' + p.storage : p.name;
+  }
+
   function safeImage(url) {
     if (typeof url !== 'string') return null;
     return /^(https:\/\/|\/(?!\/))[^\s"'<>]+$/.test(url) ? url : null;
@@ -193,26 +198,26 @@
       var label = v.condition === 'new' ? 'New' : 'Used';
       return '<button type="button" class="prod-item-addcart' + (v.condition === 'uk-used' ? ' is-used' : '') +
         '" data-add="' + esc(p.id) + '" data-condition="' + v.condition +
-        '" aria-label="Add ' + esc(p.name) + ' (' + CONDITION_LABEL[v.condition] + ') to cart">🛒 ' + label + '</button>';
+        '" aria-label="Add ' + esc(title(p)) + ' (' + CONDITION_LABEL[v.condition] + ') to cart">🛒 ' + label + '</button>';
     }).join('');
     var wa = waLink(cfg.whatsapp, enquiryMessage(p, variants.length === 1 ? variants[0] : null));
     return '<span class="item-actions">' + buttons +
       '<a class="btn-enquire" href="' + esc(wa) + '" target="_blank" rel="noopener" data-wa="product" data-product="' + esc(p.id) +
-      '" aria-label="Ask about ' + esc(p.name) + ' on WhatsApp">WhatsApp</a></span>';
+      '" aria-label="Ask about ' + esc(title(p)) + ' on WhatsApp">WhatsApp</a></span>';
   }
 
   function imageHtml(p) {
     var src = p.images && safeImage(p.images[0]);
     if (!src) return '';
-    return '<img class="prod-photo" src="' + esc(src) + '" alt="' + esc(p.brand + ' ' + p.name) +
-      (p.storage ? ' ' + esc(p.storage) : '') + '" width="320" height="320" loading="lazy" decoding="async">';
+    return '<img class="prod-photo" src="' + esc(src) + '" alt="' + esc(p.brand + ' ' + title(p)) +
+      '" width="320" height="320" loading="lazy" decoding="async">';
   }
 
   function pad(n) { return (n < 10 ? '0' : '') + n; }
 
   function nameLink(p, variants, cfg) {
     var wa = waLink(cfg.whatsapp, enquiryMessage(p, variants.length === 1 ? variants[0] : null));
-    return '<a class="item-link" href="' + esc(wa) + '" target="_blank" rel="noopener" data-wa="product" data-product="' + esc(p.id) + '">' + esc(p.name) + '</a>';
+    return '<a class="item-link" href="' + esc(wa) + '" target="_blank" rel="noopener" data-wa="product" data-product="' + esc(p.id) + '">' + esc(title(p)) + '</a>';
   }
 
   /* Large homepage row (iPhone lineup, Mac & iPad). */
@@ -269,8 +274,9 @@
   function byFeatured(a, b) { return a.featured - b.featured; }
 
   function phoneFilter(p) {
-    if (p.group !== 'iphone-16' && p.group !== 'iphone-15') return 'older';
-    return /\bPro\b/.test(p.name) ? 'flagship' : 'midrange';
+    var m = /^iphone-(\d+)$/.exec(p.group || '');
+    if (!m || +m[1] < 15) return 'older';
+    return /\b(Pro|Duo)\b/.test(p.name) ? 'flagship' : 'midrange';
   }
 
   function homePhones(products, cfg) {
@@ -346,7 +352,7 @@
     return list.map(function (p) {
       var v = p.variants.filter(function (x) { return x.condition === 'new' && validPrice(x.price) && x.stock !== 'out_of_stock'; })[0];
       if (!v) return '';
-      return '<option value="' + esc(p.id) + '" data-price="' + v.price + '">' + esc(p.name) + ' - Brand New (' + formatUGX(v.price) + ')</option>';
+      return '<option value="' + esc(p.id) + '" data-price="' + v.price + '">' + esc(title(p)) + ' - Brand New (' + formatUGX(v.price) + ')</option>';
     }).join('');
   }
 
@@ -356,7 +362,7 @@
       p.variants.forEach(function (v) {
         if (!v.deal || v.stock === 'out_of_stock') return;
         var wa = waLink(cfg.whatsapp, enquiryMessage(p, v));
-        cards.push('<article class="selloff-card"><h3 class="selloff-name">' + esc(p.name) + '</h3>' +
+        cards.push('<article class="selloff-card"><h3 class="selloff-name">' + esc(title(p)) + '</h3>' +
           '<div class="selloff-cond">' + CONDITION_LABEL[v.condition] + '</div>' +
           '<div class="selloff-price">' + priceText(v) + '</div>' +
           '<div class="selloff-actions"><a class="btn-wa-sm" href="' + esc(wa) + '" target="_blank" rel="noopener" data-wa="deal" data-product="' + esc(p.id) + '">💬 Ask About This Deal</a></div></article>');
@@ -388,6 +394,7 @@
     STOCK_LABEL: STOCK_LABEL,
     esc: esc,
     formatUGX: formatUGX,
+    title: title,
     validPrice: validPrice,
     priceText: priceText,
     waLink: waLink,
