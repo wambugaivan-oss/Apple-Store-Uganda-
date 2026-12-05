@@ -2579,3 +2579,94 @@ footer { flex-direction:column; align-items:flex-start; }
 
 /* ── BRAND ── */
 .notfound-logo { display:block; margin-bottom:32px; max-width:100%; height:auto; }
+
+
+/* ── NAVY / WHITE / HOT PINK BRAND THEME ──
+   Colour-only refresh: existing layout, spacing, typography and components stay intact.
+*/
+:root {
+  --bg: #ffffff;
+  --bg2: #f4f6fb;
+  --dark: #081a3a;
+  --blue: #f20b83;
+  --blue-light: #d90a73;
+  --muted: #68748b;
+  --white: #ffffff;
+  --green: #25D366;
+  --red: #f20b83;
+}
+
+/* White canvas and crisp navy navigation */
+body { background: var(--bg); color: var(--dark); }
+#mainNav {
+  background: rgba(255,255,255,0.95);
+  border-bottom-color: rgba(8,26,58,0.10);
+}
+.nav-mark, .nav-right a:hover, .mobile-menu a:hover { color: var(--dark); }
+.nav-wa { background: var(--blue) !important; color: #fff !important; }
+.nav-ham span { background: var(--dark); }
+.mobile-menu { background: #fff; }
+
+/* Keep the brand's strongest dark panels navy, not black */
+.categories, .statement, .products-dark, .repair-booking,
+.footer, footer, .site-footer {
+  background: var(--dark);
+}
+.cat-card, .booking-option, .booking-result,
+.booking-select, .products-dark .prod-search {
+  background: #10264d;
+}
+.cat-card { border-color: rgba(255,255,255,0.10); }
+.statement { border-top-color: rgba(255,255,255,0.12); }
+.products-dark .prod-item { border-color: rgba(255,255,255,0.12); }
+.products-dark .prod-header { border-color: rgba(255,255,255,0.20); }
+
+/* Hot-pink accents and calls to action */
+.hero h1 em, .hero-eyebrow, .hero-slogan .dot-sep,
+.prod-item-tag, .repair-price, .statement p strong {
+  color: var(--blue);
+}
+.btn-blue, .nav-wa, .badge-deal {
+  background: var(--blue);
+  color: #fff;
+}
+.btn-blue:hover, .nav-wa:hover { background: var(--blue-light); }
+.btn-dark { background: var(--dark); color: #fff; }
+.btn-dark:hover { background: var(--blue); }
+.banner, .slogan-bar, .hero-ticker { background: var(--dark); }
+.banner .btn-white { background: #fff; color: var(--dark); }
+.banner .btn-white:hover { background: var(--blue); color: #fff; }
+.filter-btn:hover, .filter-btn.active {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #fff;
+}
+.products-dark .filter-btn:hover, .products-dark .filter-btn.active {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #fff;
+}
+.prod-search:focus, .booking-select:focus { border-color: var(--blue); }
+.booking-option:hover, .booking-option.selected {
+  background: var(--blue);
+  border-color: var(--blue);
+}
+.bp-step.active, .bp-step.done { border-color: var(--blue); }
+.repair-card:hover { background: var(--dark); }
+.badge-hot { background: var(--blue); color: #fff; }
+
+/* Replace legacy near-black details with coordinated navy tones */
+.cat-card::before { background: var(--blue); }
+.cat-card:hover .cat-desc { color: rgba(255,255,255,0.88); }
+.products-dark .prod-item:hover .prod-item-name,
+.prod-item:hover .prod-item-name,
+.prod-item:hover .prod-item-arrow { color: var(--blue); }
+.prod-item, .repair-card { border-color: rgba(8,26,58,0.14); }
+.prod-header, .repairs-header { border-color: rgba(8,26,58,0.18); }
+.prod-search, .filter-btn { border-color: rgba(8,26,58,0.22); }
+.cursor { background: var(--blue); mix-blend-mode: normal; }
+::selection { background: rgba(242,11,131,0.18); color: var(--dark); }
+
+@media (prefers-reduced-motion: reduce) {
+  .slogan-bar-inner, .ticker-inner { animation-duration: 60s; }
+}
