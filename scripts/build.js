@@ -217,7 +217,7 @@ for (const page of allPages) {
       .replace(/&#39;|&apos;/g, "'")
       .replace(/&lt;/g, '<')
       .replace(/&gt;/g, '>')
-      .replace(/\\s+/g, ' ')
+      .replace(/\s+/g, ' ')
       .trim();
     graph.push({
       '@type': 'FAQPage',
