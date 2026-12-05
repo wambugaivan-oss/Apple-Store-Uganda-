@@ -236,7 +236,7 @@ for (const page of allPages) {
   const crumbs = trail.map(([href, name], i) => (i === trail.length - 1
     ? `<li aria-current="page">${esc(name)}</li>`
     : `<li><a href="${href}">${esc(name)}</a></li>`)).join('');
-  const lists = page.lists.map((l) => `<section class="catalog page-list" id="${l.id}" aria-labelledby="${l.id}-title">
+  const lists = (page.lists || []).map((l) => `<section class="catalog page-list" id="${l.id}" aria-labelledby="${l.id}-title">
   <h2 class="page-h2" id="${l.id}-title">${esc(l.heading)}</h2>
   <p class="list-note">Guide prices in Uganda shillings, updated ${esc(updated)}. Confirm availability, condition and final price before paying.</p>
   <div class="catalog-products" data-render="list" ${l.attrs}>
@@ -253,7 +253,9 @@ ${page.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${a}</p></de
   }).join('');
   const action = page.repair
     ? '<a href="#estimates" class="btn-ghost">See Prices</a><a href="/#book-repair" class="btn-ghost">Use the Booking Form</a>'
-    : `<a href="#${page.lists[0].id}" class="btn-ghost">See Prices</a><a href="/#catalog" class="btn-ghost">Search All Products</a>`;
+    : page.lists && page.lists.length
+      ? `<a href="#${page.lists[0].id}" class="btn-ghost">See Prices</a><a href="/#catalog" class="btn-ghost">Search All Products</a>`
+      : '<a href="/#sell" class="btn-ghost">Sell Your Device</a><a href="/#catalog" class="btn-ghost">Search All Products</a>';
 
   write(page.path.slice(1), `<!DOCTYPE html>
 <html lang="en">
