@@ -14,7 +14,7 @@ const PAGE_LINKS = [
   ['/ipads-uganda.html', 'iPads'],
   ['/airpods-uganda.html', 'AirPods'],
   ['/apple-watch-uganda.html', 'Apple Watches'],
-  ['/iphone-repair-kampala.html', 'iPhone repair'],
+  ['/iphone-repair-kampala.html', 'iPhone repair prices by model'],
   ['/macbook-repair-uganda.html', 'MacBook repair'],
   ['/ipad-repair-uganda.html', 'iPad repair'],
   ['/apple-watch-repair-uganda.html', 'Apple Watch repair']
