@@ -13,8 +13,14 @@
   "supabaseUrl": "",
   "supabaseAnonKey": "",
   "relatedStores": [
-    { "label": "Samsung Store", "url": "https://samsung-store-uganda.vercel.app/" },
-    { "label": "All Stores", "url": "https://tech-store-uganda.vercel.app/" }
+    {
+      "label": "Samsung Store",
+      "url": "https://samsung-store-uganda.vercel.app/"
+    },
+    {
+      "label": "All Stores",
+      "url": "https://tech-store-uganda.vercel.app/"
+    }
   ],
-  "lastUpdated": "2026-11-30"
+  "lastUpdated": "2026-12-05"
 }
