@@ -103,6 +103,49 @@ module.exports = [
     related: ['/iphones-uganda.html', '/uk-used-iphones-uganda.html', '/airpods-uganda.html', '/apple-watch-uganda.html']
   },
   {
+    path: '/sell-apple-device-uganda.html',
+    crumb: 'Sell Your Device',
+    title: 'Sell Your iPhone or Apple Device in Kampala | Apple Store Uganda',
+    description: 'Sell a used iPhone, MacBook, iPad, Apple Watch or AirPods in Kampala. Send the model and condition for an offer, confirmed after inspection.',
+    eyebrow: 'Sell · Kampala, Uganda',
+    h1: 'Sell your Apple device in Kampala',
+    intro: 'We buy used iPhones, MacBooks, iPads and other Apple devices. Share the exact model and condition, and we will respond with an initial offer. The final value is agreed after we inspect the device.',
+    image: ['/assets/img/phone-inspection-illustration.svg', 'Illustration of a smartphone being inspected'],
+    wa: 'Hello Apple Store Uganda, I want to sell my Apple device. The model and condition are:',
+    serviceType: 'Used Apple device buying',
+    lists: [],
+    body: `
+<h2>Devices you can submit</h2>
+<p>We currently invite enquiries for used iPhones, MacBooks, iPads, Apple Watches, AirPods, iMacs, Mac mini computers and other Apple devices. Include the exact model, storage where relevant, condition, faults and accessories so we can understand what you are offering.</p>
+<h2>How the selling process works</h2>
+<ol class="check-list">
+<li><strong>Send the details.</strong> Use the <a href="/#sell">sell your device form</a> or message us on WhatsApp. Add clear photos if requested.</li>
+<li><strong>Receive an initial offer.</strong> We review the model and information you provide. This is not the final value.</li>
+<li><strong>Bring the device for inspection.</strong> The final offer is confirmed after the device is checked. Bring proof of ownership and your ID.</li>
+<li><strong>Agree the sale.</strong> Confirm the final amount and payment arrangement before handing over the device.</li>
+<li><strong>Prepare it safely.</strong> Back up your data first. Once the sale is agreed, sign out of your Apple Account, turn off Find My and erase your personal data before leaving the device with us.</li>
+</ol>
+<h2>What affects the offer?</h2>
+<p>The exact model, storage, physical condition, battery health where applicable, functionality, repair history, included accessories and any faults can affect the amount offered. Be open about damage or problems when you first contact us so the inspection is straightforward.</p>
+<h2>Before handing over your device</h2>
+<ul>
+<li>Back up photos, contacts and other files you want to keep.</li>
+<li>Do not share your Apple Account password or device passcode in a chat.</li>
+<li>Remove your SIM card and any memory card, where applicable.</li>
+<li>For an Apple Watch, unpair it from your iPhone after the sale is agreed.</li>
+<li>For AirPods, remove them from your Apple Account and Find My after the sale is agreed.</li>
+<li>Bring proof of ownership and your ID for the inspection.</li>
+</ul>
+<p>Looking to upgrade instead of selling outright? Read about <a href="/iphones-uganda.html">iPhones for sale</a> and ask us about an <a href="/#swaps">Apple device swap with a top-up</a>.</p>`,
+    faq: [
+      ['Do you buy faulty Apple devices?', 'You can submit a faulty device through the form. Tell us exactly what is not working; any offer depends on inspection.'],
+      ['Is the first offer final?', 'No. The initial offer is based on the details you send. The final value is confirmed after we inspect the device.'],
+      ['What should I bring when selling?', 'Bring the device, proof of ownership and your ID. Include the charger or other accessories if they are part of the sale.'],
+      ['Can I sell my device and buy another one?', 'Yes. Ask about swapping your current Apple device and paying the difference for another product.']
+    ],
+    related: ['/iphones-uganda.html', '/uk-used-iphones-uganda.html', '/macbooks-uganda.html', '/ipads-uganda.html', '/iphone-repair-kampala.html']
+  },
+  {
     path: '/macbooks-uganda.html',
     crumb: 'MacBooks',
     title: 'MacBook Prices in Uganda | Neo, Air & Pro, iMac',
