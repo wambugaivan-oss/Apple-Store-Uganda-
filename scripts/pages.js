@@ -256,15 +256,24 @@ module.exports = [
     lists: [list('models', 'Apple Watch models and listed prices', 'data-categories="watch"')],
     schemaCategories: ['watch'],
     body: `
-<h2>Before you choose</h2>
-<h3>Compatibility</h3>
-<p>Apple Watch pairs with an iPhone, not an Android phone. Newer watches need a recent version of iOS, so check that your iPhone can be updated far enough.</p>
-<h3>Model and size</h3>
-<p>The SE covers notifications, fitness tracking and safety features at a lower price. Series models add more health sensors. The Ultra is larger, with a titanium case and longer battery life. Try the size on your wrist if you can.</p>
-<h3>GPS or Cellular</h3>
-<p>Cellular models only use their own connection if your mobile network supports Apple Watch. Ask your network before paying extra for cellular.</p>
-<h2>Buying a used watch</h2>
-<p>The previous owner must unpair the watch and remove it from their account, otherwise Activation Lock will stop you using it. Pair it with your own iPhone before paying, then check the screen, crown, buttons, sensors, charging and battery health.</p>`,
+<h2>Before you choose an Apple Watch</h2>
+<h3>Check iPhone compatibility first</h3>
+<p>Apple Watch pairs with an iPhone, not an Android phone. Compatibility depends on the watch generation and the iOS version on your iPhone. Before choosing a watch, tell us your exact iPhone model so we can help check whether the two can work together. Also check that your iPhone has enough free storage and can install the required iOS update.</p>
+<h3>Choose the right model and case size</h3>
+<p>Apple Watch SE is the entry-level option for everyday notifications, workouts and safety features. The standard Series range adds features and sensors that vary by generation. Apple Watch Ultra is designed for outdoor use, with a larger, tougher case and longer advertised battery life than the standard models. Case sizes and band fittings vary, so check the exact generation and try the watch on your wrist where possible.</p>
+<h3>GPS or GPS + Cellular?</h3>
+<p>A GPS model uses your nearby iPhone or a Wi-Fi connection for many connected features. A GPS + Cellular model can connect independently when it has an eligible mobile plan. Cellular support depends on the carrier, country and plan; do not pay extra for this feature until your network confirms Apple Watch support in Uganda.</p>
+<h3>Battery life and charging</h3>
+<p>Battery life changes with age, usage, screen brightness, workouts and cellular use. On a used watch, check Battery Health in Settings and look for unexpected drops in charge. Confirm whether the correct charging cable or puck is included, because accessories can differ between sellers and generations.</p>
+<h2>Buying a used Apple Watch safely</h2>
+<ul>
+<li>Ask the seller to unpair the watch from their iPhone and remove it from their Apple Account before you pay. Activation Lock can prevent setup if this is not done.</li>
+<li>Pair the watch with your own compatible iPhone during the inspection. Do not rely only on the seller showing you its home screen.</li>
+<li>Test the touchscreen, Digital Crown, side button, speaker, microphone, charging and available sensors.</li>
+<li>Inspect the glass, case edges and back for cracks, dents or signs of opening. Check for moisture or corrosion around the case.</li>
+<li>Confirm the exact model, case size, GPS or Cellular version, included band and charger, and any warranty that applies to that particular unit.</li>
+</ul>
+<p>Water resistance is not permanent and can weaken through age, impact or repair. Do not assume a second-hand watch is safe for swimming just because its model was originally water resistant. If you are comparing other Apple devices, see our <a href="/iphones-uganda.html">iPhone prices in Uganda</a> and <a href="/airpods-uganda.html">AirPods range</a>. If your current watch has a fault, visit our <a href="/apple-watch-repair-uganda.html">Apple Watch repair page</a>. You can also <a href="/sell-apple-device-uganda.html">ask us about selling your old Apple device</a> when upgrading.</p>`,
     faq: [
       ['Is the charger included with a used watch?', 'It depends on the unit. Ask what is in the package.'],
       ['Can I swim with it?', 'Water resistance differs by model and can weaken with age, damage or repair. Do not assume a used watch is still sealed.']
