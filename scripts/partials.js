@@ -9,6 +9,7 @@ const PAGE_LINKS = [
   ['/iphones-uganda.html', 'iPhones for sale'],
   ['/uk-used-iphones-uganda.html', 'UK used iPhones'],
   ['/brand-new-iphones-uganda.html', 'Brand new iPhones'],
+  ['/sell-apple-device-uganda.html', 'Sell your Apple device'],
   ['/macbooks-uganda.html', 'MacBooks'],
   ['/ipads-uganda.html', 'iPads'],
   ['/airpods-uganda.html', 'AirPods'],
