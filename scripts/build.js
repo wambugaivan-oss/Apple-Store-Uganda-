@@ -112,6 +112,18 @@ home.graph = [
   business(), websiteNode(),
   { '@type': 'WebPage', '@id': site.url + '/#webpage', url: site.url + '/', name: home.title, description: home.description, isPartOf: { '@id': WEBSITE }, about: { '@id': BUSINESS } }
 ];
+home.graph.push({
+  '@type': 'FAQPage',
+  '@id': site.url + '/#faq',
+  mainEntity: [
+    { '@type': 'Question', name: 'Where is Apple Store Uganda?', acceptedAnswer: { '@type': 'Answer', text: 'We are at Kisa Maria, Kampala, Uganda. Message or call 0756 922 058 before visiting to confirm opening hours and directions.' } },
+    { '@type': 'Question', name: 'Do you sell new or used devices?', acceptedAnswer: { '@type': 'Answer', text: 'Both. Listings show brand new and UK used prices separately where we have them.' } },
+    { '@type': 'Question', name: 'Is a listed product definitely in stock?', acceptedAnswer: { '@type': 'Answer', text: 'Not necessarily. Please confirm availability, storage, colour and final price on WhatsApp.' } },
+    { '@type': 'Question', name: 'How do I place an order?', acceptedAnswer: { '@type': 'Answer', text: 'Add items to the cart, go through checkout and send the prepared message on WhatsApp. The order is confirmed only when we reply.' } },
+    { '@type': 'Question', name: 'Are repair prices fixed?', acceptedAnswer: { '@type': 'Answer', text: 'No. They are estimates. We confirm the price after inspecting your device. See the iPhone repair and MacBook repair pages.' } },
+    { '@type': 'Question', name: 'Can I trade in my old device?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Tell us the model and condition. The trade-in value is agreed after inspection and you pay the difference.' } }
+  ]
+});
 
 let index = read('index.html');
 function fill(name, content) {
