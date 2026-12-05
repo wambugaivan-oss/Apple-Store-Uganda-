@@ -195,6 +195,28 @@ for (const page of allPages) {
     graph.push(service);
   }
   if (page.schemaCategories) graph.push(...productNodes(products.filter((p) => page.schemaCategories.includes(p.category)), url));
+  /* FAQ markup mirrors the questions and answers visibly rendered on each page. */
+  if (page.faq && page.faq.length) {
+    const plainText = (value) => String(value)
+      .replace(/<[^>]*>/g, ' ')
+      .replace(/&nbsp;/g, ' ')
+      .replace(/&amp;/g, '&')
+      .replace(/&quot;/g, '"')
+      .replace(/&#39;|&apos;/g, "'")
+      .replace(/&lt;/g, '<')
+      .replace(/&gt;/g, '>')
+      .replace(/\\s+/g, ' ')
+      .trim();
+    graph.push({
+      '@type': 'FAQPage',
+      '@id': url + '#faq',
+      mainEntity: page.faq.map(([question, answer]) => ({
+        '@type': 'Question',
+        name: plainText(question),
+        acceptedAnswer: { '@type': 'Answer', text: plainText(answer) }
+      }))
+    });
+  }
   page.graph = graph;
 
   const wa = esc(C.waLink(site.whatsapp, page.wa));
