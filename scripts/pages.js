@@ -105,7 +105,7 @@ module.exports = [
   {
     path: '/sell-apple-device-uganda.html',
     crumb: 'Sell Your Device',
-    title: 'Sell Your iPhone or Apple Device in Kampala | Apple Store Uganda',
+    title: 'Sell iPhone & Apple Devices in Kampala | Apple Store',
     description: 'Sell a used iPhone, MacBook, iPad, Apple Watch or AirPods in Kampala. Send the model and condition for an offer, confirmed after inspection.',
     eyebrow: 'Sell · Kampala, Uganda',
     h1: 'Sell your Apple device in Kampala',
