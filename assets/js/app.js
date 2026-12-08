@@ -787,7 +787,7 @@
     var heading = section.querySelector('h2');
     var th = row.querySelector('th[scope="row"]');
     if (!heading || !th || th.querySelector('a')) return;
-    var model = heading.textContent.trim().replace(/\\s+repair prices$/i, '');
+    var model = heading.textContent.trim().replace(/\s+repair prices$/i, '');
     if (/^iPhone screen & battery replacement$/i.test(model) || /^Other iPhone repairs$/i.test(model)) model = 'iPhone';
     var clone = th.cloneNode(true);
     var detail = clone.querySelector('.price-detail');
