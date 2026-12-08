@@ -167,7 +167,7 @@ function renderList(l) {
 
 function renderTable(t) {
   const rows = t.rows.map((r) => {
-    const name = r.href ? `<a href="${r.href}">${esc(r.name)}</a>` : esc(r.name) + (r.detail ? `<span class="price-detail">${esc(r.detail)}</span>` : '');
+    const name = (r.href ? `<a href="${esc(r.href)}">${esc(r.name)}</a>` : esc(r.name)) + (r.detail ? `<span class="price-detail">${esc(r.detail)}</span>` : '');
     const cells = r.cells || [r.price];
     const ask = r.wa ? `<a class="price-ask" href="${esc(C.waLink(site.whatsapp, r.wa))}" target="_blank" rel="noopener" data-wa="repair" aria-label="Ask on WhatsApp about ${esc(r.name)}">Ask on WhatsApp</a>` : '';
     return `    <tr><th scope="row">${name}</th>${cells.map((c) => `<td><span class="price-value">${esc(c)}</span>${ask}</td>`).join('')}</tr>`;
