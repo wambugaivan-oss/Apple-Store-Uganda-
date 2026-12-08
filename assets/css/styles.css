@@ -2699,3 +2699,26 @@ body { background: var(--bg); color: var(--dark); }
   .independent-notice { top: 100px; padding: 8px 4%; }
   .independent-notice p { font-size: 0.61rem; line-height: 1.45; }
 }
+
+/* Searchable repair directory and terms */
+.repair-directory{max-width:1120px;margin:0 auto;padding:130px 5% 70px;color:var(--dark)}
+.repair-directory-hero{padding:34px 0 30px;border-bottom:1px solid rgba(16,28,53,.18);margin-bottom:26px}
+.repair-directory-hero h1{font-family:'Unbounded',sans-serif;font-size:clamp(30px,5vw,54px);line-height:1.08;margin:12px 0;letter-spacing:-1.5px}
+.repair-directory-hero>p:last-child{max-width:760px;color:var(--muted);line-height:1.7}
+.repair-directory-panel,.repair-diagnostic-panel{background:#f5f7fa;border:1px solid #dce2ea;padding:clamp(18px,3vw,30px);border-radius:4px}
+.repair-directory-panel label,.repair-diagnostic-panel label{display:block;font-weight:700;font-size:.85rem;margin:12px 0 8px}
+.repair-directory-panel input,.repair-diagnostic-panel input,.repair-diagnostic-panel textarea,.repair-diagnostic-panel select{width:100%;padding:14px;border:1px solid #cbd3df;background:#fff;color:var(--dark);font:inherit;border-radius:3px}
+.repair-filter-row{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.repair-filter-row button{border:1px solid #cbd3df;background:#fff;color:var(--dark);padding:10px 14px;border-radius:20px;font:inherit;font-size:.78rem;cursor:pointer}
+.repair-filter-row button.active{background:var(--dark);color:#fff;border-color:var(--dark)}
+.repair-results-count{font-size:.8rem;color:var(--muted);margin:12px 0}
+.repair-price-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.repair-price-result{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px;background:#fff;border:1px solid #dce2ea;text-decoration:none;color:var(--dark);min-height:76px}
+.repair-price-result:hover{border-color:var(--dark);box-shadow:0 4px 16px rgba(16,28,53,.08)}
+.repair-price-result strong,.repair-price-result small{display:block}.repair-price-result strong{font-size:.9rem}.repair-price-result small{font-size:.75rem;color:var(--muted);margin-top:5px}
+.repair-result-price{font-size:.85rem;font-weight:700;white-space:nowrap}.repair-result-price b{font-size:1.3rem;margin-left:6px}
+.repair-no-results{padding:20px;background:#fff;color:var(--muted)}.repair-diagnostic-panel{margin-top:22px}.repair-diagnostic-panel h2,.repair-directory-help h2{font-family:'Unbounded',sans-serif;font-size:1.25rem;margin:10px 0}
+.repair-diagnostic-panel>p,.repair-directory-help p{line-height:1.7;color:var(--muted);margin:10px 0 20px}.repair-diagnostic-panel form{max-width:700px}.repair-diagnostic-panel form button{margin-top:18px;border:0;cursor:pointer}
+.repair-directory-help{padding:36px 0}.repair-directory-help a:not(.btn-dark){color:var(--dark);font-weight:700}.terms-content{max-width:850px}.terms-content h2{font-family:'Unbounded',sans-serif;font-size:1rem;margin:30px 0 9px}.terms-content p{line-height:1.8;color:#4d5b70}.terms-page .terms-updated{margin-top:36px;font-weight:700}
+.repair-icon svg{width:36px;height:36px;display:block;stroke:currentColor}
+@media(max-width:650px){.repair-directory{padding:112px 16px 48px}.repair-price-results{grid-template-columns:1fr}.repair-price-result{padding:14px}.repair-result-price{font-size:.8rem}.repair-filter-row button{padding:9px 11px}}
