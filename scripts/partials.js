@@ -17,7 +17,8 @@ const PAGE_LINKS = [
   ['/iphone-repair-kampala.html', 'iPhone repair prices by model'],
   ['/macbook-repair-uganda.html', 'MacBook repair'],
   ['/ipad-repair-uganda.html', 'iPad repair'],
-  ['/apple-watch-repair-uganda.html', 'Apple Watch repair']
+  ['/apple-watch-repair-uganda.html', 'Apple Watch repair'],
+  ['/terms.html', 'Terms & Conditions']
 ];
 
 const waIcon = (size) => `<svg width="${size || 18}" height="${size || 18}" fill="currentColor" aria-hidden="true" focusable="false"><use href="#i-wa"></use></svg>`;
