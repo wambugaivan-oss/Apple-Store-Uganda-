@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apple Repair Prices in Uganda | Apple Store Uganda</title>
+<meta name="description" content="Search Apple repair prices by model in Uganda. Find iPhone, iPad, MacBook, Apple Watch and AirPods repair options.">
+<link rel="canonical" href="https://appleuganda.store/repair-service.html">
+<link rel="stylesheet" href="/assets/css/styles.css">
+<script>document.documentElement.className="js";</script>
+</head>
+<body class="landing">
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div id="repairServiceTop"></div>
+<main id="main" class="repair-directory">
+<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/#repairs">Apple Repairs</a></li><li aria-current="page" id="repairCrumb">Repair prices</li></ol></nav>
+<header class="repair-directory-hero">
+<p class="page-eyebrow">Apple Store Uganda · Kampala</p>
+<h1 id="repairTitle">Repair prices</h1>
+<p id="repairIntro">Choose your device and search for the repair you need.</p>
+</header>
+<section id="repairPricePanel" class="repair-directory-panel">
+<label for="repairSearch">Search by iPhone, iPad, MacBook or model</label>
+<input id="repairSearch" type="search" placeholder="e.g. iPhone 18 Pro Max, iPad Pro…" autocomplete="off">
+<div class="repair-filter-row" id="repairFilters" aria-label="Filter by device">
+<button type="button" class="active" data-filter="all">All devices</button>
+<button type="button" data-filter="iphone">iPhone</button>
+<button type="button" data-filter="ipad">iPad</button>
+<button type="button" data-filter="macbook">MacBook</button>
+<button type="button" data-filter="watch">Apple Watch</button>
+<button type="button" data-filter="airpods">AirPods</button>
+</div>
+<p class="repair-results-count" id="repairCount" aria-live="polite"></p>
+<div class="repair-price-results" id="repairResults"></div>
+<p class="list-note">Prices shown are guide prices in UGX. Confirm part availability, part type and final price before approving a repair. Where a model or repair has no listed price, request a quote.</p>
+</section>
+<section id="diagnosticPanel" class="repair-diagnostic-panel" hidden>
+<div class="diagnostic-icon" aria-hidden="true">⌕</div>
+<h2>Request a repair assessment</h2>
+<p id="diagnosticIntro">Some faults cannot be priced accurately until the device is inspected. Tell us what happened and when it started. We will review the details and advise whether an estimate can be given before inspection.</p>
+<form id="diagnosticForm">
+<label for="diagnosticModel">Device model</label>
+<input id="diagnosticModel" name="model" placeholder="e.g. iPhone 17 Pro Max" required>
+<label for="diagnosticStory">What happened?</label>
+<textarea id="diagnosticStory" name="story" rows="4" placeholder="Describe the fault, any drop or liquid contact, and what the device is doing now." required></textarea>
+<label for="diagnosticWhen">When did it happen / how long has it been happening?</label>
+<input id="diagnosticWhen" name="when" placeholder="e.g. This morning; about three days ago" required>
+<label for="diagnosticPower">Does the device still power on?</label>
+<select id="diagnosticPower" name="power"><option value="Not sure">Not sure</option><option value="Yes">Yes</option><option value="No">No</option><option value="Intermittently">Sometimes</option></select>
+<button class="btn-dark" type="submit">Send assessment request on WhatsApp</button>
+</form>
+<p class="list-note">For liquid exposure: switch the device off, do not charge it, and bring it in promptly. Do not use heat or rice. Data recovery and water-damage recovery are not guaranteed.</p>
+</section>
+<section class="repair-directory-help">
+<h2>Need help choosing?</h2>
+<p>Call <a href="tel:+256756922058">0756 922 058</a> or message us before visiting. We are at Kisa Maria, William Street, Kampala.</p>
+<a class="btn-dark" href="https://wa.me/256756922058?text=Hello%20Apple%20Store%20Uganda%2C%20I%20need%20help%20with%20a%20repair." target="_blank" rel="noopener">WhatsApp Apple Store Uganda</a>
+</section>
+</main>
+<div id="repairServiceBottom"></div>
+<script src="/assets/js/config.js"></script>
+<script src="/assets/js/repair-data.js"></script>
+<script src="/assets/js/repair-service.js"></script>
+</body>
+</html>
