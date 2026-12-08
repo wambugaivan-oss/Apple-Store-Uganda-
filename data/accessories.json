@@ -1,0 +1,287 @@
+{
+  "currency": "UGX",
+  "price_basis": "Highest credible publicly listed price found for the same named item in the Uganda retailer sample checked on 2026-12-08. These are market reference ceilings, not Apple official prices or Apple Store Uganda stock quotes.",
+  "checked_on": "2026-12-08",
+  "items": [
+    {
+      "id": "apple-5w-adapter",
+      "name": "Apple 5W USB Power Adapter",
+      "category": "Power adapters",
+      "price": 50000,
+      "detail": "USB-A power adapter; legacy low-power charging.",
+      "source": "https://iphoneuganda.com/product-category/accessories/adapters/"
+    },
+    {
+      "id": "apple-12w-adapter",
+      "name": "Apple 12W USB Power Adapter",
+      "category": "Power adapters",
+      "price": 100000,
+      "detail": "USB-A adapter for compatible iPhone and iPad models.",
+      "source": "https://appleshopuganda.com/product-category/apple-accessories/"
+    },
+    {
+      "id": "apple-20w-adapter",
+      "name": "Apple 20W USB-C Power Adapter",
+      "category": "Power adapters",
+      "price": 150000,
+      "detail": "USB-C power adapter for compatible iPhone and iPad fast charging.",
+      "source": "https://iphoneuganda.com/product-category/accessories/adapters/"
+    },
+    {
+      "id": "apple-35w-dual-adapter",
+      "name": "Apple 35W Dual USB-C Compact Power Adapter",
+      "category": "Power adapters",
+      "price": 125000,
+      "detail": "Two USB-C ports in a compact adapter.",
+      "source": "https://iphoneuganda.com/product-category/accessories/adapters/"
+    },
+    {
+      "id": "apple-61w-adapter",
+      "name": "Apple 61W USB-C Power Adapter",
+      "category": "Power adapters",
+      "price": 170000,
+      "detail": "USB-C adapter for compatible MacBook models.",
+      "source": "https://iphoneuganda.com/product-category/accessories/adapters/"
+    },
+    {
+      "id": "apple-67w-adapter",
+      "name": "Apple 67W USB-C Power Adapter",
+      "category": "Power adapters",
+      "price": 150000,
+      "detail": "USB-C adapter for compatible MacBook Air models.",
+      "source": "https://iphoneuganda.com/product-category/accessories/adapters/"
+    },
+    {
+      "id": "apple-87w-adapter",
+      "name": "Apple 87W USB-C Power Adapter",
+      "category": "Power adapters",
+      "price": 300000,
+      "detail": "Higher-wattage USB-C adapter for compatible MacBook Pro models. Confirm connector and model compatibility.",
+      "source": "https://applecenteruganda.com/product-category/apple-accessories-in-uganda/"
+    },
+    {
+      "id": "apple-96w-adapter",
+      "name": "Apple 96W USB-C Power Adapter",
+      "category": "Power adapters",
+      "price": 300000,
+      "detail": "USB-C adapter for compatible 16-inch MacBook Pro models.",
+      "source": "https://iphoneuganda.com/product-category/accessories/adapters/"
+    },
+    {
+      "id": "apple-usbc-cable-1m",
+      "name": "Apple USB-C Charge Cable (1m)",
+      "category": "Cables",
+      "price": 100000,
+      "detail": "USB-C to USB-C charging cable, 1 metre.",
+      "source": "https://appleshopuganda.com/apple-accessories-uganda/"
+    },
+    {
+      "id": "apple-usbc-cable-2m",
+      "name": "Apple USB-C Charge Cable (2m)",
+      "category": "Cables",
+      "price": 200000,
+      "detail": "USB-C to USB-C charging cable, 2 metres.",
+      "source": "https://applestoreuganda.com/shop/"
+    },
+    {
+      "id": "apple-lightning-usb-cable",
+      "name": "Apple Lightning to USB Cable (1m)",
+      "category": "Cables",
+      "price": 50000,
+      "detail": "Lightning to USB-A cable for compatible older iPhones and accessories.",
+      "source": "https://appleshopuganda.com/product-category/apple-accessories/"
+    },
+    {
+      "id": "apple-usbc-lightning-cable",
+      "name": "Apple USB-C to Lightning Cable (1m)",
+      "category": "Cables",
+      "price": 100000,
+      "detail": "For compatible Lightning iPhones and USB-C power adapters.",
+      "source": "https://applestoreuganda.com/shop/"
+    },
+    {
+      "id": "apple-magsafe3-cable",
+      "name": "Apple USB-C to MagSafe 3 Cable (2m)",
+      "category": "Cables",
+      "price": 250000,
+      "detail": "MagSafe 3 charging cable for compatible MacBook models.",
+      "source": "https://applestoreuganda.com/shop/"
+    },
+    {
+      "id": "apple-watch-magnetic-cable",
+      "name": "Apple Watch Magnetic Charging Cable (1m)",
+      "category": "Watch accessories",
+      "price": 250000,
+      "detail": "Magnetic charging cable for compatible Apple Watch models.",
+      "source": "https://applestoreuganda.com/shop/"
+    },
+    {
+      "id": "apple-power-extension",
+      "name": "Apple Power Adapter Extension Cable (1.8m)",
+      "category": "Cables",
+      "price": 250000,
+      "detail": "Extension cable for compatible Apple power adapters.",
+      "source": "https://applestoreuganda.com/shop/"
+    },
+    {
+      "id": "apple-magsafe-charger",
+      "name": "Apple MagSafe Charger",
+      "category": "Wireless charging",
+      "price": 250000,
+      "detail": "Magnetic wireless charger for compatible iPhone models and Qi devices.",
+      "source": "https://appleshopuganda.com/product-category/apple-accessories/iphone-accessories/"
+    },
+    {
+      "id": "apple-magsafe-duo",
+      "name": "Apple MagSafe Duo Charger",
+      "category": "Wireless charging",
+      "price": 250000,
+      "detail": "Foldable wireless charging mat for compatible iPhone and Apple Watch models.",
+      "source": "https://appleshopuganda.com/product-category/apple-accessories/iphone-accessories/"
+    },
+    {
+      "id": "apple-magsafe-battery",
+      "name": "Apple MagSafe Battery Pack",
+      "category": "Wireless charging",
+      "price": 500000,
+      "detail": "Legacy MagSafe battery accessory; confirm compatibility and availability before ordering.",
+      "source": "https://appleshopuganda.com/product-category/apple-accessories/iphone-accessories/"
+    },
+    {
+      "id": "apple-earpods-35",
+      "name": "Apple EarPods with 3.5mm Headphone Plug",
+      "category": "Audio",
+      "price": 100000,
+      "detail": "Wired EarPods with 3.5mm connector.",
+      "source": "https://applecenteruganda.com/product-category/apple-accessories-in-uganda/"
+    },
+    {
+      "id": "apple-earpods-lightning",
+      "name": "Apple EarPods with Lightning Connector",
+      "category": "Audio",
+      "price": 150000,
+      "detail": "Wired EarPods for compatible Lightning devices.",
+      "source": "https://applestoreuganda.com/shop/"
+    },
+    {
+      "id": "apple-earpods-usbc",
+      "name": "Apple EarPods with USB-C Connector",
+      "category": "Audio",
+      "price": 200000,
+      "detail": "Wired EarPods for compatible USB-C devices.",
+      "source": "https://applestoreuganda.com/shop/"
+    },
+    {
+      "id": "airpods-2nd-gen",
+      "name": "Apple AirPods (2nd generation)",
+      "category": "Audio",
+      "price": 650000,
+      "detail": "Wireless earbuds; confirm generation, case and stock before ordering.",
+      "source": "https://appleshopuganda.com/product-category/apple-accessories/"
+    },
+    {
+      "id": "airpods-pro-2nd-gen",
+      "name": "Apple AirPods Pro (2nd generation)",
+      "category": "Audio",
+      "price": 1100000,
+      "detail": "Wireless earbuds with active noise cancellation; confirm exact generation and case.",
+      "source": "https://appleshopuganda.com/product-category/apple-accessories/"
+    },
+    {
+      "id": "apple-airtag",
+      "name": "Apple AirTag",
+      "category": "Tracking",
+      "price": 500000,
+      "detail": "Item tracker; confirm whether the listing is for a single AirTag or a multi-pack.",
+      "source": "https://appleshopuganda.com/product-category/apple-accessories/"
+    },
+    {
+      "id": "apple-pencil-1st",
+      "name": "Apple Pencil (1st generation)",
+      "category": "iPad accessories",
+      "price": 350000,
+      "detail": "Stylus for supported iPad models. Compatibility varies by iPad generation.",
+      "source": "https://applestoreuganda.com/shop/"
+    },
+    {
+      "id": "apple-pencil-2nd",
+      "name": "Apple Pencil (2nd generation)",
+      "category": "iPad accessories",
+      "price": 450000,
+      "detail": "Stylus for supported iPad models. Check compatibility before purchase.",
+      "source": "https://applecenteruganda.com/product-category/apple-accessories-in-uganda/"
+    },
+    {
+      "id": "apple-pencil-pro",
+      "name": "Apple Pencil Pro",
+      "category": "iPad accessories",
+      "price": 550000,
+      "detail": "Advanced stylus for supported iPad models only. Check compatibility before purchase.",
+      "source": "https://iphoneuganda.com/product-category/accessories/"
+    },
+    {
+      "id": "ipad-magic-keyboard-129",
+      "name": "Apple Magic Keyboard for iPad Pro 12.9-inch",
+      "category": "iPad accessories",
+      "price": 1300000,
+      "detail": "Keyboard case for compatible 12.9-inch iPad Pro generations.",
+      "source": "https://appleshopuganda.com/product-category/apple-accessories/"
+    },
+    {
+      "id": "ipad-magic-keyboard-m4",
+      "name": "Apple Magic Keyboard for iPad Pro M4",
+      "category": "iPad accessories",
+      "price": 1600000,
+      "detail": "Keyboard case for compatible iPad Pro M4 models.",
+      "source": "https://applecenteruganda.com/product-category/apple-accessories-in-uganda/"
+    },
+    {
+      "id": "apple-magic-mouse-2",
+      "name": "Apple Magic Mouse 2",
+      "category": "Mac accessories",
+      "price": 520000,
+      "detail": "Wireless multi-touch mouse for compatible Mac and iPad setups.",
+      "source": "https://applecenteruganda.com/product-category/apple-accessories-in-uganda/"
+    },
+    {
+      "id": "apple-usbc-av-adapter",
+      "name": "Apple USB-C Digital AV Multiport Adapter",
+      "category": "Mac accessories",
+      "price": 180000,
+      "detail": "USB-C multiport adapter with HDMI for compatible Macs and iPads.",
+      "source": "https://appleshopuganda.com/apple-accessories-uganda/"
+    },
+    {
+      "id": "iphone-18pm-silicone-case",
+      "name": "Apple iPhone 18 Pro Max Silicone Case with MagSafe",
+      "category": "iPhone cases",
+      "price": 180000,
+      "detail": "Silicone case with MagSafe alignment; confirm exact colour and fit.",
+      "source": "https://iphoneuganda.com/product-category/accessories/?orderby=menu_order"
+    },
+    {
+      "id": "iphone-18pm-clear-case",
+      "name": "Apple iPhone 18 Pro Max Clear Case with MagSafe",
+      "category": "iPhone cases",
+      "price": 175000,
+      "detail": "Clear case with MagSafe alignment; confirm exact model fit.",
+      "source": "https://iphoneuganda.com/product-category/accessories/?orderby=menu_order"
+    },
+    {
+      "id": "iphone-18pm-techwoven-case",
+      "name": "Apple iPhone 18 Pro Max TechWoven Case with MagSafe",
+      "category": "iPhone cases",
+      "price": 215000,
+      "detail": "Woven case with MagSafe alignment; confirm exact model fit.",
+      "source": "https://iphoneuganda.com/product-category/accessories/?orderby=menu_order"
+    },
+    {
+      "id": "apple-watch-band",
+      "name": "Apple Watch bands",
+      "category": "Watch accessories",
+      "price": 150000,
+      "detail": "Band prices vary by material, size and watch case. Confirm the exact band and fit.",
+      "source": "https://appleshopuganda.com/apple-accessories-uganda/"
+    }
+  ]
+}
