@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://apple-store-uganda.vercel.app/sitemap.xml
+Sitemap: https://appleuganda.store/sitemap.xml
