@@ -14,9 +14,6 @@
       "specs": "6.9\" OLED · A20 Pro · Three 48MP rear cameras · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-18-pro-max.svg"
-      ],
       "featured": 1,
       "swap_option": true,
       "variants": [
@@ -44,9 +41,6 @@
       "specs": "6.9\" OLED · A20 Pro · Three 48MP rear cameras · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-18-pro-max.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -74,9 +68,6 @@
       "specs": "6.9\" OLED · A20 Pro · Three 48MP rear cameras · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-18-pro-max.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -104,9 +95,6 @@
       "specs": "6.9\" OLED · A20 Pro · Three 48MP rear cameras · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-18-pro-max.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -134,9 +122,6 @@
       "specs": "6.3\" OLED · A20 Pro · Three 48MP rear cameras · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-18-pro.svg"
-      ],
       "featured": 2,
       "swap_option": true,
       "variants": [
@@ -164,9 +149,6 @@
       "specs": "6.3\" OLED · A20 Pro · Three 48MP rear cameras · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-18-pro.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -194,9 +176,6 @@
       "specs": "6.3\" OLED · A20 Pro · Three 48MP rear cameras · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-18-pro.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -224,7 +203,6 @@
       "specs": "7.6\" folding OLED + 5.4\" outer screen · A20 Pro · Touch ID · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [],
       "featured": 3,
       "swap_option": false,
       "variants": [
@@ -252,7 +230,6 @@
       "specs": "7.6\" folding OLED + 5.4\" outer screen · A20 Pro · Touch ID · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -280,9 +257,6 @@
       "specs": "6.9\" ProMotion OLED · A19 Pro · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-17-pro-max.svg"
-      ],
       "featured": 4,
       "swap_option": true,
       "variants": [
@@ -310,9 +284,6 @@
       "specs": "6.9\" ProMotion OLED · A19 Pro · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-17-pro-max.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -340,9 +311,6 @@
       "specs": "6.9\" ProMotion OLED · A19 Pro · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-17-pro-max.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -370,9 +338,6 @@
       "specs": "6.3\" ProMotion OLED · A19 Pro · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-17-pro.svg"
-      ],
       "featured": 5,
       "swap_option": true,
       "variants": [
@@ -400,9 +365,6 @@
       "specs": "6.3\" ProMotion OLED · A19 Pro · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-17-pro.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -430,9 +392,6 @@
       "specs": "6.3\" ProMotion OLED · A19 Pro · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-17-pro.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -460,7 +419,6 @@
       "specs": "6.5\" ProMotion OLED · A19 Pro · Thin design · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [],
       "featured": 6,
       "swap_option": true,
       "variants": [
@@ -488,7 +446,6 @@
       "specs": "6.5\" ProMotion OLED · A19 Pro · Thin design · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -516,9 +473,6 @@
       "specs": "6.3\" ProMotion OLED · A19 · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-17.svg"
-      ],
       "featured": 7,
       "swap_option": true,
       "variants": [
@@ -546,9 +500,6 @@
       "specs": "6.3\" ProMotion OLED · A19 · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-17.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -576,9 +527,6 @@
       "specs": "6.1\" OLED · A19 · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-17e.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -606,9 +554,6 @@
       "specs": "48MP · A18 Pro · 6.9\" ProMotion OLED · Titanium · 5G · Action Button",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-16-pro-max.svg"
-      ],
       "featured": 8,
       "swap_option": true,
       "variants": [
@@ -636,9 +581,6 @@
       "specs": "48MP · A18 Pro · 6.9\" ProMotion OLED · Titanium · 5G · Action Button",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-16-pro-max.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -666,9 +608,6 @@
       "specs": "48MP · A18 Pro · 6.9\" ProMotion OLED · Titanium · 5G · Action Button",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-16-pro-max.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -696,9 +635,6 @@
       "specs": "48MP · A18 Pro · 6.9\" ProMotion OLED · Titanium · 5G · Action Button",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-16-pro-max.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -726,9 +662,6 @@
       "specs": "48MP · A18 Pro · 6.3\" ProMotion OLED · Titanium · Camera Control · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-16-pro.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -756,9 +689,6 @@
       "specs": "48MP · A18 Pro · 6.3\" ProMotion OLED · Titanium · Camera Control · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-16-pro.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -786,9 +716,6 @@
       "specs": "48MP · A18 · 6.7\" OLED · Dynamic Island · Camera Control · USB-C · 5G",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-16-plus.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -816,9 +743,6 @@
       "specs": "48MP · A18 · 6.7\" OLED · Dynamic Island · Camera Control · USB-C · 5G",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-16-plus.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -846,9 +770,6 @@
       "specs": "48MP · A18 · 6.7\" OLED · Dynamic Island · Camera Control · USB-C · 5G",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-16-plus.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -875,9 +796,6 @@
       "specs": "48MP · A18 · 6.1\" OLED · Dynamic Island · Camera Control · USB-C · 5G",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-16.svg"
-      ],
       "featured": null,
       "swap_option": true,
       "variants": [
@@ -905,9 +823,6 @@
       "specs": "48MP · A18 · 6.1\" OLED · Dynamic Island · Camera Control · USB-C · 5G",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-16.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -935,9 +850,6 @@
       "specs": "6.1\" OLED · A18 · 48MP · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-16e.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -965,9 +877,6 @@
       "specs": "48MP · A18 · 6.1\" OLED · Dynamic Island · Camera Control · USB-C · 5G",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-16.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -994,9 +903,6 @@
       "specs": "48MP · A17 Pro · 6.7\" ProMotion · Titanium · USB-C · 5G",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-15-pro-max.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1024,9 +930,6 @@
       "specs": "48MP · A17 Pro · 6.7\" ProMotion · Titanium · USB-C · 5G",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-15-pro-max.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1054,9 +957,6 @@
       "specs": "48MP · A17 Pro · 6.7\" ProMotion · Titanium · USB-C · 5G",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-15-pro-max.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1084,9 +984,6 @@
       "specs": "48MP · A17 Pro · 6.7\" ProMotion · Titanium · USB-C · 5G",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-15-pro-max.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1113,9 +1010,6 @@
       "specs": "48MP · A17 Pro · 6.1\" ProMotion · Titanium · Action Button · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-15-pro.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1143,9 +1037,6 @@
       "specs": "48MP · A17 Pro · 6.1\" ProMotion · Titanium · Action Button · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-15-pro.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1173,9 +1064,6 @@
       "specs": "48MP · A16 · 6.7\" OLED · Dynamic Island · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-15-plus.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1203,9 +1091,6 @@
       "specs": "48MP · A16 · 6.7\" OLED · Dynamic Island · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-15-plus.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1233,9 +1118,6 @@
       "specs": "48MP · A16 · 6.7\" OLED · Dynamic Island · USB-C",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-15-plus.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1262,9 +1144,6 @@
       "specs": "48MP · A16 · 6.1\" OLED · Dynamic Island · USB-C · Roadside SOS",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-15.svg"
-      ],
       "featured": 9,
       "swap_option": true,
       "variants": [
@@ -1292,9 +1171,6 @@
       "specs": "48MP · A16 · 6.1\" OLED · Dynamic Island · USB-C · Roadside SOS",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-15.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1322,9 +1198,6 @@
       "specs": "48MP · A16 · 6.1\" OLED · Dynamic Island · USB-C · Roadside SOS",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-15.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1352,9 +1225,6 @@
       "specs": "48MP · A16 · 6.7\" ProMotion · Dynamic Island · 5G",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-14-pro-max.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1389,9 +1259,6 @@
       "specs": "48MP · A16 · 6.1\" ProMotion · Dynamic Island · Always-On Display",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-14-pro.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1426,9 +1293,6 @@
       "specs": "12MP · A15 · 6.1\" OLED · Crash Detection · Emergency SOS via Satellite",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-14.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1456,9 +1320,6 @@
       "specs": "12MP · A15 · 6.7\" OLED · Emergency SOS via Satellite · 5G",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-14-plus.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1486,9 +1347,6 @@
       "specs": "12MP · A15 · 6.7\" ProMotion · 120Hz · 5G · Ceramic Shield",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-13-pro-max.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1516,9 +1374,6 @@
       "specs": "12MP · A15 · 6.1\" ProMotion · ProRes Video · Macro Photography",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-13-pro.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1546,9 +1401,6 @@
       "specs": "12MP · A15 · 6.1\" OLED · 5G · Cinematic Mode · Ceramic Shield",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-13.svg"
-      ],
       "featured": 10,
       "swap_option": false,
       "variants": [
@@ -1576,9 +1428,6 @@
       "specs": "12MP · A15 · 5.4\" OLED · 5G · Compact · Ceramic Shield",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-13-mini.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1606,9 +1455,6 @@
       "specs": "12MP · A14 · 6.7\" OLED · 5G · LiDAR · MagSafe",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-12-pro-max.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1636,9 +1482,6 @@
       "specs": "6.1\" OLED · A14 Bionic · Lightning",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-12-pro.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1666,9 +1509,6 @@
       "specs": "12MP · A14 · 6.1\" OLED · 5G · MagSafe · Ceramic Shield",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-12.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1696,9 +1536,6 @@
       "specs": "5.4\" OLED · A14 Bionic · Lightning",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-12-mini.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1726,9 +1563,6 @@
       "specs": "12MP Triple · A13 · 6.5\" OLED · Night Mode · 4K Video",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-11-pro-max.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1756,9 +1590,6 @@
       "specs": "5.8\" OLED · A13 Bionic · Lightning",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-11-pro.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1786,9 +1617,6 @@
       "specs": "12MP Dual · A13 · 6.1\" LCD · Night Mode · 4K Video",
       "description": null,
       "emoji": "📱",
-      "images": [
-        "/assets/img/iphones/iphone-11.svg"
-      ],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1816,7 +1644,6 @@
       "specs": "6.5\" OLED · A12 Bionic · Lightning",
       "description": null,
       "emoji": "📱",
-      "images": [],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1844,7 +1671,6 @@
       "specs": "5.8\" OLED · A12 Bionic · Lightning",
       "description": null,
       "emoji": "📱",
-      "images": [],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1872,7 +1698,6 @@
       "specs": "6.1\" LCD · A12 Bionic · Lightning",
       "description": null,
       "emoji": "📱",
-      "images": [],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1900,7 +1725,6 @@
       "specs": "5.8\" OLED · A11 Bionic · Lightning",
       "description": null,
       "emoji": "📱",
-      "images": [],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1928,7 +1752,6 @@
       "specs": "5.5\" LCD · A11 Bionic · Touch ID · Lightning",
       "description": null,
       "emoji": "📱",
-      "images": [],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1956,7 +1779,6 @@
       "specs": "4.7\" LCD · A11 Bionic · Touch ID · Lightning",
       "description": null,
       "emoji": "📱",
-      "images": [],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -1984,7 +1806,6 @@
       "specs": "5.5\" LCD · A10 Fusion · Touch ID · Lightning",
       "description": null,
       "emoji": "📱",
-      "images": [],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -2012,7 +1833,6 @@
       "specs": "4.7\" LCD · A10 Fusion · Touch ID · Lightning",
       "description": null,
       "emoji": "📱",
-      "images": [],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -2040,7 +1860,6 @@
       "specs": "4.7\" LCD · A9 · Touch ID · Lightning",
       "description": null,
       "emoji": "📱",
-      "images": [],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -2068,7 +1887,6 @@
       "specs": "12MP · A15 · 4.7\" Retina · 5G · Touch ID · Compact Design",
       "description": null,
       "emoji": "📱",
-      "images": [],
       "featured": null,
       "swap_option": false,
       "variants": [
@@ -2096,7 +1914,6 @@
       "specs": "4.7\" LCD · A13 Bionic · Touch ID · Lightning",
       "description": null,
       "emoji": "📱",
-      "images": [],
       "featured": null,
       "swap_option": false,
       "variants": [
