@@ -2670,3 +2670,32 @@ body { background: var(--bg); color: var(--dark); }
 @media (prefers-reduced-motion: reduce) {
   .slogan-bar-inner, .ticker-inner { animation-duration: 60s; }
 }
+
+/* Independent business notice */
+.independent-notice {
+  position: absolute;
+  top: 108px;
+  left: 0;
+  right: 0;
+  z-index: 99;
+  padding: 9px 6%;
+  background: rgba(250,250,248,0.96);
+  border-bottom: 1px solid rgba(0,0,0,0.08);
+  text-align: center;
+}
+.independent-notice p {
+  max-width: 1100px;
+  margin: 0 auto;
+  color: #686868;
+  font-size: 0.68rem;
+  line-height: 1.5;
+  letter-spacing: 0.1px;
+}
+.independent-notice strong {
+  color: #1d1d1f;
+  font-weight: 700;
+}
+@media (max-width: 600px) {
+  .independent-notice { top: 100px; padding: 8px 4%; }
+  .independent-notice p { font-size: 0.61rem; line-height: 1.45; }
+}
