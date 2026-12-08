@@ -4,7 +4,7 @@ var products=window.ASU_PRODUCTS||[];
 var repair=window.ASU_REPAIR_FULL||{};
 var mode='buy',query='',category='all';
 var input=document.getElementById('finderSearch'),results=document.getElementById('finderResults'),count=document.getElementById('finderCount');
-var categories=[['all','All'],['iphone','iPhone'],['mac','Mac'],['ipad','iPad'],['watch','Apple Watch'],['airpods','AirPods']];
+var categories=[['all','All'],['iphone','iPhone'],['mac','Mac'],['ipad','iPad'],['watch','Apple Watch'],['airpods','AirPods'],['accessory','Accessories']];
 var services=[['Screen replacement','screen'],['Battery replacement','battery'],['Charging port repair','charging'],['Back glass replacement','back'],['Rear camera replacement','camera'],['Water damage assessment','water'],['Software assessment','software'],['Data recovery assessment','data']];
 function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function money(v){return typeof v==='number'&&v>0?'UGX '+v.toLocaleString('en-US'):'Price on request';}
@@ -12,10 +12,23 @@ function wa(msg){return 'https://wa.me/256756922058?text='+encodeURIComponent(ms
 function repairGroup(p){
  var n=(p.model||p.name||'').toLowerCase();
  if(p.category==='iphone')return p.model||p.name;
- if(p.category==='mac')return /air/.test(n)?'MacBook Air (M-series)':/13/.test(n)?'MacBook Pro 13"':'MacBook Pro 14"/16"';
- if(p.category==='ipad')return /pro/.test(n)?'iPad Pro':/air/.test(n)?'iPad Air':'iPad (9th/10th Gen)';
+ if(p.category==='mac'){
+  if(/macbook air/.test(n))return 'MacBook Air (M-series)';
+  if(/macbook pro.*13/.test(n))return 'MacBook Pro 13"';
+  if(/macbook pro/.test(n))return 'MacBook Pro 14"/16"';
+  return '';
+ }
+ if(p.category==='ipad'){
+  if(/ipad pro/.test(n))return 'iPad Pro';
+  if(/ipad air/.test(n))return 'iPad Air';
+  if(/ipad mini/.test(n))return '';
+  return 'iPad (9th/10th Gen)';
+ }
  if(p.category==='watch')return /ultra/.test(n)?'Apple Watch Ultra':/se/.test(n)?'Apple Watch SE':'Apple Watch Series (Standard)';
- if(p.category==='airpods')return /pro/.test(n)?'AirPods Pro':'AirPods (2nd/3rd Gen)';
+ if(p.category==='airpods'){
+  if(/airpods max/.test(n))return '';
+  return /pro/.test(n)?'AirPods Pro':'AirPods (2nd/3rd Gen)';
+ }
  return '';
 }
 function serviceOptions(p){
@@ -61,6 +74,13 @@ function render(){
   var name=p.name+(p.storage?' · '+p.storage:'');
   if(mode==='buy')return '<article class="finder-card"><div><small>'+esc(p.category.toUpperCase())+'</small><h2>'+esc(name)+'</h2><p>'+esc(p.specs||'Apple device')+'</p><strong>'+esc(priceSummary(p))+'</strong></div><a class="finder-action" href="/item.html?id='+encodeURIComponent(p.id)+'">View details →</a></article>';
   if(mode==='sell')return '<article class="finder-card"><div><small>SELL / TRADE IN</small><h2>'+esc(name)+'</h2><p>Request a valuation for your exact device. Final offer depends on condition, storage, battery health and inspection.</p></div><a class="finder-action" target="_blank" rel="noopener" href="'+wa('Hello Apple Store Uganda, I want to sell or trade in my '+name+'. Please tell me what photos and condition details you need for a valuation.')+'">Request valuation →</a></article>';
+  var group=repairGroup(p);
+  if(!group){
+   var note=p.category==='accessory'?'Accessories are listed separately. Open the dedicated accessories directory for chargers, cables, cases and Apple-branded add-ons.':'A model-specific repair price table is not available for this device yet. Request an assessment and we will confirm compatibility and an estimate.';
+   var target=p.category==='accessory'?'/apple-accessories-uganda.html':wa('Hello Apple Store Uganda, I need a repair estimate for '+name+'. Please advise on inspection, compatible parts and pricing.');
+   var label=p.category==='accessory'?'Browse accessories →':'Request a repair estimate →';
+   return '<article class="finder-card finder-repair"><div><small>REPAIR / SERVICE ENQUIRY</small><h2>'+esc(name)+'</h2><p>'+esc(note)+'</p></div><a class="finder-action" '+(p.category==='accessory'?'':'target="_blank" rel="noopener"')+' href="'+esc(target)+'">'+label+'</a></article>';
+  }
   var links=serviceOptions(p).map(function(s){return '<a href="'+repairHref(p,s[1])+'">'+esc(s[0])+' <span>›</span></a>';}).join('');
   return '<article class="finder-card finder-repair"><div><small>REPAIR OPTIONS · '+esc(p.category.toUpperCase())+'</small><h2>'+esc(name)+'</h2><p>Choose the fault below. Listed prices are guide prices; diagnosis is required for uncertain faults.</p></div><div class="finder-repair-links">'+links+'</div></article>';
  }).join('');
