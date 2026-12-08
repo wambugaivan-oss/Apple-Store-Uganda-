@@ -7,6 +7,7 @@ const WA_PATH = 'M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.
 
 const PAGE_LINKS = [
   ['/iphones-uganda.html', 'iPhones for sale'],
+  ['/apple-accessories-uganda.html', 'Original Apple accessories'],
   ['/uk-used-iphones-uganda.html', 'UK used iPhones'],
   ['/brand-new-iphones-uganda.html', 'Brand new iPhones'],
   ['/sell-apple-device-uganda.html', 'Sell your Apple device'],
@@ -89,6 +90,7 @@ function top(site, isHome) {
   <div class="nav-right">
     <a href="/iphones-uganda.html"${open('page-iphone')}>iPhone</a>
     <a href="${h}#catalog">Catalog</a>
+    <a href="/apple-accessories-uganda.html">Accessories</a>
     <a href="${h}#repairs">Repairs</a>
     <a href="${h}#sell">Sell</a>
     <a href="${h}#swaps">Swaps</a>
@@ -110,7 +112,8 @@ function top(site, isHome) {
   <a href="/macbooks-uganda.html"${open('page-mac')}>💻 Mac</a>
   <a href="${h}#repairs">Repairs</a>
   <a href="${h}#sell">Sell</a>
-  <a href="/airpods-uganda.html"${open('page-accessories')}>🎧 Accessories</a>
+  <a href="/apple-accessories-uganda.html">Accessories</a>
+  <a href="/airpods-uganda.html"${open('page-accessories')}>AirPods</a>
   <a href="${h}#swaps">Swaps</a>
   <a href="${h}#contact">Contact</a>
   <a href="${wa}" class="menu-wa" target="_blank" rel="noopener" data-wa="menu">WhatsApp →</a>
