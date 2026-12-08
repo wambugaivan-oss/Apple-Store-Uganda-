@@ -18,15 +18,28 @@ function repairGroup(p){
  if(p.category==='airpods')return /pro/.test(n)?'AirPods Pro':'AirPods (2nd/3rd Gen)';
  return '';
 }
+function serviceOptions(p){
+ if(p.category==='airpods')return [['Charging case replacement','case'],['Single earbud replacement','earbud']];
+ if(p.category==='watch')return [['Screen / display replacement','screen'],['Battery replacement','battery'],['Back housing / case','watchcase'],['Button / crown flex cable','watchbutton']];
+ if(p.category==='mac'||p.category==='ipad')return [['Screen replacement','screen'],['Battery replacement','battery'],['Charging port repair','charging'],['Water damage assessment','water'],['Software assessment','software'],['Data recovery assessment','data']];
+ return services;
+}
 function repairHref(p,service){
  if(service==='water'||service==='software'||service==='data')return '/repair-service.html?service='+service;
  var group=repairGroup(p);
- var part=service==='camera'?'Rear camera replacement':services.find(function(x){return x[1]===service;})[0];
+ var part='';
+ if(service==='camera')part='Rear camera replacement';
+ else if(service==='case')part='Charging Case';
+ else if(service==='earbud')part='Single Earbud (Left or Right)';
+ else if(service==='watchcase')part='Back Housing / Case';
+ else if(service==='watchbutton')part='Button / Crown Flex Cable';
+ else {var selected=services.find(function(x){return x[1]===service;});part=selected?selected[0]:'';}
  if(group && p.category==='iphone')return '/repair-detail.html?model='+encodeURIComponent(group)+'&part='+encodeURIComponent(part);
  if(group){
    var family=repair.other&&repair.other.find(function(x){return x.name===group;});
    if(family){
-     var match=family.parts.find(function(x){return x[0].toLowerCase().indexOf(service==='screen'?'screen':service==='battery'?'battery':service==='charging'?'charging':service)==0;});
+     var key=service==='watchcase'?'back':service==='watchbutton'?'button':service==='case'?'case':service==='earbud'?'earbud':service;
+     var match=family.parts.find(function(x){var label=x[0].toLowerCase();return service==='screen'?label.indexOf('screen')===0:service==='battery'?label.indexOf('battery')===0:service==='charging'?label.indexOf('charging')===0:service==='watchcase'?label.indexOf('back housing')===0:service==='watchbutton'?label.indexOf('button')===0:service==='case'?label.indexOf('charging case')===0:service==='earbud'?label.indexOf('single earbud')===0:false;});
      if(match)return '/repair-detail.html?model='+encodeURIComponent(group)+'&part='+encodeURIComponent(match[0]);
    }
  }
@@ -48,7 +61,7 @@ function render(){
   var name=p.name+(p.storage?' · '+p.storage:'');
   if(mode==='buy')return '<article class="finder-card"><div><small>'+esc(p.category.toUpperCase())+'</small><h2>'+esc(name)+'</h2><p>'+esc(p.specs||'Apple device')+'</p><strong>'+esc(priceSummary(p))+'</strong></div><a class="finder-action" href="/item.html?id='+encodeURIComponent(p.id)+'">View details →</a></article>';
   if(mode==='sell')return '<article class="finder-card"><div><small>SELL / TRADE IN</small><h2>'+esc(name)+'</h2><p>Request a valuation for your exact device. Final offer depends on condition, storage, battery health and inspection.</p></div><a class="finder-action" target="_blank" rel="noopener" href="'+wa('Hello Apple Store Uganda, I want to sell or trade in my '+name+'. Please tell me what photos and condition details you need for a valuation.')+'">Request valuation →</a></article>';
-  var links=services.map(function(s){return '<a href="'+repairHref(p,s[1])+'">'+esc(s[0])+' <span>›</span></a>';}).join('');
+  var links=serviceOptions(p).map(function(s){return '<a href="'+repairHref(p,s[1])+'">'+esc(s[0])+' <span>›</span></a>';}).join('');
   return '<article class="finder-card finder-repair"><div><small>REPAIR OPTIONS · '+esc(p.category.toUpperCase())+'</small><h2>'+esc(name)+'</h2><p>Choose the fault below. Listed prices are guide prices; diagnosis is required for uncertain faults.</p></div><div class="finder-repair-links">'+links+'</div></article>';
  }).join('');
 }
