@@ -66,7 +66,7 @@ function business() {
     '@id': BUSINESS,
     name: site.name,
     url: site.url + '/',
-    logo: site.url + '/logo.png',
+    logo: site.url + '/assets/img/brand/logo-horizontal.svg',
     image: site.url + '/assets/img/brand/og-dark.jpg',
     telephone: site.phoneE164,
     description: 'Independent shop in Kampala selling brand new and UK used Apple products, with buying, selling, swapping and repair services.',
