@@ -317,7 +317,10 @@ ${P.bottom(site)}
 </body>
 </html>`);
 
-const urls = ['/', ...allPages.map((p) => p.path)];
+const detailUrls = products.map((p) => '/item.html?id=' + encodeURIComponent(p.id)).concat(
+  allPages.flatMap((p) => (p.tables || []).flatMap((t) => t.rows.map((r) => r.href).filter(Boolean)))
+);
+const urls = [...new Set(['/', ...allPages.map((p) => p.path), ...detailUrls])];
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => `  <url>\n    <loc>${site.url}${u}</loc>\n    <lastmod>${site.lastUpdated}</lastmod>\n  </url>`).join('\n')}
