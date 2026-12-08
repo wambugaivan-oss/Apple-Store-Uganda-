@@ -798,7 +798,8 @@
   });
 
   document.querySelectorAll('.price-table tbody tr').forEach(function (row) {
-    if (row.querySelector('th[scope="row"]:not(:has(a))')) row.style.cursor = 'pointer';
+    var heading = row.querySelector('th[scope="row"]');
+    if (heading && !heading.querySelector('a')) row.style.cursor = 'pointer';
   });
 
   window.ASU = { track: track, openWhatsApp: openWhatsApp, validPhone: validPhone, getProducts: function () { return products; } };
