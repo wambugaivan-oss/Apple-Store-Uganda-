@@ -216,8 +216,7 @@
   function pad(n) { return (n < 10 ? '0' : '') + n; }
 
   function nameLink(p, variants, cfg) {
-    var wa = waLink(cfg.whatsapp, enquiryMessage(p, variants.length === 1 ? variants[0] : null));
-    return '<a class="item-link" href="' + esc(wa) + '" target="_blank" rel="noopener" data-wa="product" data-product="' + esc(p.id) + '">' + esc(title(p)) + '</a>';
+    return '<a class="item-link" href="/item.html?id=' + encodeURIComponent(p.id) + '" data-product="' + esc(p.id) + '">' + esc(title(p)) + '</a>';
   }
 
   /* Large homepage row (iPhone lineup, Mac & iPad). */
