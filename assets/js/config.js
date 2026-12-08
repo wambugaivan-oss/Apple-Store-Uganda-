@@ -2,6 +2,7 @@
 window.ASU_CONFIG = {
   "whatsapp": "256756922058",
   "phoneDisplay": "0756 922 058",
+  "email": "",
   "gaMeasurementId": "",
   "supabaseUrl": "",
   "supabaseAnonKey": ""
