@@ -5,7 +5,9 @@
       "has": [
         {
           "type": "host",
-          "value": "apple-store-uganda\\.vercel\\.app"
+          "value": {
+            "eq": "apple-store-uganda.vercel.app"
+          }
         }
       ],
       "destination": "https://appleuganda.store/:path*",
