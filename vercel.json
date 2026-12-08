@@ -9,7 +9,7 @@
         }
       ],
       "destination": "https://appleuganda.store/:path*",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog.html",
