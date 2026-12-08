@@ -101,6 +101,7 @@ function top(site, isHome) {
   </div>
 </nav>
 </header>
+<div class="independent-notice" role="note" aria-label="Independent business notice"><p><strong>Independent Apple device retailer &amp; repair service.</strong> Apple Store Uganda is not affiliated with, authorised by, or endorsed by Apple Inc. Apple and related trademarks belong to Apple Inc.</p></div>
 <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Menu">
   <button type="button" class="mobile-close" aria-label="Close menu">✕</button>
   <a href="/iphones-uganda.html"${open('page-iphone')}>📱 iPhone</a>
