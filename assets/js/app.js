@@ -764,6 +764,43 @@
     }).then(function () { clearTimeout(timer); });
   }
 
+  /* Product cards and names open a dedicated item detail view. Cart and enquiry controls keep their own actions. */
+  document.addEventListener('click', function (e) {
+    var name = e.target.closest ? e.target.closest('.item-link[data-product]') : null;
+    if (name) {
+      e.preventDefault();
+      window.location.href = '/item.html?id=' + encodeURIComponent(name.getAttribute('data-product'));
+      return;
+    }
+    var card = e.target.closest ? e.target.closest('.prod-item[data-view], .catalog-item[data-view], .cat-prod-card[data-view]') : null;
+    if (!card || (e.target.closest && e.target.closest('a,button,input,select,textarea,label'))) return;
+    var id = card.getAttribute('data-view');
+    if (id) window.location.href = '/item.html?id=' + encodeURIComponent(id);
+  });
+
+  /* A repair price row opens the exact model/part detail; WhatsApp links remain direct enquiries. */
+  document.addEventListener('click', function (e) {
+    var row = e.target.closest ? e.target.closest('.price-table tbody tr') : null;
+    if (!row || (e.target.closest && e.target.closest('a,button'))) return;
+    var section = row.closest('section.catalog');
+    if (!section) return;
+    var heading = section.querySelector('h2');
+    var th = row.querySelector('th[scope="row"]');
+    if (!heading || !th || th.querySelector('a')) return;
+    var model = heading.textContent.trim().replace(/\\s+repair prices$/i, '');
+    if (/^iPhone screen & battery replacement$/i.test(model) || /^Other iPhone repairs$/i.test(model)) model = 'iPhone';
+    var clone = th.cloneNode(true);
+    var detail = clone.querySelector('.price-detail');
+    if (detail) detail.remove();
+    var part = clone.textContent.trim();
+    if (!model || !part) return;
+    window.location.href = '/repair-detail.html?model=' + encodeURIComponent(model) + '&part=' + encodeURIComponent(part);
+  });
+
+  document.querySelectorAll('.price-table tbody tr').forEach(function (row) {
+    if (row.querySelector('th[scope="row"]:not(:has(a))')) row.style.cursor = 'pointer';
+  });
+
   window.ASU = { track: track, openWhatsApp: openWhatsApp, validPhone: validPhone, getProducts: function () { return products; } };
 
   $$('.cat-page-overlay, .cart-overlay, .checkout-overlay, .mobile-menu').forEach(function (el) { el.setAttribute('inert', ''); });
