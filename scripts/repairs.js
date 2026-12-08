@@ -236,6 +236,7 @@ function modelPage(site, data, products, model, index) {
     const price = priceFor(data, model, key);
     return {
       name: label, detail: detail + (price.value && time ? ' · fitting about ' + time : ''), price: price.text, value: price.value,
+      href: '/repair-detail.html?model=' + encodeURIComponent(n) + '&part=' + encodeURIComponent(label),
       wa: `Hello Apple Store Uganda, I need help with my ${n}: ${label}. Price shown: ${price.text}. Is the part available?`
     };
   });
@@ -258,6 +259,7 @@ function deviceTables(data, device) {
     id: 'prices-' + slug(o.name), heading: o.name + ' repair prices', note: priceNote(data), columns: ['Repair', 'Price'],
     rows: o.parts.map(([part, price, time]) => ({
       name: part, detail: 'Typical fitting time: ' + time, price: ugx(price), value: price,
+      href: '/repair-detail.html?model=' + encodeURIComponent(o.name) + '&part=' + encodeURIComponent(part),
       wa: `Hello Apple Store Uganda, I need a repair: ${o.name}, ${part}. Price shown: ${ugx(price)}. Is the part available?`
     }))
   }));
