@@ -1,0 +1,32 @@
+(function(){
+'use strict';
+var root=document.getElementById('itemDetail');
+var cfg=window.ASU_CONFIG||{};
+var products=window.ASU_PRODUCTS||[];
+var params=new URLSearchParams(window.location.search);
+var id=params.get('id');
+function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function money(v){return typeof v==='number'&&isFinite(v)&&v>0?'UGX '+Math.round(v).toLocaleString('en-US'):'Price on request';}
+function stock(v){return ({in_stock:'In stock',out_of_stock:'Currently out of stock',on_request:'Available on request',unknown:'Please confirm availability'})[v]||'Please confirm availability';}
+function label(v){return v==='new'?'Brand New':v==='uk-used'?'UK Used':v;}
+function category(v){return ({iphone:'iPhone',mac:'Mac',ipad:'iPad',airpods:'AirPods',watch:'Apple Watch',accessory:'Accessory'})[v]||v;}
+var p=products.find(function(x){return x.id===id;});
+if(!p){root.innerHTML='<div class="detail-error"><h1>Product not found</h1><p>The item may have been updated or removed from the catalogue.</p><a class="btn-dark" href="/#catalog">Back to catalogue</a></div>';return;}
+var name=p.name+(p.storage&&p.name.indexOf(p.storage)===-1?' '+p.storage:'');
+var variants=Array.isArray(p.variants)?p.variants:[];
+var conditions=variants.map(function(v){return label(v.condition);}).join(' / ');
+var description=p.description||('This listing is for '+name+'. The specifications below are taken from the current Apple Store Uganda catalogue record. Exact stock, colour, condition and included accessories are confirmed with the store before payment.');
+var waText='Hello Apple Store Uganda, I would like details about '+name+'. Please confirm availability, colour, condition, warranty and final price.';
+var wa='https://wa.me/'+(cfg.whatsapp||'256756922058')+'?text='+encodeURIComponent(waText);
+var email=cfg.email||'';
+var specs=[['Brand',p.brand||'Apple'],['Model',p.model||p.name],['Category',category(p.category)],['Storage',p.storage||'Not specified in this listing'],['RAM',p.ram||'Not specified in this listing'],['Condition options',conditions||'Confirm with the store'],['Product ID',p.id],['Swap option',p.swap_option?'Enquiries accepted; value after inspection':'Confirm with the store']];
+if(p.tag)specs.push(['Model / range',p.tag]);
+var priceHtml=variants.map(function(v){return '<div class="detail-price"><span><strong>'+esc(label(v.condition))+'</strong><br><small class="detail-muted">'+esc(stock(v.stock))+'</small></span><strong>'+esc(money(v.price))+'</strong></div>';}).join('');
+root.innerHTML='<div class="detail-layout"><div class="detail-image" role="img" aria-label="Product image area intentionally left blank for a real product photograph"></div><div><p class="detail-kicker">'+esc(category(p.category))+' · Apple Store Uganda</p><h1 class="detail-title">'+esc(name)+'</h1><p class="detail-muted">'+esc(p.tag||'Product details')+'</p><p>'+esc(description)+'</p><div class="detail-price-list">'+(priceHtml||'<p>Ask us for the current price.</p>')+'</div><div class="detail-actions"><a class="btn-dark" href="'+esc(wa)+'" target="_blank" rel="noopener">Ask on WhatsApp</a><a class="btn-ghost" href="tel:+256756922058">Call the store</a>'+(email?'<a class="btn-ghost" href="mailto:'+esc(email)+'?subject='+encodeURIComponent('Enquiry about '+name)+'">Email</a>':'')+'</div><div class="detail-contact"><a href="tel:+256756922058">0756 922 058</a><a href="'+esc(wa)+'" target="_blank" rel="noopener">WhatsApp</a>'+(email?'<a href="mailto:'+esc(email)+'">'+esc(email)+'</a>':'<span class="detail-muted">Store email address to be added</span>')+'</div></div></div><section class="detail-sections"><div class="detail-panel"><h2>Specifications & metadata</h2><div class="detail-specs">'+specs.map(function(s){return '<div class="detail-spec"><small>'+esc(s[0])+'</small><strong>'+esc(s[1])+'</strong></div>';}).join('')+'</div>'+(p.specs?'<h3>Key specifications</h3><p>'+esc(p.specs)+'</p>':'')+'</div><div class="detail-panel"><h2>Before you buy</h2><p>Confirm the exact model, storage, colour, condition, stock status and what is included with this particular unit before paying.</p><p>For UK-used devices, ask to check battery health, Activation Lock, network lock, screen, cameras, buttons, charging and any replaced parts on the actual handset.</p><p>For brand-new devices, check the box seal, model and storage label, serial number and coverage details before opening or paying.</p><h3>Warranty & returns</h3><p>Warranty cover differs between products, conditions and repairs. Ask how long it lasts, what it covers and excludes, and have the agreed terms recorded with your receipt. Ask about any applicable return or exchange terms before payment.</p></div><div class="detail-panel"><h2>Delivery & payment</h2><p>Delivery availability, fee and timing depend on your location and are confirmed before you agree. Shop collection is also available in Kampala.</p><p>This website does not take payments. Do not send money until the store has confirmed availability, the final price and the payment arrangement.</p></div><div class="detail-panel"><h2>Product enquiry</h2><p>Send the product name and storage in your enquiry. The store will confirm the exact unit, stock and final price before an order is accepted.</p><p><a href="/#delivery-warranty">Read the store delivery, warranty and payment information</a>.</p></div></section>';
+document.title=name+' | Specifications & Price | Apple Store Uganda';
+var desc=document.querySelector('meta[name="description"]');if(desc)desc.content=name+' details, specifications, storage, condition and listed prices in Kampala, Uganda. Confirm availability with Apple Store Uganda.';
+var canonical=document.querySelector('link[rel="canonical"]');if(canonical)canonical.href='https://appleuganda.store/item.html?id='+encodeURIComponent(id);
+var footerEmail=document.getElementById('footerEmail');if(footerEmail&&email)footerEmail.innerHTML=' · <a href="mailto:'+esc(email)+'">'+esc(email)+'</a>';
+var schema={'@context':'https://schema.org','@type':'Product','name':name,'brand':{'@type':'Brand','name':p.brand||'Apple'},'description':description,'sku':p.id,'category':category(p.category)};
+var script=document.createElement('script');script.type='application/ld+json';script.textContent=JSON.stringify(schema);document.head.appendChild(script);
+})();
