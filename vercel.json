@@ -41,5 +41,19 @@
         }
       ]
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/logo.png",
+      "destination": "/assets/img/brand/logo-horizontal.svg"
+    },
+    {
+      "source": "/favicon.ico",
+      "destination": "/assets/img/brand/favicon.svg"
+    },
+    {
+      "source": "/site.webmanifest",
+      "destination": "/assets/img/brand/site.webmanifest"
+    }
   ]
 }
