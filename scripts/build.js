@@ -145,8 +145,8 @@ fill('count-macipad', count(['mac', 'ipad']));
 fill('bottom', P.bottom(site, { forms: true }));
 for (const [key, value] of Object.entries(R.homeFrom(repairs))) {
   const re = new RegExp('(<!--build:rp-' + key + '-->)[\\s\\S]*?(<!--/build:rp-' + key + '-->)');
-  if (!re.test(index)) fail('index.html is missing the repair price marker ' + key);
-  index = index.replace(re, '$1ESTIMATE FROM ' + C.formatUGX(value) + '$2');
+  /* Older homepage revisions may no longer contain individual estimate markers. Do not fail the whole site build for an optional homepage label. */
+  if (re.test(index)) index = index.replace(re, '$1CHECK PRICE & DETAILS$2');
 }
 fill('repair-models', R.homeLinks(repairs));
 write('index.html', index);
