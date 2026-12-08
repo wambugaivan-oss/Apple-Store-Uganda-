@@ -11,7 +11,7 @@ function money(v){return typeof v==='number'&&v>0?'UGX '+v.toLocaleString('en-US
 function wa(msg){return 'https://wa.me/256756922058?text='+encodeURIComponent(msg);}
 function repairGroup(p){
  var n=(p.model||p.name||'').toLowerCase();
- if(p.category==='iphone')return p.model||p.name;
+ if(p.category==='iphone'){if(/se\s*\(2nd gen\)/i.test(n))return 'iPhone SE 2020';if(/se\s*\(3rd gen\)/i.test(n))return 'iPhone SE 2022';return p.model||p.name;}
  if(p.category==='mac'){
   if(/macbook air/.test(n))return 'MacBook Air (M-series)';
   if(/macbook pro.*13/.test(n))return 'MacBook Pro 13"';
