@@ -65,5 +65,5 @@ var serviceSchema={'@context':'https://schema.org','@type':'Service','name':titl
 if(typeof price==='number'&&price>0&&model!=='iPhone'){serviceSchema.offers={'@type':'Offer','price':price,'priceCurrency':'UGX','url':can.href,'seller':{'@type':'Organization','name':'Apple Store Uganda'}};}
 var ld=document.createElement('script');ld.type='application/ld+json';ld.textContent=JSON.stringify(serviceSchema);document.head.appendChild(ld);
 }
-fetch('/data/repairs.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('Repair data unavailable');return r.json();}).then(render).catch(function(){root.innerHTML='<h1>Repair details unavailable</h1><p>Please contact the store for the current part price.</p><a href="tel:+256756922058">Call 0756 922 058</a>';});
+if(window.ASU_REPAIR_FULL){render(window.ASU_REPAIR_FULL);}else{root.innerHTML='<h1>Repair details unavailable</h1><p>Repair information could not be loaded. Please contact the store for the current part price.</p><a href="tel:+256756922058">Call 0756 922 058</a>';}
 })();
