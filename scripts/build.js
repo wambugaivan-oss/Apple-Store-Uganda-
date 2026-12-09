@@ -339,9 +339,9 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://w
 }).join('\n')}\n</urlset>`;
 
 // Stop the build rather than publishing malformed XML.
-const sitemapLocCount = [...sitemap.matchAll(/<loc>[^<]*<\\/loc>/g)].length;
+const sitemapLocCount = [...sitemap.matchAll(/<loc>[^<]*<\/loc>/g)].length;
 if (sitemapLocCount !== urls.length) fail(`sitemap has ${sitemapLocCount} <loc> entries; expected ${urls.length}`);
-if (/&(?!amp;|lt;|gt;|quot;|apos;|#\\d+;|#x[0-9a-fA-F]+;)/.test(sitemap)) fail('sitemap contains an unescaped XML ampersand');
+if (/&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-fA-F]+;)/.test(sitemap)) fail('sitemap contains an unescaped XML ampersand');
 if (!sitemap.startsWith('<?xml version="1.0" encoding="UTF-8"?>') || !sitemap.includes('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">') || !sitemap.endsWith('</urlset>')) {
   fail('sitemap XML document structure is incomplete');
 }
