@@ -321,10 +321,31 @@ const detailUrls = ['/apple-device-services-uganda.html','/apple-accessories-uga
   allPages.flatMap((p) => (p.tables || []).flatMap((t) => t.rows.map((r) => r.href).filter(Boolean)))
 );
 const urls = [...new Set(['/', ...allPages.map((p) => p.path), ...detailUrls])];
-write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((u) => `  <url>\n    <loc>${site.url}${u}</loc>\n    <lastmod>${site.lastUpdated}</lastmod>\n  </url>`).join('\n')}
-</urlset>`);
+
+// XML text must be escaped separately from HTML. Repair-detail URLs contain query
+// parameters joined with "&", which must be encoded as "&amp;" in XML.
+const xmlEscape = (value) => String(value).replace(/[&<>"']/g, (char) => ({
+  '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;'
+})[char]);
+const siteOrigin = new URL(site.url).origin;
+const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => {
+  const absolute = site.url + u;
+  let parsed;
+  try { parsed = new URL(absolute); } catch (e) { fail('invalid sitemap URL: ' + absolute); }
+  if (!/^https?:$/.test(parsed.protocol) || parsed.origin !== siteOrigin || parsed.hash) {
+    fail('sitemap URL must be an absolute same-site HTTP(S) URL without a fragment: ' + absolute);
+  }
+  return `  <url>\n    <loc>${xmlEscape(absolute)}</loc>\n    <lastmod>${xmlEscape(site.lastUpdated)}</lastmod>\n  </url>`;
+}).join('\n')}\n</urlset>`;
+
+// Stop the build rather than publishing malformed XML.
+const sitemapLocCount = [...sitemap.matchAll(/<loc>[^<]*<\\/loc>/g)].length;
+if (sitemapLocCount !== urls.length) fail(`sitemap has ${sitemapLocCount} <loc> entries; expected ${urls.length}`);
+if (/&(?!amp;|lt;|gt;|quot;|apos;|#\\d+;|#x[0-9a-fA-F]+;)/.test(sitemap)) fail('sitemap contains an unescaped XML ampersand');
+if (!sitemap.startsWith('<?xml version="1.0" encoding="UTF-8"?>') || !sitemap.includes('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">') || !sitemap.endsWith('</urlset>')) {
+  fail('sitemap XML document structure is incomplete');
+}
+write('sitemap.xml', sitemap);
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${site.url}/sitemap.xml`);
 
 const q = (v) => (v === null || v === undefined || v === '' ? 'null' : "'" + String(v).replace(/'/g, "''") + "'");
