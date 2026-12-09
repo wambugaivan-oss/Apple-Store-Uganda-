@@ -62,7 +62,7 @@ function ok(cond, name, extra) {
   const sitemapXml = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
   const decodeXml = (value) => value.replace(/&apos;/g, "'").replace(/&quot;/g, '"')
     .replace(/&gt;/g, '>').replace(/&lt;/g, '<').replace(/&amp;/g, '&');
-  const urls = [...sitemapXml.matchAll(/<loc>([\\s\\S]*?)<\\/loc>/g)].map((m) => decodeXml(m[1]).replace(site.url, ''));
+  const urls = [...sitemapXml.matchAll(/<loc>([\\s\\S]*?)<\/loc>/g)].map((m) => decodeXml(m[1]).replace(site.url, ''));
   ok(urls.length >= 12 + repairs.iphones.length, 'sitemap lists all public pages and detail URLs', urls.length);
   ok(new Set(urls).size === urls.length, 'sitemap URLs are unique', urls.length);
   const titles = new Set();
