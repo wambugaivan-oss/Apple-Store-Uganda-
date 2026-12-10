@@ -28,6 +28,18 @@ for (const p of products) {
   if (!p.id || !/^[A-Za-z0-9-]+$/.test(p.id)) fail('product id missing or invalid: ' + p.name);
   if (ids.has(p.id)) fail('duplicate product id: ' + p.id);
   ids.add(p.id);
+  if (!Array.isArray(p.images)) p.images = [];
+  for (const image of p.images) {
+    if (typeof image !== 'string' || !image.trim()) fail(p.id + ' has an empty or invalid product image entry');
+    if (image.startsWith('/')) {
+      const localImage = path.join(root, image.replace(/^\\/+/, '').split(/[?#]/)[0]);
+      if (!fs.existsSync(localImage) || !fs.statSync(localImage).isFile()) fail(p.id + ' references a missing local product image: ' + image);
+    } else {
+      let parsedImage;
+      try { parsedImage = new URL(image); } catch (e) { fail(p.id + ' has an invalid product image URL: ' + image); }
+      if (parsedImage.protocol !== 'https:') fail(p.id + ' product image URL must use HTTPS: ' + image);
+    }
+  }
   if (!C.CATEGORIES.includes(p.category)) fail(p.id + ' has unknown category ' + p.category);
   if (!p.variants.length) fail(p.id + ' has no variants');
   for (const v of p.variants) {
