@@ -559,7 +559,7 @@
       "variants": [
         {
           "condition": "new",
-          "price": 4700000,
+          "price": 4800000,
           "stock": "unknown",
           "price_confirmed": false,
           "deal": false,
@@ -586,7 +586,7 @@
       "variants": [
         {
           "condition": "new",
-          "price": 5600000,
+          "price": 4850000,
           "stock": "unknown",
           "price_confirmed": false,
           "deal": false,
@@ -613,7 +613,7 @@
       "variants": [
         {
           "condition": "new",
-          "price": 6500000,
+          "price": 5115000,
           "stock": "unknown",
           "price_confirmed": false,
           "deal": false,
