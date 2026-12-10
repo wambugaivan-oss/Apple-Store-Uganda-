@@ -165,7 +165,7 @@ function ok(cond, name, extra) {
   page = await open('/');
   ok(await visibleCount(page, '#phonesGrid .prod-item') === initialHomePhoneCount, 'mobile: initial iPhone grid shows 40 models');
   ok(await page.locator('#phonesGrid .iphone-model-grid').evaluate((e) => getComputedStyle(e).gridTemplateColumns.trim().split(/\\s+/).length === 1), 'mobile: iPhone cards use a single readable column');
-  ok(await page.locator('#phonesGrid .iphone-card-art-placeholder img').first().evaluate((e) => e.complete && e.naturalWidth > 0), 'mobile: Apple logo placeholder loads');
+  ok(await page.locator('#phonesGrid .iphone-card-photo').first().evaluate((e) => e.complete && e.naturalWidth > 0), 'mobile: model-specific phone artwork loads');
   ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), 'mobile: homepage has no horizontal overflow');
   if (await page.locator('#phonesGrid details.iphone-model-more summary').count()) await page.click('#phonesGrid details.iphone-model-more summary');
   ok(await visibleCount(page, '#phonesGrid .prod-item') === homePhoneCount, 'mobile: show all iPhone models');
