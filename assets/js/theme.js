@@ -75,6 +75,13 @@
     mobileMenu.insertBefore(mobileControl, menuWa || null);
   }
 
+  /* Keep the appearance switcher directly reachable on phones without opening the menu. */
+  if (navRight) {
+    var mobileQuickControl = makeControl('theme-control-mobile-floating');
+    mobileQuickControl.setAttribute('aria-label', 'Quick appearance setting');
+    document.body.appendChild(mobileQuickControl);
+  }
+
   if (!navRight && !mobileMenu) {
     var simpleNav = document.querySelector('.simple-repair-nav');
     var fallback = makeControl('theme-control-floating');
