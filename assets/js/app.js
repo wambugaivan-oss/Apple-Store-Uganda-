@@ -775,13 +775,14 @@
     var name = e.target.closest ? e.target.closest('.item-link[data-product]') : null;
     if (name) {
       e.preventDefault();
-      window.location.href = '/item.html?id=' + encodeURIComponent(name.getAttribute('data-product'));
+      var product = findProduct(name.getAttribute('data-product'));
+      window.location.href = product && product.seoUrl ? product.seoUrl : '/item.html?id=' + encodeURIComponent(name.getAttribute('data-product'));
       return;
     }
     var card = e.target.closest ? e.target.closest('.prod-item[data-view], .catalog-item[data-view], .cat-prod-card[data-view]') : null;
     if (!card || (e.target.closest && e.target.closest('a,button,input,select,textarea,label'))) return;
     var id = card.getAttribute('data-view');
-    if (id) window.location.href = '/item.html?id=' + encodeURIComponent(id);
+    if (id) { var product = findProduct(id); window.location.href = product && product.seoUrl ? product.seoUrl : '/item.html?id=' + encodeURIComponent(id); }
   });
 
   /* A repair price row opens the exact model/part detail; WhatsApp links remain direct enquiries. */
