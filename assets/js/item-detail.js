@@ -273,7 +273,7 @@ function renderIphone(current){
  ];
  // Describe the model and its actual catalogue variants. Offers are added only for confirmed prices.
  var productGroup={'@context':'https://schema.org','@type':'ProductGroup','@id':canonical+'#product-group','url':canonical,'name':model,'description':desc,'productGroupID':model.toLowerCase().replace(/[^a-z0-9]+/g,'-'),'brand':{'@type':'Brand','name':'Apple'},'variesBy':['https://schema.org/size','https://schema.org/itemCondition'],'hasVariant':variants};if(groupImages.length)productGroup.image=groupImages;graph.unshift(productGroup);
- var script=document.getElementById('product-detail-jsonld')||document.getElementById('product-detail-bootstrap-jsonld');if(!script){script=document.createElement('script');script.type='application/ld+json';}script.id='product-detail-jsonld';script.textContent=JSON.stringify(graph);document.head.appendChild(script);
+ var script=document.getElementById('product-detail-jsonld')||document.getElementById('product-detail-bootstrap-jsonld')||document.querySelector('script[type="application/ld+json"]');if(!script){script=document.createElement('script');script.type='application/ld+json';}script.id='product-detail-jsonld';script.textContent=JSON.stringify(graph);document.head.appendChild(script);
 }
 if(p.category==='iphone'){renderIphone(p);return;}
 var name=p.name+(p.storage&&p.name.indexOf(p.storage)===-1?' '+p.storage:'');
