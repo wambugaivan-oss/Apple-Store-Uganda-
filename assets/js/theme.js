@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var root = document.documentElement;
-  var storageKey = 'asu-appearance';
+  var storageKey = 'asu-appearance-v2';
   var preference = 'medium';
   try {
     var saved = window.localStorage.getItem(storageKey);
