@@ -60,10 +60,19 @@
 
   var IPHONE_ART_FILES = ["iphone-11-pro-max.svg","iphone-11-pro.svg","iphone-11.svg","iphone-12-mini.svg","iphone-12-pro-max.svg","iphone-12-pro.svg","iphone-12.svg","iphone-13-mini.svg","iphone-13-pro-max.svg","iphone-13-pro.svg","iphone-13.svg","iphone-14-plus.svg","iphone-14-pro-max.svg","iphone-14-pro.svg","iphone-14.svg","iphone-15-plus.svg","iphone-15-pro-max.svg","iphone-15-pro.svg","iphone-15.svg","iphone-16-plus.svg","iphone-16-pro-max.svg","iphone-16-pro.svg","iphone-16.svg","iphone-16e.svg","iphone-17-pro-max.svg","iphone-17-pro.svg","iphone-17.svg","iphone-17e.svg","iphone-18-pro-max.svg","iphone-18-pro.svg"];
   function iphoneArtPath(model) {
-    var slug = String(model || '').toLowerCase().replace(/^iphone\s*/, 'iphone-')
-      .replace(/[^a-z0-9]+/g, '-').replace(/-+/g, '-').replace(/-$/, '');
-    var file = slug + '.svg';
-    return IPHONE_ART_FILES.indexOf(file) !== -1 ? '/assets/img/iphones/' + file : '/assets/img/smartphone-illustration.svg';
+    return '/assets/img/iphones/iphone-catalog-sprite.webp';
+  }
+
+  function iphoneArtPosition(model) {
+    var key = String(model || '').toLowerCase();
+    var n = /iphone\s*(\d+)/i.exec(key);
+    var index = n ? (parseInt(n[1], 10) - 6) : 0;
+    if (/pro max/.test(key)) index += 3;
+    else if (/pro/.test(key)) index += 2;
+    else if (/plus|air|duo/.test(key)) index += 1;
+    else if (/mini|se|e$/.test(key)) index += 4;
+    index = ((index % 16) + 16) % 16;
+    return { x: (index % 4) * 100 / 3, y: Math.floor(index / 4) * 100 / 3 };
   }
 
   function waLink(number, message) {
@@ -320,8 +329,11 @@
     if (allVariants.some(function (v) { return v.condition === 'new'; })) conditions.push('Brand New');
     if (allVariants.some(function (v) { return v.condition === 'uk-used'; })) conditions.push('UK Used');
     var sample = group.products.filter(function (p) { return p.specs; })[0] || group.primary;
-    var image = group.products.reduce(function (found, p) { return found || (p.images && safeImage(p.images[0])); }, null) || iphoneArtPath(group.model);
-    var art = '<img class="iphone-card-photo" src="' + esc(image) + '" alt="Apple ' + esc(group.model) + ' product illustration" width="320" height="320" loading="lazy" decoding="async">';
+    var photo = group.products.reduce(function (found, p) { return found || (p.images && safeImage(p.images[0])); }, null);
+    var pos = iphoneArtPosition(group.model);
+    var art = photo
+      ? '<img class="iphone-card-photo" src="' + esc(photo) + '" alt="Apple ' + esc(group.model) + ' product image" width="320" height="320" loading="lazy" decoding="async">'
+      : '<div class="iphone-card-photo iphone-card-sprite" role="img" aria-label="Apple ' + esc(group.model) + ' product image" style="background-image:url(' + esc(iphoneArtPath(group.model)) + ');background-position:' + pos.x + '% ' + pos.y + '%"></div>';
     var guide = highest ? 'Market guide up to ' + formatUGX(highest) : 'Price on request';
     var href = '/item.html?id=' + encodeURIComponent(group.primary.id);
     return '<article class="prod-item iphone-model-card" data-cat="' + phoneFilter(group) + '" data-view="' + esc(group.primary.id) + '">' +
