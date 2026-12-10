@@ -840,17 +840,6 @@
         {
           "type": "query",
           "key": "id",
-          "value": "ip6s"
-        }
-      ],
-      "statusCode": 301
-    },
-    {
-      "source": "/item.html",
-      "has": [
-        {
-          "type": "query",
-          "key": "id",
           "value": "ipse3"
         }
       ],
