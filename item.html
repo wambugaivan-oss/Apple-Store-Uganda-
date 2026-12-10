@@ -44,7 +44,56 @@
  .iphone-addon{min-height:44px;font-size:.82rem;}
 }
 @media(max-width:360px){.detail-wrap{padding-inline:12px}.iphone-config{padding:12px}.iphone-colour-choice{font-size:.72rem;padding:7px 8px}}
+
+.detail-art-fallback{width:100%;height:100%;min-height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;box-sizing:border-box;color:#20242b;background:radial-gradient(circle at 50% 38%,#fff 0,#f0efec 58%,#e5e2dc 100%)}.detail-art-fallback svg{width:min(72%,320px);height:min(72%,320px);max-height:300px;filter:drop-shadow(0 18px 22px rgba(0,0,0,.12))}.detail-art-fallback span{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;opacity:.58}
 </style>
+<script src="/assets/js/catalog-data.js"></script>
+<script>
+(function(){
+  var products=window.ASU_PRODUCTS||[];
+  var id=new URLSearchParams(location.search).get('id');
+  var p=products.find(function(x){return x.id===id;});
+  function meta(selector,attr,value){
+    var el=document.querySelector(selector);
+    if(!el){el=document.createElement('meta');var m=selector.match(/\\[(name|property)="([^"]+)"\\]/);if(m)el.setAttribute(m[1],m[2]);document.head.appendChild(el);}
+    el.setAttribute(attr,value);
+  }
+  function canonical(url){
+    var el=document.querySelector('link[rel="canonical"]');
+    if(!el){el=document.createElement('link');el.rel='canonical';document.head.appendChild(el);}
+    el.href=url;
+  }
+  if(!p){
+    meta('meta[name="robots"]','content','noindex,follow');
+    document.title='Product not found | Apple Store Uganda';
+    return;
+  }
+  var model=p.model||p.name;
+  var group=p.category==='iphone'?products.filter(function(x){return x.category==='iphone'&&(x.model||x.name)===model;}):[];
+  var primary=group.length?(group.find(function(x){return (x.variants||[]).some(function(v){return v.condition==='new';});})||group[0]):p;
+  var url='https://appleuganda.store/item.html?id='+encodeURIComponent(primary.id);
+  var name=p.category==='iphone'?model:(p.name+(p.storage&&p.name.indexOf(p.storage)===-1?' '+p.storage:''));
+  var title=p.category==='iphone'?model+' Price in Uganda | Brand New & UK Used | Apple Store Uganda':name+' | Specifications & Price | Apple Store Uganda';
+  var desc=p.category==='iphone'
+    ?'Compare '+model+' prices in Uganda. Check Brand New and UK Used options, storage, colours and availability with Apple Store Uganda in Kampala.'
+    :'Explore '+name+' specifications, condition and listed price in Uganda. Confirm stock, included items and final price with Apple Store Uganda in Kampala.';
+  document.title=title;
+  meta('meta[name="description"]','content',desc);
+  meta('meta[property="og:title"]','content',title);
+  meta('meta[property="og:description"]','content',desc);
+  meta('meta[property="og:url"]','content',url);
+  meta('meta[name="twitter:card"]','content','summary_large_image');
+  meta('meta[name="twitter:title"]','content',title);
+  meta('meta[name="twitter:description"]','content',desc);
+  canonical(url);
+  var graph=[{'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[
+    {'@type':'ListItem','position':1,'name':'Home','item':'https://appleuganda.store/'},
+    {'@type':'ListItem','position':2,'name':p.category==='iphone'?'iPhones in Uganda':'Apple products','item':'https://appleuganda.store/'+(p.category==='iphone'?'iphones-uganda.html':'#catalog')},
+    {'@type':'ListItem','position':3,'name':name,'item':url}
+  ]}];
+  var ld=document.createElement('script');ld.type='application/ld+json';ld.id='product-detail-bootstrap-jsonld';ld.textContent=JSON.stringify(graph);document.head.appendChild(ld);
+})();
+</script>
 </head>
 <body class="landing">
 <header><nav id="mainNav" aria-label="Main"><a class="nav-mark" href="/"><img src="/assets/img/brand/logo-horizontal.svg" alt="Apple Store Uganda" width="176" height="40"></a><div class="nav-right"><a href="/iphones-uganda.html">iPhone</a><a href="/macbooks-uganda.html">Mac</a><a href="/ipads-uganda.html">iPad</a><a href="/iphone-repair-kampala.html">Repairs</a><a href="/#contact">Contact</a></div></nav></header>
@@ -54,6 +103,5 @@
 </main>
 <footer><div class="footer-brand"><img src="/assets/img/brand/logo-primary-white.svg" alt="Apple Store Uganda" width="260" height="60"><span>Kisa Maria, Kampala, Uganda · William Street</span></div><address class="footer-contact">Call <a href="tel:+256756922058">0756 922 058</a> · WhatsApp <a href="https://wa.me/256756922058">0756 922 058</a><span id="footerEmail"></span></address><p class="footer-legal">Apple Store Uganda is an independent business. It is not affiliated with, authorised by, or endorsed by Apple Inc. Apple and related trademarks belong to Apple Inc.</p><div class="footer-copy">© 2026 Apple Store Uganda</div></footer>
 <script src="/assets/js/config.js" defer></script>
-<script src="/assets/js/catalog-data.js" defer></script>
 <script src="/assets/js/item-detail.js" defer></script>
 </body></html>
