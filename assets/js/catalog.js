@@ -60,7 +60,7 @@
 
   var IPHONE_ART_FILES = ["iphone-11-pro-max.svg","iphone-11-pro.svg","iphone-11.svg","iphone-12-mini.svg","iphone-12-pro-max.svg","iphone-12-pro.svg","iphone-12.svg","iphone-13-mini.svg","iphone-13-pro-max.svg","iphone-13-pro.svg","iphone-13.svg","iphone-14-plus.svg","iphone-14-pro-max.svg","iphone-14-pro.svg","iphone-14.svg","iphone-15-plus.svg","iphone-15-pro-max.svg","iphone-15-pro.svg","iphone-15.svg","iphone-16-plus.svg","iphone-16-pro-max.svg","iphone-16-pro.svg","iphone-16.svg","iphone-16e.svg","iphone-17-pro-max.svg","iphone-17-pro.svg","iphone-17.svg","iphone-17e.svg","iphone-18-pro-max.svg","iphone-18-pro.svg"];
   function iphoneArtPath(model) {
-    var slug = String(model || '').toLowerCase().replace(/^iphone\\s*/, 'iphone-')
+    var slug = String(model || '').toLowerCase().replace(/^iphone\s*/, 'iphone-')
       .replace(/[^a-z0-9]+/g, '-').replace(/-+/g, '-').replace(/-$/, '');
     var file = slug + '.svg';
     return IPHONE_ART_FILES.indexOf(file) !== -1 ? '/assets/img/iphones/' + file : '/assets/img/smartphone-illustration.svg';
