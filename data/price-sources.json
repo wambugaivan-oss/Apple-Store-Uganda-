@@ -89,6 +89,10 @@
     "yotech": {
       "name": "Yo Tech Store Uganda (brand-new iPhone listing)",
       "url": "https://yotechstore.com/ug/products/apple-iphone-16-pro-max-1tb-single-sim-active"
+    },
+    "kwt": {
+      "name": "KWT Tech Mart Uganda (UK-used Apple iPhone listings)",
+      "url": "https://kwttechmart.ug/collections/apple-iphones"
     }
   },
   "changes": [
@@ -1547,6 +1551,78 @@
       "price": 5115000,
       "source": "yotech",
       "note": "Market guide only; Highest verified brand-new Kampala retail listing found for 1TB."
+    },
+    {
+      "id": "ip15pm",
+      "condition": "uk-used",
+      "previous": 3100000,
+      "price": 3967500,
+      "source": "kwt",
+      "note": "Market guide only; highest published UK-used Ugandan retailer listing found. iPhone 15 Pro Max 256GB UK Used listing. Verify availability and exact storage before quoting."
+    },
+    {
+      "id": "ip15p",
+      "condition": "uk-used",
+      "previous": 2900000,
+      "price": 3507500,
+      "source": "kwt",
+      "note": "Market guide only; highest published UK-used Ugandan retailer listing found. iPhone 15 Pro 256GB UK Used listing. Verify availability and exact storage before quoting."
+    },
+    {
+      "id": "ip15plus",
+      "condition": "uk-used",
+      "previous": null,
+      "price": 3162500,
+      "source": "kwt",
+      "note": "Market guide only; highest published UK-used Ugandan retailer listing found. iPhone 15 Plus 256GB UK Used listing. Verify availability and exact storage before quoting."
+    },
+    {
+      "id": "ip15",
+      "condition": "uk-used",
+      "previous": 2100000,
+      "price": 2645000,
+      "source": "kwt",
+      "note": "Market guide only; highest published UK-used Ugandan retailer listing found. iPhone 15 256GB UK Used listing. Verify availability and exact storage before quoting."
+    },
+    {
+      "id": "ip14pm",
+      "condition": "uk-used",
+      "previous": 2700000,
+      "price": 3450000,
+      "source": "kwt",
+      "note": "Market guide only; highest published UK-used Ugandan retailer listing found. iPhone 14 Pro Max 512GB UK Used listing. Verify availability and exact storage before quoting."
+    },
+    {
+      "id": "ip12pm",
+      "condition": "uk-used",
+      "previous": 1650000,
+      "price": 2012500,
+      "source": "kwt",
+      "note": "Market guide only; highest published UK-used Ugandan retailer listing found. iPhone 12 Pro Max 256GB UK Used listing. Verify availability and exact storage before quoting."
+    },
+    {
+      "id": "ip12",
+      "condition": "uk-used",
+      "previous": 1150000,
+      "price": 1380000,
+      "source": "kwt",
+      "note": "Market guide only; highest published UK-used Ugandan retailer listing found. iPhone 12 256GB UK Used listing. Verify availability and exact storage before quoting."
+    },
+    {
+      "id": "ip11",
+      "condition": "uk-used",
+      "previous": 1000000,
+      "price": 1069500,
+      "source": "kwt",
+      "note": "Market guide only; highest published UK-used Ugandan retailer listing found. iPhone 11 128GB UK Used listing. Verify availability and exact storage before quoting."
+    },
+    {
+      "id": "ip11p",
+      "condition": "uk-used",
+      "previous": 1150000,
+      "price": 1207500,
+      "source": "kwt",
+      "note": "Market guide only; highest published UK-used Ugandan retailer listing found. iPhone 11 Pro 64GB UK Used listing. Verify availability and exact storage before quoting."
     }
   ]
 }
