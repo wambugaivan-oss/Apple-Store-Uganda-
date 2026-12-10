@@ -3155,3 +3155,12 @@ body { background: var(--bg); color: var(--dark); }
  .hero-search button{min-width:44px;min-height:44px;padding:0 12px;}
  .hero-search button span{display:none;}
 }
+
+
+/* The appearance selector is desktop-only; hide every variant on phone and tablet layouts. */
+@media (max-width: 900px) {
+  .theme-control,
+  .theme-control-mobile,
+  .theme-control-mobile-floating,
+  .theme-control-floating { display: none !important; }
+}
