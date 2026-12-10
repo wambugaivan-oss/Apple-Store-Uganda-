@@ -191,7 +191,7 @@ function renderProductPage(page) {
   html = html.replace(/<script src="\/assets\/js\/catalog-data\.js"><\/script>\s*<script>[\s\S]*?<\/script>/, '');
   html = html.replace('</head>', '<link rel="canonical" href="' + esc(url) + '"><meta property="og:title" content="' + esc(title) + '"><meta property="og:description" content="' + esc(description) + '"><meta property="og:url" content="' + esc(url) + '">' +
     (image ? '<meta property="og:image" content="' + esc(image.startsWith('/') ? site.url + image : image) + '">' : '') +
-    '<script type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c') + '</script></head>');
+    '<script id="product-detail-jsonld" type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c') + '</script></head>');
   html = html.replace('<body class="landing">', '<body class="landing" data-product-id="' + esc(p.id) + '" data-product-url="' + esc(url) + '">');
   html = html.replace('<div id="itemDetail" aria-live="polite"><div class="detail-error"><p>Loading product details…</p></div></div>', '<div id="itemDetail" aria-live="polite">' + intro + '</div>');
   html = html.replace('<script src="/assets/js/item-detail.js" defer></script>', '<script src="/assets/js/catalog-data.js" defer></script>\n<script src="/assets/js/item-detail.js" defer></script>');
@@ -229,7 +229,7 @@ function renderRepairDetailPage(page) {
     if (end < 0) fail('repair detail metadata script is not closed');
     html = html.slice(0, start) + html.slice(end + 9);
   }
-  html = html.replace('</head>', '<link rel="canonical" href="' + esc(url) + '"><meta property="og:title" content="' + esc(title) + '"><meta property="og:description" content="' + esc(description) + '"><meta property="og:url" content="' + esc(url) + '"><script type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c') + '</script></head>');
+  html = html.replace('</head>', '<link rel="canonical" href="' + esc(url) + '"><meta property="og:title" content="' + esc(title) + '"><meta property="og:description" content="' + esc(description) + '"><meta property="og:url" content="' + esc(url) + '"><script id="repair-detail-jsonld" type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c') + '</script></head>');
   html = html.replace('<body class="landing">', '<body class="landing" data-repair-model="' + esc(page.model) + '" data-repair-part="' + esc(page.part) + '" data-repair-url="' + esc(page.path) + '">');
   html = html.replace(/<main class="detail-wrap" id="repairDetail">[\s\S]*?<\/main>/, '<main class="detail-wrap" id="repairDetail"><nav class="breadcrumbs"><ol><li><a href="/">Home</a></li><li><a href="/repair-service.html">Repairs</a></li><li aria-current="page">' + esc(page.model + ' ' + page.part) + '</li></ol></nav>' + intro + '</main>');
   write('repair-details/' + page.path.split('/').pop(), html);
