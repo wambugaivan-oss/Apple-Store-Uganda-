@@ -171,7 +171,7 @@ function bottom(site, opts) {
 <script src="/assets/js/config.js" defer></script>
 <script src="/assets/js/catalog-data.js" defer></script>
 <script src="/assets/js/catalog.js" defer></script>
-<script src="/assets/js/app.js" defer></script>${opts.forms ? '\n<script src="/assets/js/repair-data.js" defer></script>\n<script src="/assets/js/forms.js" defer></script>' : ''}`;
+<script src="/assets/js/app.js" defer></script>${opts.forms ? '\n<script src="/assets/js/repair-data.js" defer></script>\n<script src="/assets/js/forms.js" defer></script>\n<script src="/assets/js/hero-search.js" defer></script>' : ''}`;
 }
 
 module.exports = { head, top, bottom, shopOverlays, waIcon, PAGE_LINKS };
