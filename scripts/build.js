@@ -88,7 +88,7 @@ const repairDetailUrls = Object.fromEntries(repairDetailPages.map((page) => [pag
  * consolidating them onto the clean static pages. */
 const vercelConfig = JSON.parse(read('vercel.json'));
 const retainedRedirects = (vercelConfig.redirects || []).filter((rule) => rule.source !== '/item.html' && rule.source !== '/repair-detail.html');
-const productRedirects = products.map((p) => ({
+const productRedirects = products.filter((p) => p.seoUrl).map((p) => ({
   source: '/item.html',
   has: [{ type: 'query', key: 'id', value: p.id }],
   destination: p.seoUrl,
