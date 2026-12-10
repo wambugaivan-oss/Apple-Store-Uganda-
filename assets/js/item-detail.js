@@ -241,17 +241,22 @@ function renderIphone(current){
  var variants=[];
  group.forEach(function(product){
   (product.variants||[]).forEach(function(v){
+   // Only expose Product variants with a genuine, confirmed selling price.
+   // Guide prices remain visible to shoppers but are not Product rich-result offers.
+   if(v.price_confirmed!==true||typeof v.price!=='number'||!isFinite(v.price)||v.price<=0)return;
    var variant={'@type':'Product','name':product.name+(product.storage?' '+product.storage:''),'sku':product.id+'-'+v.condition,'brand':{'@type':'Brand','name':'Apple'},'description':product.description||product.specs||description};
    if(product.storage)variant.size=product.storage;
    variant.additionalProperty=[{'@type':'PropertyValue','name':'Condition','value':label(v.condition)}];
-   if(v.price_confirmed===true&&typeof v.price==='number'&&v.price>0){variant.offers={'@type':'Offer','price':v.price,'priceCurrency':'UGX','url':canonical,'itemCondition':'https://schema.org/'+(v.condition==='new'?'NewCondition':'UsedCondition'),'seller':{'@type':'Organization','name':'Apple Store Uganda'}};}
+   variant.offers={'@type':'Offer','price':v.price,'priceCurrency':'UGX','url':canonical,'itemCondition':'https://schema.org/'+(v.condition==='new'?'NewCondition':'UsedCondition'),'seller':{'@type':'Organization','name':'Apple Store Uganda'}};
    variants.push(variant);
   });
  });
+ // Breadcrumbs remain available even when no confirmed price is published.
  var graph=[
-  {'@context':'https://schema.org','@type':'ProductGroup','@id':canonical+'#product-group','url':canonical,'name':model,'description':desc,'productGroupID':model.toLowerCase().replace(/[^a-z0-9]+/g,'-'),'brand':{'@type':'Brand','name':'Apple'},'variesBy':['https://schema.org/size','https://schema.org/itemCondition'],'hasVariant':variants},
   {'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Home','item':'https://appleuganda.store/'},{'@type':'ListItem','position':2,'name':'iPhones in Uganda','item':'https://appleuganda.store/iphones-uganda.html'},{'@type':'ListItem','position':3,'name':model+' price in Uganda','item':canonical}]}
  ];
+ // Only emit a ProductGroup when every included variant has a genuine Offer.
+ if(variants.length)graph.unshift({'@context':'https://schema.org','@type':'ProductGroup','@id':canonical+'#product-group','url':canonical,'name':model,'description':desc,'productGroupID':model.toLowerCase().replace(/[^a-z0-9]+/g,'-'),'brand':{'@type':'Brand','name':'Apple'},'variesBy':['https://schema.org/size','https://schema.org/itemCondition'],'hasVariant':variants});
  var script=document.createElement('script');script.type='application/ld+json';script.textContent=JSON.stringify(graph);document.head.appendChild(script);
 }
 if(p.category==='iphone'){renderIphone(p);return;}
@@ -274,8 +279,16 @@ var canonical=setCanonical('https://appleuganda.store/item.html?id='+encodeURICo
 setMeta('meta[property="og:title"]','content',name+' | Apple Store Uganda');setMeta('meta[property="og:description"]','content',name+' specifications, condition and price details in Kampala. Confirm availability with Apple Store Uganda.');setMeta('meta[property="og:url"]','content',canonical);
 setMeta('meta[name="twitter:title"]','content',name+' | Apple Store Uganda');setMeta('meta[name="twitter:description"]','content',name+' specifications, condition and price details in Kampala.');
 var footerEmail=document.getElementById('footerEmail');if(footerEmail&&email)footerEmail.innerHTML=' · <a href="mailto:'+esc(email)+'">'+esc(email)+'</a>';
-var schema={'@context':'https://schema.org','@type':'Product','@id':canonical+'#product','url':canonical,'name':name,'brand':{'@type':'Brand','name':p.brand||'Apple'},'description':description,'sku':p.id,'category':category(p.category)};
-var confirmed=variants.filter(function(v){return v.price_confirmed===true&&typeof v.price==='number'&&v.price>0;});if(confirmed.length){schema.offers=confirmed.map(function(v){var offer={'@type':'Offer','url':canonical,'price':v.price,'priceCurrency':'UGX','itemCondition':'https://schema.org/'+(v.condition==='new'?'NewCondition':'UsedCondition'),'seller':{'@type':'Organization','name':'Apple Store Uganda'}};var av={in_stock:'InStock',out_of_stock:'OutOfStock',on_request:'BackOrder'}[v.stock];if(av)offer.availability='https://schema.org/'+av;return offer;});}if(Array.isArray(p.images)&&p.images.length)schema.image=p.images.map(function(u){return u.charAt(0)==='/'?'https://appleuganda.store'+u:u;});
+var confirmed=variants.filter(function(v){return v.price_confirmed===true&&typeof v.price==='number'&&isFinite(v.price)&&v.price>0;});
+var graph=[{'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Home','item':'https://appleuganda.store/'},{'@type':'ListItem','position':2,'name':'Products','item':'https://appleuganda.store/#catalog'},{'@type':'ListItem','position':3,'name':name,'item':canonical}]}];
+// Product rich results need a genuine Offer, review or aggregate rating.
+// Never fabricate prices, reviews or ratings to qualify.
+if(confirmed.length){
+ var schema={'@context':'https://schema.org','@type':'Product','@id':canonical+'#product','url':canonical,'name':name,'brand':{'@type':'Brand','name':p.brand||'Apple'},'description':description,'sku':p.id,'category':category(p.category)};
+ schema.offers=confirmed.map(function(v){var offer={'@type':'Offer','url':canonical,'price':v.price,'priceCurrency':'UGX','itemCondition':'https://schema.org/'+(v.condition==='new'?'NewCondition':'UsedCondition'),'seller':{'@type':'Organization','name':'Apple Store Uganda'}};var av={in_stock:'InStock',out_of_stock:'OutOfStock',on_request:'BackOrder'}[v.stock];if(av)offer.availability='https://schema.org/'+av;return offer;});
+ if(Array.isArray(p.images)&&p.images.length)schema.image=p.images.map(function(u){return u.charAt(0)==='/'?'https://appleuganda.store'+u:u;});
+ graph.unshift(schema);
+}
 var genericBuy=document.getElementById('genericBuy');
 var genericWhatsApp=document.getElementById('genericWhatsApp');
 function updateGenericAccessoryLinks(){
@@ -285,5 +298,5 @@ function updateGenericAccessoryLinks(){
  genericWhatsApp.href=waLink(waText+suffix);
 }
 loadAccessoryOptions('genericAccessoryOptions',p.category,updateGenericAccessoryLinks);
-var script=document.createElement('script');script.type='application/ld+json';script.textContent=JSON.stringify(schema);document.head.appendChild(script);
+var script=document.createElement('script');script.type='application/ld+json';script.textContent=JSON.stringify(graph);document.head.appendChild(script);
 })();
