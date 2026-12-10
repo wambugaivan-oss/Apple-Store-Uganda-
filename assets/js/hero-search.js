@@ -108,8 +108,20 @@ function collect(q){
  pages.forEach(function(p){addResult(found,{title:p.title,desc:'Website page',url:p.url,type:'Page',search:p.title+' '+p.terms},q);});
  return found.sort(function(a,b){return b.score-a.score||a.title.localeCompare(b.title);}).slice(0,10);
 }
+function activate(){
+ form.classList.add('is-active');
+ var hero=form.closest('.hero-search-enabled');if(hero)hero.classList.add('search-active');
+ document.body.classList.add('site-search-active');
+}
+function deactivate(){
+ form.classList.remove('is-active');
+ var hero=form.closest('.hero-search-enabled');if(hero)hero.classList.remove('search-active');
+ document.body.classList.remove('site-search-active');
+ panel.hidden=true;
+}
 function show(){
  var q=input.value.trim();
+ if(document.activeElement===input||q.length>=2)activate();
  if(q.length<2){panel.hidden=true;panel.innerHTML='';return;}
  if(!ready){panel.hidden=false;panel.innerHTML='<div class="hero-search-empty">Loading the store catalogue…</div>';return;}
  var results=collect(q);
@@ -131,7 +143,7 @@ Promise.all([
  if(input.value.trim().length>=2)show();
 });
 input.addEventListener('input',show);
-input.addEventListener('focus',show);
+input.addEventListener('focus',function(){activate();show();});
 form.addEventListener('submit',function(e){
  e.preventDefault();
  if(!input.value.trim()){input.focus();return;}
@@ -140,6 +152,7 @@ form.addEventListener('submit',function(e){
  if(results.length===1){window.location.href=results[0].url;return;}
  show();
 });
-document.addEventListener('click',function(e){if(!form.contains(e.target))panel.hidden=true;});
-input.addEventListener('keydown',function(e){if(e.key==='Escape'){panel.hidden=true;input.blur();}});
+document.addEventListener('click',function(e){if(!form.contains(e.target))deactivate();});
+input.addEventListener('keydown',function(e){if(e.key==='Escape'){deactivate();input.blur();}});
+form.addEventListener('focusout',function(){window.setTimeout(function(){if(!form.contains(document.activeElement)&&!panel.contains(document.activeElement))deactivate();},0);});
 })();
