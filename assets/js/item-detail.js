@@ -257,11 +257,12 @@ function renderIphone(current){
    // Only expose Product variants with a genuine, confirmed selling price.
    // Guide prices remain visible to shoppers but are not Product rich-result offers.
    var variantImages=imageUrls(product.images);
-   if(v.price_confirmed!==true||typeof v.price!=='number'||!isFinite(v.price)||v.price<=0||!variantImages.length)return;
-   var variant={'@type':'Product','name':product.name+(product.storage?' '+product.storage:''),'sku':product.id+'-'+v.condition,'brand':{'@type':'Brand','name':'Apple'},'description':product.description||product.specs||description,'image':variantImages};
+   var hasOffer=v.price_confirmed===true&&typeof v.price==='number'&&isFinite(v.price)&&v.price>0;
+   var variant={'@type':'Product','name':product.name+(product.storage?' '+product.storage:''),'sku':product.id+'-'+v.condition,'brand':{'@type':'Brand','name':'Apple'},'description':product.description||product.specs||description};
+   if(variantImages.length)variant.image=variantImages;
    if(product.storage)variant.size=product.storage;
    variant.additionalProperty=[{'@type':'PropertyValue','name':'Condition','value':label(v.condition)}];
-   variant.offers={'@type':'Offer','price':v.price,'priceCurrency':'UGX','url':canonical,'itemCondition':'https://schema.org/'+(v.condition==='new'?'NewCondition':'UsedCondition'),'seller':{'@type':'Organization','name':'Apple Store Uganda'}};
+   if(hasOffer)variant.offers={'@type':'Offer','price':v.price,'priceCurrency':'UGX','url':canonical,'itemCondition':'https://schema.org/'+(v.condition==='new'?'NewCondition':'UsedCondition'),'seller':{'@type':'Organization','name':'Apple Store Uganda'}};
    variants.push(variant);
   });
  });
@@ -269,8 +270,8 @@ function renderIphone(current){
  var graph=[
   {'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Home','item':'https://appleuganda.store/'},{'@type':'ListItem','position':2,'name':'iPhones in Uganda','item':'https://appleuganda.store/iphones-uganda.html'},{'@type':'ListItem','position':3,'name':model+' price in Uganda','item':canonical}]}
  ];
- // Only emit a ProductGroup when every included variant has a genuine Offer.
- if(variants.length){var productGroup={'@context':'https://schema.org','@type':'ProductGroup','@id':canonical+'#product-group','url':canonical,'name':model,'description':desc,'productGroupID':model.toLowerCase().replace(/[^a-z0-9]+/g,'-'),'brand':{'@type':'Brand','name':'Apple'},'variesBy':['https://schema.org/size','https://schema.org/itemCondition'],'hasVariant':variants};if(groupImages.length)productGroup.image=groupImages;graph.unshift(productGroup);}
+ // Describe the model and its actual catalogue variants. Offers are added only for confirmed prices.
+ var productGroup={'@context':'https://schema.org','@type':'ProductGroup','@id':canonical+'#product-group','url':canonical,'name':model,'description':desc,'productGroupID':model.toLowerCase().replace(/[^a-z0-9]+/g,'-'),'brand':{'@type':'Brand','name':'Apple'},'variesBy':['https://schema.org/size','https://schema.org/itemCondition'],'hasVariant':variants};if(groupImages.length)productGroup.image=groupImages;graph.unshift(productGroup);
  var script=document.getElementById('product-detail-jsonld')||document.getElementById('product-detail-bootstrap-jsonld');if(!script){script=document.createElement('script');script.type='application/ld+json';}script.id='product-detail-jsonld';script.textContent=JSON.stringify(graph);document.head.appendChild(script);
 }
 if(p.category==='iphone'){renderIphone(p);return;}
@@ -296,14 +297,11 @@ setMeta('meta[name="twitter:title"]','content',name+' | Apple Store Uganda');set
 var footerEmail=document.getElementById('footerEmail');if(footerEmail&&email)footerEmail.innerHTML=' · <a href="mailto:'+esc(email)+'">'+esc(email)+'</a>';
 var confirmed=variants.filter(function(v){return v.price_confirmed===true&&typeof v.price==='number'&&isFinite(v.price)&&v.price>0;});
 var graph=[{'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Home','item':'https://appleuganda.store/'},{'@type':'ListItem','position':2,'name':'Products','item':'https://appleuganda.store/#catalog'},{'@type':'ListItem','position':3,'name':name,'item':canonical}]}];
-// Product rich results need a genuine Offer, review or aggregate rating.
-// Never fabricate prices, reviews or ratings to qualify.
-if(confirmed.length&&productImages.length){
- var schema={'@context':'https://schema.org','@type':'Product','@id':canonical+'#product','url':canonical,'name':name,'brand':{'@type':'Brand','name':p.brand||'Apple'},'description':description,'sku':p.id,'category':category(p.category)};
- schema.offers=confirmed.map(function(v){var offer={'@type':'Offer','url':canonical,'price':v.price,'priceCurrency':'UGX','itemCondition':'https://schema.org/'+(v.condition==='new'?'NewCondition':'UsedCondition'),'seller':{'@type':'Organization','name':'Apple Store Uganda'}};var av={in_stock:'InStock',out_of_stock:'OutOfStock',on_request:'BackOrder'}[v.stock];if(av)offer.availability='https://schema.org/'+av;return offer;});
- if(productImages.length)schema.image=productImages;
- graph.unshift(schema);
-}
+// Product identity is useful even when a merchant offer is not yet verified.
+var schema={'@context':'https://schema.org','@type':'Product','@id':canonical+'#product','url':canonical,'name':name,'brand':{'@type':'Brand','name':p.brand||'Apple'},'description':description,'sku':p.id,'category':category(p.category)};
+if(confirmed.length)schema.offers=confirmed.map(function(v){var offer={'@type':'Offer','url':canonical,'price':v.price,'priceCurrency':'UGX','itemCondition':'https://schema.org/'+(v.condition==='new'?'NewCondition':'UsedCondition'),'seller':{'@type':'Organization','name':'Apple Store Uganda'}};var av={in_stock:'InStock',out_of_stock:'OutOfStock',on_request:'BackOrder'}[v.stock];if(av)offer.availability='https://schema.org/'+av;return offer;});
+if(productImages.length)schema.image=productImages;
+graph.unshift(schema);
 var genericBuy=document.getElementById('genericBuy');
 var genericWhatsApp=document.getElementById('genericWhatsApp');
 function updateGenericAccessoryLinks(){
