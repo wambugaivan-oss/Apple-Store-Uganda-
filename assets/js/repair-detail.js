@@ -66,7 +66,7 @@ if(typeof price==='number'&&price>0&&model!=='iPhone'){serviceSchema.offers={'@t
 serviceSchema['@id']=can.href+'#service';serviceSchema.mainEntityOfPage=can.href;
 var repairGraph=[{'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[
  {'@type':'ListItem','position':1,'name':'Home','item':'https://appleuganda.store/'},
- {'@type':'ListItem','position':2,'name':'iPhone repair in Kampala','item':'https://appleuganda.store/iphone-repair-kampala.html'},
+ {'@type':'ListItem','position':2,'name':'Repairs','item':'https://appleuganda.store/repair-service.html'},
  {'@type':'ListItem','position':3,'name':title,'item':can.href}
 ]},serviceSchema];
 var ld=document.getElementById('repair-detail-jsonld')||document.getElementById('repair-detail-bootstrap-jsonld');if(!ld){ld=document.createElement('script');ld.type='application/ld+json';}ld.id='repair-detail-jsonld';
