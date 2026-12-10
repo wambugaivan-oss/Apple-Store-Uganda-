@@ -989,7 +989,7 @@
       "variants": [
         {
           "condition": "uk-used",
-          "price": 3100000,
+          "price": 3967500,
           "stock": "unknown",
           "price_confirmed": false,
           "deal": false
@@ -1042,7 +1042,7 @@
       "variants": [
         {
           "condition": "uk-used",
-          "price": 2900000,
+          "price": 3507500,
           "stock": "unknown",
           "price_confirmed": false,
           "deal": false,
@@ -1123,7 +1123,7 @@
       "variants": [
         {
           "condition": "uk-used",
-          "price": null,
+          "price": 3162500,
           "stock": "unknown",
           "price_confirmed": false,
           "deal": false
@@ -1203,7 +1203,7 @@
       "variants": [
         {
           "condition": "uk-used",
-          "price": 2100000,
+          "price": 2645000,
           "stock": "unknown",
           "price_confirmed": false,
           "deal": false,
@@ -1237,7 +1237,7 @@
         },
         {
           "condition": "uk-used",
-          "price": 2700000,
+          "price": 3450000,
           "stock": "unknown",
           "price_confirmed": false,
           "deal": false,
@@ -1460,7 +1460,7 @@
       "variants": [
         {
           "condition": "uk-used",
-          "price": 1650000,
+          "price": 2012500,
           "stock": "unknown",
           "price_confirmed": false,
           "deal": false,
@@ -1514,7 +1514,7 @@
       "variants": [
         {
           "condition": "uk-used",
-          "price": 1150000,
+          "price": 1380000,
           "stock": "unknown",
           "price_confirmed": false,
           "deal": false,
@@ -1595,7 +1595,7 @@
       "variants": [
         {
           "condition": "uk-used",
-          "price": 1150000,
+          "price": 1207500,
           "stock": "unknown",
           "price_confirmed": false,
           "deal": false,
@@ -1622,7 +1622,7 @@
       "variants": [
         {
           "condition": "uk-used",
-          "price": 1000000,
+          "price": 1069500,
           "stock": "unknown",
           "price_confirmed": false,
           "deal": false,
