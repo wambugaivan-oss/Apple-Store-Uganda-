@@ -180,7 +180,7 @@ productPages.forEach(renderProductPage);
 function renderRepairDetailPage(page) {
   const url = site.url + page.path;
   const title = page.model + ' ' + page.part + ' in Kampala | Repair Price & Fitting | Apple Store Uganda';
-  const description = 'Repair ' + page.model + ' in Kampala: ' + page.part + '. Guide price UGX ' + C.formatUGX(page.price) + '. Confirm part availability, fitting fee and final fitted price with Apple Store Uganda.';
+  const description = 'Repair ' + page.model + ' in Kampala: ' + page.part + '. Guide price ' + C.formatUGX(page.price) + '. Confirm part availability, fitting fee and final fitted price with Apple Store Uganda.';
   const graph = [
     { '@type': 'BreadcrumbList', '@id': url + '#breadcrumb', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: site.url + '/' },
@@ -193,8 +193,8 @@ function renderRepairDetailPage(page) {
         address: { '@type': 'PostalAddress', streetAddress: [site.location, site.street].filter(Boolean).join(', '), addressLocality: 'Kampala', addressCountry: 'UG' }},
       areaServed: { '@type': 'City', name: 'Kampala' } }
   ];
-  const message = 'Hello Apple Store Uganda, I need a repair for ' + page.model + ': ' + page.part + '. Guide price shown: UGX ' + C.formatUGX(page.price) + '. Please confirm the part, fitting/labour fee, final fitted price, availability and warranty.';
-  const intro = '<div class="repair-layout"><div class="repair-blank" role="img" aria-label="Repair part illustration placeholder"></div><div><p class="detail-kicker">Repair service · Kampala, Uganda</p><h1 class="detail-title">' + esc(page.model + ' ' + page.part) + '</h1><p>' + esc(page.detail || ('Replacement or repair of ' + page.part.toLowerCase() + ' for ' + page.model + '.')) + '</p><div class="repair-price">UGX ' + esc(C.formatUGX(page.price)) + '</div><p class="repair-muted">Guide price only. Confirm the final fitted price, part availability and warranty before approving the repair.</p><div class="repair-actions"><a class="btn-dark" href="' + esc(C.waLink(site.whatsapp, message)) + '" target="_blank" rel="noopener" data-wa="repair">Ask on WhatsApp</a><a class="btn-ghost" href="tel:' + esc(site.phoneE164) + '">Call ' + esc(site.phoneDisplay) + '</a></div><p class="repair-muted">Typical fitting time: ' + esc(page.time || 'To be confirmed after inspection') + '</p></div></div>';
+  const message = 'Hello Apple Store Uganda, I need a repair for ' + page.model + ': ' + page.part + '. Guide price shown: ' + C.formatUGX(page.price) + '. Please confirm the part, fitting/labour fee, final fitted price, availability and warranty.';
+  const intro = '<div class="repair-layout"><div class="repair-blank" role="img" aria-label="Repair part illustration placeholder"></div><div><p class="detail-kicker">Repair service · Kampala, Uganda</p><h1 class="detail-title">' + esc(page.model + ' ' + page.part) + '</h1><p>' + esc(page.detail || ('Replacement or repair of ' + page.part.toLowerCase() + ' for ' + page.model + '.')) + '</p><div class="repair-price">' + esc(C.formatUGX(page.price)) + '</div><p class="repair-muted">Guide price only. Confirm the final fitted price, part availability and warranty before approving the repair.</p><div class="repair-actions"><a class="btn-dark" href="' + esc(C.waLink(site.whatsapp, message)) + '" target="_blank" rel="noopener" data-wa="repair">Ask on WhatsApp</a><a class="btn-ghost" href="tel:' + esc(site.phoneE164) + '">Call ' + esc(site.phoneDisplay) + '</a></div><p class="repair-muted">Typical fitting time: ' + esc(page.time || 'To be confirmed after inspection') + '</p></div></div>';
   let html = read('repair-detail.html');
   html = html.replace(/<title>[\s\S]*?<\/title>/, '<title>' + esc(title) + '</title>');
   html = html.replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + esc(description) + '">');
