@@ -7,6 +7,7 @@ var model=q.get('model')||(document.body&&document.body.getAttribute('data-repai
 var part=q.get('part')||(document.body&&document.body.getAttribute('data-repair-part'))||'';
 var repairUrls=window.ASU_REPAIR_DETAIL_URLS||{};
 var repairPath=repairUrls[model+'|'+part]||'';
+if(repairPath&&location.pathname===repairPath&&location.search&&history&&history.replaceState)history.replaceState(null,'',location.pathname);
 if(repairPath&&q.has('model')&&location.pathname!==repairPath){location.replace(repairPath);return;}
 function setNoIndex(){var robots=document.querySelector('meta[name="robots"]');if(!robots){robots=document.createElement('meta');robots.name='robots';document.head.appendChild(robots);}robots.content='noindex,follow';}
 if(!repairPath)setNoIndex();
