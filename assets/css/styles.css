@@ -2865,8 +2865,8 @@ body { background: var(--bg); color: var(--dark); }
 :root[data-theme="dark"] .independent-notice strong { color: #e5e7eb; }
 :root[data-theme="dark"] .mobile-menu { background: #15171b; }
 :root[data-theme="dark"] .mobile-menu a,
-:root[data-theme="dark"] .mobile-close,
-:root[data-theme="dark"] .nav-ham span { color: #f2f1ed; background-color: #f2f1ed; }
+:root[data-theme="dark"] .mobile-close { color: #f2f1ed; }
+:root[data-theme="dark"] .nav-ham span { background-color: #f2f1ed; }
 :root[data-theme="dark"] .categories,
 :root[data-theme="dark"] .statement,
 :root[data-theme="dark"] footer,
@@ -2915,9 +2915,8 @@ body { background: var(--bg); color: var(--dark); }
   border-color: #e8e7e2;
 }
 :root[data-theme="dark"] .banner { background: #343b47; }
-:root[data-theme="dark"] .banner h2,
-:root[data-theme="dark"] .banner .btn-white { color: #171a20; }
-:root[data-theme="dark"] .banner .btn-white { background: #f2f1ed; }
+:root[data-theme="dark"] .banner h2 { color: #f2f1ed; }
+:root[data-theme="dark"] .banner .btn-white { color: #171a20; background: #f2f1ed; }
 :root[data-theme="dark"] .prod-header,
 :root[data-theme="dark"] .iphone-card-cta,
 :root[data-theme="dark"] .price-table th,
