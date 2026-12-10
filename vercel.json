@@ -17,6 +17,7880 @@
       "source": "/blog.html",
       "destination": "/",
       "permanent": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip18pm-256gb"
+        }
+      ],
+      "destination": "/products/iphone-18-pro-max.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip18pm-512gb"
+        }
+      ],
+      "destination": "/products/iphone-18-pro-max.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip18pm-1tb"
+        }
+      ],
+      "destination": "/products/iphone-18-pro-max.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip18pm-2tb"
+        }
+      ],
+      "destination": "/products/iphone-18-pro-max.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip18p-256gb"
+        }
+      ],
+      "destination": "/products/iphone-18-pro.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip18p-512gb"
+        }
+      ],
+      "destination": "/products/iphone-18-pro.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip18p-1tb"
+        }
+      ],
+      "destination": "/products/iphone-18-pro.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipduo-256gb"
+        }
+      ],
+      "destination": "/products/iphone-duo.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipduo-512gb"
+        }
+      ],
+      "destination": "/products/iphone-duo.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip17pm-256gb"
+        }
+      ],
+      "destination": "/products/iphone-17-pro-max.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip17pm-512gb"
+        }
+      ],
+      "destination": "/products/iphone-17-pro-max.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip17pm-1tb"
+        }
+      ],
+      "destination": "/products/iphone-17-pro-max.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip17p-256gb"
+        }
+      ],
+      "destination": "/products/iphone-17-pro.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip17p-512gb"
+        }
+      ],
+      "destination": "/products/iphone-17-pro.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip17p-1tb"
+        }
+      ],
+      "destination": "/products/iphone-17-pro.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipair-256gb"
+        }
+      ],
+      "destination": "/products/iphone-air.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipair-512gb"
+        }
+      ],
+      "destination": "/products/iphone-air.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip17-256gb"
+        }
+      ],
+      "destination": "/products/iphone-17.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip17-512gb"
+        }
+      ],
+      "destination": "/products/iphone-17.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip17e-256gb"
+        }
+      ],
+      "destination": "/products/iphone-17e.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip16pm-256gb"
+        }
+      ],
+      "destination": "/products/iphone-16-pro-max.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip16pm-512gb"
+        }
+      ],
+      "destination": "/products/iphone-16-pro-max.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip16pm-1tb"
+        }
+      ],
+      "destination": "/products/iphone-16-pro-max.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip16pm"
+        }
+      ],
+      "destination": "/products/iphone-16-pro-max.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip16p-256gb"
+        }
+      ],
+      "destination": "/products/iphone-16-pro.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip16p"
+        }
+      ],
+      "destination": "/products/iphone-16-pro.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip16plus-128gb"
+        }
+      ],
+      "destination": "/products/iphone-16-plus.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip16plus-256gb"
+        }
+      ],
+      "destination": "/products/iphone-16-plus.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip16plus"
+        }
+      ],
+      "destination": "/products/iphone-16-plus.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip16-128gb"
+        }
+      ],
+      "destination": "/products/iphone-16.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip16-256gb"
+        }
+      ],
+      "destination": "/products/iphone-16.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip16e"
+        }
+      ],
+      "destination": "/products/iphone-16e.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip16"
+        }
+      ],
+      "destination": "/products/iphone-16.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip15pm-256gb"
+        }
+      ],
+      "destination": "/products/iphone-15-pro-max.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip15pm-512gb"
+        }
+      ],
+      "destination": "/products/iphone-15-pro-max.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip15pm-1tb"
+        }
+      ],
+      "destination": "/products/iphone-15-pro-max.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip15pm"
+        }
+      ],
+      "destination": "/products/iphone-15-pro-max.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip15p-256gb"
+        }
+      ],
+      "destination": "/products/iphone-15-pro.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip15p"
+        }
+      ],
+      "destination": "/products/iphone-15-pro.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip15plus-128gb"
+        }
+      ],
+      "destination": "/products/iphone-15-plus.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip15plus-256gb"
+        }
+      ],
+      "destination": "/products/iphone-15-plus.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip15plus"
+        }
+      ],
+      "destination": "/products/iphone-15-plus.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip15-128gb"
+        }
+      ],
+      "destination": "/products/iphone-15.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip15-256gb"
+        }
+      ],
+      "destination": "/products/iphone-15.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip15"
+        }
+      ],
+      "destination": "/products/iphone-15.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip14pm"
+        }
+      ],
+      "destination": "/products/iphone-14-pro-max.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip14p"
+        }
+      ],
+      "destination": "/products/iphone-14-pro.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip14"
+        }
+      ],
+      "destination": "/products/iphone-14.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip14plus"
+        }
+      ],
+      "destination": "/products/iphone-14-plus.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip13pm"
+        }
+      ],
+      "destination": "/products/iphone-13-pro-max.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip13p"
+        }
+      ],
+      "destination": "/products/iphone-13-pro.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip13"
+        }
+      ],
+      "destination": "/products/iphone-13.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip13mini"
+        }
+      ],
+      "destination": "/products/iphone-13-mini.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip12pm"
+        }
+      ],
+      "destination": "/products/iphone-12-pro-max.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip12p"
+        }
+      ],
+      "destination": "/products/iphone-12-pro.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip12"
+        }
+      ],
+      "destination": "/products/iphone-12.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip12mini"
+        }
+      ],
+      "destination": "/products/iphone-12-mini.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip11pm"
+        }
+      ],
+      "destination": "/products/iphone-11-pro-max.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip11p"
+        }
+      ],
+      "destination": "/products/iphone-11-pro.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip11"
+        }
+      ],
+      "destination": "/products/iphone-11.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipxsmax"
+        }
+      ],
+      "destination": "/products/iphone-xs-max.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipxs"
+        }
+      ],
+      "destination": "/products/iphone-xs.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipxr"
+        }
+      ],
+      "destination": "/products/iphone-xr.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipx"
+        }
+      ],
+      "destination": "/products/iphone-x.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip8plus"
+        }
+      ],
+      "destination": "/products/iphone-8-plus.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip8"
+        }
+      ],
+      "destination": "/products/iphone-8.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip7plus"
+        }
+      ],
+      "destination": "/products/iphone-7-plus.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip7"
+        }
+      ],
+      "destination": "/products/iphone-7.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip6s"
+        }
+      ],
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipse3"
+        }
+      ],
+      "destination": "/products/iphone-se-3rd-gen.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipse2"
+        }
+      ],
+      "destination": "/products/iphone-se-2nd-gen.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "mbp14m6"
+        }
+      ],
+      "destination": "/products/macbook-pro-14-m6.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "mbp14oled"
+        }
+      ],
+      "destination": "/products/macbook-pro-14-oled-m5-pro-m5-max.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "mbp16oled"
+        }
+      ],
+      "destination": "/products/macbook-pro-16-oled-m5-pro-m5-max.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "mbpm5max"
+        }
+      ],
+      "destination": "/products/macbook-pro-m5-max-2tb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "mbp16m5pro"
+        }
+      ],
+      "destination": "/products/macbook-pro-16-m5-pro-2tb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "mbp14m5pro"
+        }
+      ],
+      "destination": "/products/macbook-pro-14-m5-pro-1tb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "mbp14m5-1tb"
+        }
+      ],
+      "destination": "/products/macbook-pro-14-m5-1tb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "mbp14m5-512gb"
+        }
+      ],
+      "destination": "/products/macbook-pro-14-m5-512gb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "mbp14m4pro"
+        }
+      ],
+      "destination": "/products/macbook-pro-14-m4-pro-512gb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "mba15m5"
+        }
+      ],
+      "destination": "/products/macbook-air-15-m5.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "mba13m5-1tb"
+        }
+      ],
+      "destination": "/products/macbook-air-13-m5-1tb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "mba13m5-512gb"
+        }
+      ],
+      "destination": "/products/macbook-air-13-m5-512gb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "mbneo-512gb"
+        }
+      ],
+      "destination": "/products/macbook-neo-512gb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "mbneo-256gb"
+        }
+      ],
+      "destination": "/products/macbook-neo-256gb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "mbp16m4max"
+        }
+      ],
+      "destination": "/products/macbook-pro-16-m4-max-1tb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "mbp16m4pro"
+        }
+      ],
+      "destination": "/products/macbook-pro-16-m4-pro-512gb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "mbp14m4"
+        }
+      ],
+      "destination": "/products/macbook-pro-14-m4-512gb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "mbp14m3pro"
+        }
+      ],
+      "destination": "/products/macbook-pro-14-m3-pro-512gb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "mba15m3"
+        }
+      ],
+      "destination": "/products/macbook-air-15-m3-256gb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "mba13m3"
+        }
+      ],
+      "destination": "/products/macbook-air-13-m3-256gb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "mba13m2"
+        }
+      ],
+      "destination": "/products/macbook-air-13-m2-256gb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "mba13m1"
+        }
+      ],
+      "destination": "/products/macbook-air-13-m1-256gb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "imacm6"
+        }
+      ],
+      "destination": "/products/imac-24-m6.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "macminim6"
+        }
+      ],
+      "destination": "/products/mac-mini-m6.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "macminim5pro"
+        }
+      ],
+      "destination": "/products/mac-mini-m5-pro.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "macstudio"
+        }
+      ],
+      "destination": "/products/mac-studio-m5-max-m5-ultra.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "imac24m4"
+        }
+      ],
+      "destination": "/products/imac-24-m4-256gb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "macminm4"
+        }
+      ],
+      "destination": "/products/mac-mini-m4-256gb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "macminm4pro"
+        }
+      ],
+      "destination": "/products/mac-mini-m4-pro-512gb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipadpro13m5-512gb"
+        }
+      ],
+      "destination": "/products/ipad-pro-13-m5-512gb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipadpro13m5-256gb"
+        }
+      ],
+      "destination": "/products/ipad-pro-13-m5-wi-fi-cellular-256gb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipadpro11m5c"
+        }
+      ],
+      "destination": "/products/ipad-pro-11-m5-wi-fi-cellular-256gb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipadpro11m5"
+        }
+      ],
+      "destination": "/products/ipad-pro-11-m5-wi-fi-256gb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipadpro13m4"
+        }
+      ],
+      "destination": "/products/ipad-pro-13-m4.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipadpro11m4"
+        }
+      ],
+      "destination": "/products/ipad-pro-11-m4.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipadair13m4"
+        }
+      ],
+      "destination": "/products/ipad-air-13-m4.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipadair11m4"
+        }
+      ],
+      "destination": "/products/ipad-air-11-m4-128gb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipadair13m3"
+        }
+      ],
+      "destination": "/products/ipad-air-13-m3.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipadair11m3"
+        }
+      ],
+      "destination": "/products/ipad-air-11-m3.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipadminia20"
+        }
+      ],
+      "destination": "/products/ipad-mini-a20-pro.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipadminiA17"
+        }
+      ],
+      "destination": "/products/ipad-mini-a17-pro.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipad11-128gb"
+        }
+      ],
+      "destination": "/products/ipad-11th-gen-a16-128gb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipad11-256gb"
+        }
+      ],
+      "destination": "/products/ipad-11th-gen-a16-256gb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipad10"
+        }
+      ],
+      "destination": "/products/ipad-10th-gen.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipad9"
+        }
+      ],
+      "destination": "/products/ipad-9th-gen-64gb.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipadmini6"
+        }
+      ],
+      "destination": "/products/ipad-mini-6th-gen.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ipadairs5"
+        }
+      ],
+      "destination": "/products/ipad-air-5th-gen-m1.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "airpodspro3"
+        }
+      ],
+      "destination": "/products/airpods-pro-3.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "airpods5"
+        }
+      ],
+      "destination": "/products/airpods-5.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "airpods5w"
+        }
+      ],
+      "destination": "/products/airpods-5-with-wireless-charging-case.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "airpodspro2"
+        }
+      ],
+      "destination": "/products/airpods-pro-2-usb-c.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "airpods4anc"
+        }
+      ],
+      "destination": "/products/airpods-4-anc.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "airpods4"
+        }
+      ],
+      "destination": "/products/airpods-4.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "airpodsmax"
+        }
+      ],
+      "destination": "/products/airpods-max-2024.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "airpods3"
+        }
+      ],
+      "destination": "/products/airpods-3rd-gen.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "aws12"
+        }
+      ],
+      "destination": "/products/apple-watch-series-12-42mm.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "awultra4"
+        }
+      ],
+      "destination": "/products/apple-watch-ultra-4.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "awultra3"
+        }
+      ],
+      "destination": "/products/apple-watch-ultra-3.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "awultra2"
+        }
+      ],
+      "destination": "/products/apple-watch-ultra-2.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "aws11"
+        }
+      ],
+      "destination": "/products/apple-watch-series-11-42mm.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "aws10"
+        }
+      ],
+      "destination": "/products/apple-watch-series-10.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "awse3"
+        }
+      ],
+      "destination": "/products/apple-watch-se-3-44mm.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "awse2"
+        }
+      ],
+      "destination": "/products/apple-watch-se-2.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "aws9"
+        }
+      ],
+      "destination": "/products/apple-watch-series-9.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "earpods-usbc"
+        }
+      ],
+      "destination": "/products/apple-earpods-usb-c.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "earpods-lightning"
+        }
+      ],
+      "destination": "/products/apple-earpods-lightning.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "magicmouse"
+        }
+      ],
+      "destination": "/products/apple-magic-mouse-usb-c.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "magsafe"
+        }
+      ],
+      "destination": "/products/apple-magsafe-charger-1m.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "magsafe-duo"
+        }
+      ],
+      "destination": "/products/apple-magsafe-duo-charger.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "charger30w"
+        }
+      ],
+      "destination": "/products/apple-30w-usb-c-power-adapter.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "charger70w"
+        }
+      ],
+      "destination": "/products/apple-70w-usb-c-power-adapter.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "charger140w"
+        }
+      ],
+      "destination": "/products/apple-140w-usb-c-power-adapter.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "usbc-cable2m"
+        }
+      ],
+      "destination": "/products/apple-usb-c-cable-2m.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "lightning-cable"
+        }
+      ],
+      "destination": "/products/apple-lightning-to-usb-c-cable.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "case-ip16pm-clear"
+        }
+      ],
+      "destination": "/products/apple-clear-case-iphone-16-pro-max.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "case-ip16pm-silicone"
+        }
+      ],
+      "destination": "/products/apple-silicone-case-iphone-16-pro-max.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "leather-wallet"
+        }
+      ],
+      "destination": "/products/apple-magsafe-leather-wallet.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "screenguard-ip"
+        }
+      ],
+      "destination": "/products/iphone-tempered-glass-screen-guard.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "pencil-pro"
+        }
+      ],
+      "destination": "/products/apple-pencil-pro.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "pencil-usbc"
+        }
+      ],
+      "destination": "/products/apple-pencil-usb-c.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "magic-kb-ipad"
+        }
+      ],
+      "destination": "/products/magic-keyboard-for-ipad-pro-13.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "smart-folio"
+        }
+      ],
+      "destination": "/products/apple-smart-folio-ipad-pro-13.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 17 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-17-pro-max-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 17 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-17-pro-max-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 17 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-17-pro-max-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 17 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-17-pro-max-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 17 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-17-pro-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 17 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-17-pro-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 17 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-17-pro-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 17 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-17-pro-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 17"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-17-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 17"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-17-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 17"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-17-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 17"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-17-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-pro-max-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-pro-max-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Charging port repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-pro-max-charging-port-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Back glass replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-pro-max-back-glass-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Rear camera replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-pro-max-rear-camera-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Front camera replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-pro-max-front-camera-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Earpiece speaker replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-pro-max-earpiece-speaker-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Loudspeaker replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-pro-max-loudspeaker-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Face ID repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-pro-max-face-id-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Power button repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-pro-max-power-button-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Volume button repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-pro-max-volume-button-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-pro-max-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-pro-max-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-pro-max-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-pro-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-pro-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Back glass replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-pro-back-glass-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-pro-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-pro-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-pro-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-plus-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-plus-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-plus-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-plus-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-plus-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-16-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-pro-max-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-pro-max-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Charging port repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-pro-max-charging-port-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Back glass replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-pro-max-back-glass-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Rear camera replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-pro-max-rear-camera-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Front camera replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-pro-max-front-camera-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Earpiece speaker replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-pro-max-earpiece-speaker-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Loudspeaker replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-pro-max-loudspeaker-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Face ID repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-pro-max-face-id-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Power button repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-pro-max-power-button-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Volume button repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-pro-max-volume-button-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-pro-max-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-pro-max-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-pro-max-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-pro-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-pro-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Back glass replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-pro-back-glass-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-pro-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-pro-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-pro-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-plus-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-plus-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-plus-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-plus-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-plus-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 15"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-15-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-pro-max-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-pro-max-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Charging port repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-pro-max-charging-port-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Back glass replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-pro-max-back-glass-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Rear camera replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-pro-max-rear-camera-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Front camera replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-pro-max-front-camera-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Earpiece speaker replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-pro-max-earpiece-speaker-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Loudspeaker replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-pro-max-loudspeaker-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Face ID repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-pro-max-face-id-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Power button repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-pro-max-power-button-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-pro-max-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-pro-max-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-pro-max-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-pro-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-pro-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Back glass replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-pro-back-glass-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-pro-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-pro-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-pro-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-plus-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-plus-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-plus-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-plus-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-plus-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 14"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-14-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone SE 2022"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-se-2022-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone SE 2022"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-se-2022-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone SE 2022"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-se-2022-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone SE 2022"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-se-2022-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-pro-max-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-pro-max-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Charging port repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-pro-max-charging-port-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Back glass replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-pro-max-back-glass-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Rear camera replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-pro-max-rear-camera-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Front camera replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-pro-max-front-camera-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Earpiece speaker replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-pro-max-earpiece-speaker-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Loudspeaker replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-pro-max-loudspeaker-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Face ID repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-pro-max-face-id-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Power button repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-pro-max-power-button-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-pro-max-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-pro-max-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-pro-max-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-pro-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-pro-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-pro-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-pro-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-pro-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Back glass replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-back-glass-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13 mini"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-mini-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13 mini"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-mini-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13 mini"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-mini-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13 mini"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-mini-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 13 mini"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-13-mini-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-pro-max-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-pro-max-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Charging port repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-pro-max-charging-port-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Back glass replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-pro-max-back-glass-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Rear camera replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-pro-max-rear-camera-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Front camera replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-pro-max-front-camera-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Earpiece speaker replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-pro-max-earpiece-speaker-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Loudspeaker replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-pro-max-loudspeaker-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Face ID repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-pro-max-face-id-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Power button repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-pro-max-power-button-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-pro-max-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-pro-max-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-pro-max-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-pro-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-pro-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-pro-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-pro-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-pro-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Back glass replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-back-glass-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12 mini"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-mini-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12 mini"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-mini-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12 mini"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-mini-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12 mini"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-mini-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 12 mini"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-12-mini-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone SE 2020"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-se-2020-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone SE 2020"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-se-2020-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone SE 2020"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-se-2020-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone SE 2020"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-se-2020-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 11 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-11-pro-max-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 11 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-11-pro-max-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 11 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Charging port repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-11-pro-max-charging-port-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 11 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Back glass replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-11-pro-max-back-glass-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 11 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Rear camera replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-11-pro-max-rear-camera-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 11 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Front camera replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-11-pro-max-front-camera-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 11 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Earpiece speaker replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-11-pro-max-earpiece-speaker-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 11 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Loudspeaker replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-11-pro-max-loudspeaker-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 11 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Face ID repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-11-pro-max-face-id-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 11 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Power button repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-11-pro-max-power-button-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 11 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-11-pro-max-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 11 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-11-pro-max-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 11 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-11-pro-max-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 11 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-11-pro-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 11 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-11-pro-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 11 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-11-pro-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 11 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-11-pro-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 11 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-11-pro-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 11"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-11-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 11"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-11-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 11"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Back glass replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-11-back-glass-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 11"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-11-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 11"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-11-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 11"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-11-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone XS Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-xs-max-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone XS Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-xs-max-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone XS Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Charging port repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-xs-max-charging-port-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone XS Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-xs-max-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone XS Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-xs-max-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone XS Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-xs-max-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone XS"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-xs-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone XS"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-xs-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone XS"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-xs-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone XS"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-xs-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone XS"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-xs-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone XR"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-xr-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone XR"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-xr-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone XR"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Charging port repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-xr-charging-port-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone XR"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Back glass replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-xr-back-glass-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone XR"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Rear camera replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-xr-rear-camera-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone XR"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Front camera replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-xr-front-camera-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone XR"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Loudspeaker replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-xr-loudspeaker-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone XR"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Power button repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-xr-power-button-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone XR"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-xr-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone XR"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-xr-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone XR"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-xr-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone X"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-x-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone X"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-x-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone X"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Back glass replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-x-back-glass-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone X"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Earpiece speaker replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-x-earpiece-speaker-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone X"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Face ID repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-x-face-id-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone X"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-x-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone X"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-x-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone X"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-x-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 8 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-8-plus-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 8 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-8-plus-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 8 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Charging port repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-8-plus-charging-port-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 8 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-8-plus-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 8 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-8-plus-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 8 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-8-plus-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 8"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-8-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 8"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-8-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 8"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Loudspeaker replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-8-loudspeaker-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 8"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-8-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 8"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-8-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 8"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-8-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 7 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-7-plus-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 7 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-7-plus-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 7 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-7-plus-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 7 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-7-plus-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 7 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-7-plus-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 7"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-7-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 7"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-7-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 7"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Charging port repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-7-charging-port-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 7"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-7-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 7"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-7-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 7"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-7-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 6s Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-6s-plus-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 6s Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-6s-plus-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 6s Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-6s-plus-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 6s Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-6s-plus-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 6s Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-6s-plus-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 6s"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-6s-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 6s"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-6s-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 6s"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-6s-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 6s"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-6s-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 6s"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-6s-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 6 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-6-plus-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 6 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-6-plus-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 6 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-6-plus-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 6 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-6-plus-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 6 Plus"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-6-plus-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 6"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-6-screen-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 6"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-6-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 6"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-6-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 6"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-6-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 6"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-6-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 5s"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-5s-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 5s"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-5s-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 5s"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-5s-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 5s"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-5s-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 5"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-5-battery-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 5"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "SIM card tray"
+        }
+      ],
+      "destination": "/repair-details/iphone-5-sim-card-tray.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 5"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Vibration motor replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-5-vibration-motor-replacement.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 5"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Logic board (motherboard) repair"
+        }
+      ],
+      "destination": "/repair-details/iphone-5-logic-board-motherboard-repair.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "MacBook Air (M-series)"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen (Full Assembly)"
+        }
+      ],
+      "destination": "/repair-details/macbook-air-m-series-screen-full-assembly.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "MacBook Air (M-series)"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery"
+        }
+      ],
+      "destination": "/repair-details/macbook-air-m-series-battery.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "MacBook Air (M-series)"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Charger (USB-C/MagSafe)"
+        }
+      ],
+      "destination": "/repair-details/macbook-air-m-series-charger-usb-c-magsafe.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "MacBook Air (M-series)"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Charging Port Board (USB-C/MagSafe)"
+        }
+      ],
+      "destination": "/repair-details/macbook-air-m-series-charging-port-board-usb-c-magsafe.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "MacBook Air (M-series)"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Top Case (Keyboard + Battery Housing)"
+        }
+      ],
+      "destination": "/repair-details/macbook-air-m-series-top-case-keyboard-battery-housing.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "MacBook Air (M-series)"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Trackpad"
+        }
+      ],
+      "destination": "/repair-details/macbook-air-m-series-trackpad.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "MacBook Air (M-series)"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Motherboard (Logic Board)"
+        }
+      ],
+      "destination": "/repair-details/macbook-air-m-series-motherboard-logic-board.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "MacBook Pro 13\""
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen (Full Assembly)"
+        }
+      ],
+      "destination": "/repair-details/macbook-pro-13-screen-full-assembly.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "MacBook Pro 13\""
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery"
+        }
+      ],
+      "destination": "/repair-details/macbook-pro-13-battery.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "MacBook Pro 13\""
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Charger (USB-C/MagSafe)"
+        }
+      ],
+      "destination": "/repair-details/macbook-pro-13-charger-usb-c-magsafe.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "MacBook Pro 13\""
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Charging Port Board (USB-C/MagSafe)"
+        }
+      ],
+      "destination": "/repair-details/macbook-pro-13-charging-port-board-usb-c-magsafe.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "MacBook Pro 13\""
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Top Case (Keyboard + Battery Housing)"
+        }
+      ],
+      "destination": "/repair-details/macbook-pro-13-top-case-keyboard-battery-housing.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "MacBook Pro 13\""
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Trackpad"
+        }
+      ],
+      "destination": "/repair-details/macbook-pro-13-trackpad.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "MacBook Pro 13\""
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Motherboard (Logic Board)"
+        }
+      ],
+      "destination": "/repair-details/macbook-pro-13-motherboard-logic-board.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "MacBook Pro 14\"/16\""
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen (Full Assembly)"
+        }
+      ],
+      "destination": "/repair-details/macbook-pro-14-16-screen-full-assembly.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "MacBook Pro 14\"/16\""
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery"
+        }
+      ],
+      "destination": "/repair-details/macbook-pro-14-16-battery.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "MacBook Pro 14\"/16\""
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Charger (USB-C/MagSafe)"
+        }
+      ],
+      "destination": "/repair-details/macbook-pro-14-16-charger-usb-c-magsafe.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "MacBook Pro 14\"/16\""
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Charging Port Board (USB-C/MagSafe)"
+        }
+      ],
+      "destination": "/repair-details/macbook-pro-14-16-charging-port-board-usb-c-magsafe.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "MacBook Pro 14\"/16\""
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Top Case (Keyboard + Battery Housing)"
+        }
+      ],
+      "destination": "/repair-details/macbook-pro-14-16-top-case-keyboard-battery-housing.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "MacBook Pro 14\"/16\""
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Trackpad"
+        }
+      ],
+      "destination": "/repair-details/macbook-pro-14-16-trackpad.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "MacBook Pro 14\"/16\""
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Motherboard (Logic Board)"
+        }
+      ],
+      "destination": "/repair-details/macbook-pro-14-16-motherboard-logic-board.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPad (9th/10th Gen)"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen / Digitizer"
+        }
+      ],
+      "destination": "/repair-details/ipad-9th-10th-gen-screen-digitizer.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPad (9th/10th Gen)"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery"
+        }
+      ],
+      "destination": "/repair-details/ipad-9th-10th-gen-battery.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPad (9th/10th Gen)"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Charging Port"
+        }
+      ],
+      "destination": "/repair-details/ipad-9th-10th-gen-charging-port.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPad (9th/10th Gen)"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Speaker"
+        }
+      ],
+      "destination": "/repair-details/ipad-9th-10th-gen-speaker.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPad (9th/10th Gen)"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Back Cover"
+        }
+      ],
+      "destination": "/repair-details/ipad-9th-10th-gen-back-cover.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPad (9th/10th Gen)"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Motherboard"
+        }
+      ],
+      "destination": "/repair-details/ipad-9th-10th-gen-motherboard.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPad Air"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen / Digitizer"
+        }
+      ],
+      "destination": "/repair-details/ipad-air-screen-digitizer.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPad Air"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery"
+        }
+      ],
+      "destination": "/repair-details/ipad-air-battery.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPad Air"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Charging Port"
+        }
+      ],
+      "destination": "/repair-details/ipad-air-charging-port.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPad Air"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Speaker"
+        }
+      ],
+      "destination": "/repair-details/ipad-air-speaker.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPad Air"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Back Cover"
+        }
+      ],
+      "destination": "/repair-details/ipad-air-back-cover.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPad Air"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Motherboard"
+        }
+      ],
+      "destination": "/repair-details/ipad-air-motherboard.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPad Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen / Digitizer"
+        }
+      ],
+      "destination": "/repair-details/ipad-pro-screen-digitizer.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPad Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery"
+        }
+      ],
+      "destination": "/repair-details/ipad-pro-battery.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPad Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Charging Port"
+        }
+      ],
+      "destination": "/repair-details/ipad-pro-charging-port.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPad Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Speaker"
+        }
+      ],
+      "destination": "/repair-details/ipad-pro-speaker.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPad Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Back Cover"
+        }
+      ],
+      "destination": "/repair-details/ipad-pro-back-cover.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPad Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Motherboard"
+        }
+      ],
+      "destination": "/repair-details/ipad-pro-motherboard.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "Apple Watch SE"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen / Display"
+        }
+      ],
+      "destination": "/repair-details/apple-watch-se-screen-display.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "Apple Watch SE"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery"
+        }
+      ],
+      "destination": "/repair-details/apple-watch-se-battery.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "Apple Watch SE"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Back Housing / Case"
+        }
+      ],
+      "destination": "/repair-details/apple-watch-se-back-housing-case.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "Apple Watch SE"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Button / Crown Flex Cable"
+        }
+      ],
+      "destination": "/repair-details/apple-watch-se-button-crown-flex-cable.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "Apple Watch Series (Standard)"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen / Display"
+        }
+      ],
+      "destination": "/repair-details/apple-watch-series-standard-screen-display.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "Apple Watch Series (Standard)"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery"
+        }
+      ],
+      "destination": "/repair-details/apple-watch-series-standard-battery.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "Apple Watch Series (Standard)"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Back Housing / Case"
+        }
+      ],
+      "destination": "/repair-details/apple-watch-series-standard-back-housing-case.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "Apple Watch Series (Standard)"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Button / Crown Flex Cable"
+        }
+      ],
+      "destination": "/repair-details/apple-watch-series-standard-button-crown-flex-cable.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "Apple Watch Ultra"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Screen / Display"
+        }
+      ],
+      "destination": "/repair-details/apple-watch-ultra-screen-display.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "Apple Watch Ultra"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery"
+        }
+      ],
+      "destination": "/repair-details/apple-watch-ultra-battery.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "Apple Watch Ultra"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Back Housing / Case"
+        }
+      ],
+      "destination": "/repair-details/apple-watch-ultra-back-housing-case.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "Apple Watch Ultra"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Button / Crown Flex Cable"
+        }
+      ],
+      "destination": "/repair-details/apple-watch-ultra-button-crown-flex-cable.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "AirPods (2nd/3rd Gen)"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Charging Case"
+        }
+      ],
+      "destination": "/repair-details/airpods-2nd-3rd-gen-charging-case.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "AirPods (2nd/3rd Gen)"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Single Earbud (Left or Right)"
+        }
+      ],
+      "destination": "/repair-details/airpods-2nd-3rd-gen-single-earbud-left-or-right.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "AirPods Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Charging Case"
+        }
+      ],
+      "destination": "/repair-details/airpods-pro-charging-case.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "AirPods Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Single Earbud (Left or Right)"
+        }
+      ],
+      "destination": "/repair-details/airpods-pro-single-earbud-left-or-right.html",
+      "statusCode": 301,
+      "preserveQueryParams": false
     }
   ],
   "headers": [
