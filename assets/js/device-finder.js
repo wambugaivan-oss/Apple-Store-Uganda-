@@ -72,7 +72,7 @@ function render(){
  if(!found.length){results.innerHTML='<div class="finder-empty"><h2>No exact match found</h2><p>Try a shorter model name, or contact us and we will help identify your device.</p><a class="btn-dark" href="'+wa('Hello Apple Store Uganda, please help me identify an Apple device. My search was: '+query)+'" target="_blank" rel="noopener">Ask on WhatsApp</a></div>';return;}
  results.innerHTML=found.map(function(p){
   var name=p.name+(p.storage?' · '+p.storage:'');
-  if(mode==='buy')return '<article class="finder-card"><div><small>'+esc(p.category.toUpperCase())+'</small><h2>'+esc(name)+'</h2><p>'+esc(p.specs||'Apple device')+'</p><strong>'+esc(priceSummary(p))+'</strong></div><a class="finder-action" href="/item.html?id='+encodeURIComponent(p.id)+'">View details →</a></article>';
+  if(mode==='buy')return '<article class="finder-card"><div><small>'+esc(p.category.toUpperCase())+'</small><h2>'+esc(name)+'</h2><p>'+esc(p.specs||'Apple device')+'</p><strong>'+esc(priceSummary(p))+'</strong></div><a class="finder-action" href="'+esc(p.seoUrl||('/item.html?id='+encodeURIComponent(p.id)))+'">View details →</a></article>';
   if(mode==='sell')return '<article class="finder-card"><div><small>SELL / TRADE IN</small><h2>'+esc(name)+'</h2><p>Request a valuation for your exact device. Final offer depends on condition, storage, battery health and inspection.</p></div><a class="finder-action" target="_blank" rel="noopener" href="'+wa('Hello Apple Store Uganda, I want to sell or trade in my '+name+'. Please tell me what photos and condition details you need for a valuation.')+'">Request valuation →</a></article>';
   var group=repairGroup(p);
   if(!group){
