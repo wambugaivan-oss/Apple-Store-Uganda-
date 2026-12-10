@@ -25,11 +25,11 @@ var pages=[
  {title:'Contact and Visit Apple Store Uganda',url:'/#contact',terms:'contact location address kampala william street'}
 ];
 var aliases={
- 'iphne':'iphone','iphon':'iphone','ipone':'iphone','ifone':'iphone',
- 'aple':'apple','apl':'apple','samung':'samsung','samsng':'samsung',
+ 'iphne':'iphone','iphon':'iphone','iphnoe':'iphone','ipone':'iphone','ifone':'iphone',
+ 'aple':'apple','apl':'apple','samung':'samsung','samsng':'samsung','samsun':'samsung',
  'macbok':'macbook','mackbook':'macbook','macbookk':'macbook',
  'ipda':'ipad','airpod':'airpods','airpodz':'airpods',
- 'prm':'pro','pr':'pro','maxx':'max','promax':'pro max',
+ 'prm':'pro','pr':'pro','maxx':'max','promax':'pro',
  'chargng':'charging','chargre':'charger','battr':'battery'
 };
 function norm(v){
