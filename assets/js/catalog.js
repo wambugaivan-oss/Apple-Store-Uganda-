@@ -218,7 +218,7 @@
       ? '<button type="button" class="prod-item-addcart' + (chosen.condition === 'uk-used' ? ' is-used' : '') +
         '" data-add="' + esc(p.id) + '" data-condition="' + esc(chosen.condition) +
         '" aria-label="Buy ' + esc(title(p)) + ' (' + esc(CONDITION_LABEL[chosen.condition] || chosen.condition) + ')">Buy</button>'
-      : '<a class="prod-item-addcart" href="/item.html?id=' + encodeURIComponent(p.id) +
+      : '<a class="prod-item-addcart" href="' + esc(p.seoUrl || ('/item.html?id=' + encodeURIComponent(p.id))) +
         '" aria-label="View buying options for ' + esc(title(p)) + '">Buy</a>';
     var wa = waLink(cfg.whatsapp, enquiryMessage(p, chosen));
     return '<span class="item-actions">' + buy +
@@ -237,7 +237,7 @@
   function pad(n) { return (n < 10 ? '0' : '') + n; }
 
   function nameLink(p, variants, cfg) {
-    return '<a class="item-link" href="/item.html?id=' + encodeURIComponent(p.id) + '" data-product="' + esc(p.id) + '">' + esc(title(p)) + '</a>';
+    return '<a class="item-link" href="' + esc(p.seoUrl || ('/item.html?id=' + encodeURIComponent(p.id))) + '" data-product="' + esc(p.id) + '">' + esc(title(p)) + '</a>';
   }
 
   /* Large homepage row (iPhone lineup, Mac & iPad). */
