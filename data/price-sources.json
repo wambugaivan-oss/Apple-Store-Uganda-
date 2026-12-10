@@ -77,6 +77,18 @@
     "apple-specs": {
       "name": "Apple official iPhone Compare (storage and finish options)",
       "url": "https://www.apple.com/iphone/compare/"
+    },
+    "applecenter": {
+      "name": "Apple Center Uganda (listed iPhone variants)",
+      "url": "https://applecenteruganda.com/product-category/iphones/iphone-16-pro-max/"
+    },
+    "thehub": {
+      "name": "The Hub Uganda (brand-new iPhone retail listings)",
+      "url": "https://thehub.ug/product-category/electronics/phones/mobile-phones/smartphones/iphones/"
+    },
+    "yotech": {
+      "name": "Yo Tech Store Uganda (brand-new iPhone listing)",
+      "url": "https://yotechstore.com/ug/products/apple-iphone-16-pro-max-1tb-single-sim-active"
     }
   },
   "changes": [
@@ -1511,6 +1523,30 @@
       "price": 700000,
       "source": "bagz",
       "note": "Market guide only; Specific UK-used 256GB listing; market guide only."
+    },
+    {
+      "id": "ip16pm-256gb",
+      "condition": "new",
+      "previous": 4700000,
+      "price": 4800000,
+      "source": "applecenter",
+      "note": "Market guide only; Highest verified local retailer listing found for 256GB."
+    },
+    {
+      "id": "ip16pm-512gb",
+      "condition": "new",
+      "previous": 5600000,
+      "price": 4850000,
+      "source": "thehub",
+      "note": "Market guide only; Highest current local retail listing found for 512GB."
+    },
+    {
+      "id": "ip16pm-1tb",
+      "condition": "new",
+      "previous": 6500000,
+      "price": 5115000,
+      "source": "yotech",
+      "note": "Market guide only; Highest verified brand-new Kampala retail listing found for 1TB."
     }
   ]
 }
