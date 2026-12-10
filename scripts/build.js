@@ -106,7 +106,7 @@ function productNodes(list, pageUrl) {
       if (availability) offer.availability = 'https://schema.org/' + availability;
       return offer;
     });
-    if (!offers.length) return null;
+    if (!offers.length || !p.images.length) return null;
     const node = {
       '@type': 'Product', '@id': pageUrl + '#product-' + p.id, name: p.name + (p.storage ? ' ' + p.storage : ''),
       brand: { '@type': 'Brand', name: p.brand }, description: p.description || p.specs, offers
