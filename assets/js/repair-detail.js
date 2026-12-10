@@ -62,7 +62,7 @@ function setMeta(selector,attr,value){var el=document.querySelector(selector);if
 var metaDescription=title+'. '+amount+' guide price. '+(detail||'Inspection and compatible-part repair subject to diagnosis.')+' Confirm part availability, fitting fee and warranty with Apple Store Uganda in Kampala.';
 setMeta('meta[property="og:title"]','content',title+' | Apple Store Uganda');setMeta('meta[property="og:description"]','content',metaDescription);setMeta('meta[property="og:url"]','content',can.href);setMeta('meta[name="twitter:title"]','content',title+' | Apple Store Uganda');setMeta('meta[name="twitter:description"]','content',metaDescription);
 var serviceSchema={'@context':'https://schema.org','@type':'Service','name':title,'serviceType':part,'description':metaDescription,'url':can.href,'provider':{'@type':'LocalBusiness','name':'Apple Store Uganda','telephone':'+256756922058','address':{'@type':'PostalAddress','streetAddress':'Kisa Maria, William Street','addressLocality':'Kampala','addressCountry':'UG'}},'areaServed':{'@type':'City','name':'Kampala'}};
-if(typeof price==='number'&&price>0&&model!=='iPhone'){serviceSchema.offers={'@type':'Offer','price':price,'priceCurrency':'UGX','url':can.href,'seller':{'@type':'Organization','name':'Apple Store Uganda'}};}
+// Displayed repair amounts are guide prices; fitting/labour is not itemised as a confirmed total, so omit Offer markup.
 serviceSchema['@id']=can.href+'#service';serviceSchema.mainEntityOfPage=can.href;
 var repairGraph=[{'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[
  {'@type':'ListItem','position':1,'name':'Home','item':'https://appleuganda.store/'},
