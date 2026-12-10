@@ -198,6 +198,28 @@ function ok(cond, name, extra) {
   }
   ok(listed === data.length, 'tabs show every product', [listed, data.length]);
 
+  /* ── iPhone model detail options ── */
+  page = await open('/item.html?id=ip18pm-256gb');
+  await page.waitForSelector('#iphoneCondition');
+  ok((await page.locator('h1').innerText()).includes('iPhone 18 Pro Max'), 'iPhone detail has model-specific H1');
+  ok((await page.title()).includes('Price in Uganda'), 'iPhone detail has Uganda price title');
+  ok(await page.locator('#iphoneStorage option').count() >= 4, 'iPhone detail offers storage choices');
+  ok(await page.locator('#iphoneCondition option').count() === 2, 'iPhone detail offers both conditions');
+  ok(await page.locator('.iphone-colour-choice').count() >= 3, 'iPhone detail offers colour choices');
+  ok(await page.locator('.iphone-addon').count() >= 4, 'iPhone detail offers optional accessories');
+  ok((await page.locator('#iphoneBuyNow').getAttribute('href')).startsWith('https://wa.me/' ), 'Buy Now starts an order enquiry');
+  ok((await page.locator('#iphoneWhatsApp').getAttribute('href')).startsWith('https://wa.me/' ), 'WhatsApp action opens a prefilled enquiry');
+  await page.selectOption('#iphoneStorage', '512GB');
+  ok((await page.locator('#iphoneSelectedPrice').innerText()).includes('UGX 8,900,000'), 'storage selection updates the matching Uganda guide price');
+  await page.locator('.iphone-colour-choice').nth(1).click();
+  ok(await page.locator('.iphone-colour-choice[aria-pressed="true"]').count() === 1, 'colour selection stays exclusive');
+  await page.locator('.iphone-addon input').first().check();
+  ok(decodeURIComponent(await page.locator('#iphoneBuyNow').getAttribute('href')).includes('Phone case / jacket'), 'selected accessory is included in the order message');
+  const groupSchema = await page.locator('script[type="application/ld+json"]').last().textContent();
+  ok(groupSchema.includes('ProductGroup') && groupSchema.includes('hasVariant'), 'iPhone detail exposes ProductGroup structured data');
+  ok((await page.locator('link[rel="canonical"]').getAttribute('href')).includes('item.html?id=ip18pm-256gb'), 'storage variants share the model canonical');
+  await page.context().close();
+
   /* ── Search ── */
   const results = async (q, cat = '', cond = '') => {
     await page.selectOption('#searchCategory', cat);
