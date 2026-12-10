@@ -147,7 +147,7 @@ function renderIphone(current){
  var canonical='https://appleuganda.store/item.html?id='+encodeURIComponent(primary.id);
  root.innerHTML=
  '<div class="detail-layout">'+
-  '<div class="detail-image" role="img" aria-label="Illustrative iPhone device silhouette for '+esc(model)+'"><span class="detail-device" aria-hidden="true"></span></div>'+
+  '<div class="detail-image"><img class="detail-apple-mark" src="/assets/img/brand/apple-mark.svg" alt="Apple logo placeholder; product photograph coming soon" width="88" height="88"></div>'+
   '<div><p class="detail-kicker">Apple iPhone · Apple Store Uganda · Kampala, Uganda</p>'+
    '<h1 class="detail-title">Buy '+esc(model)+' in Uganda</h1>'+
    '<p class="detail-muted">'+esc(description)+'</p>'+
