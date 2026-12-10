@@ -190,22 +190,35 @@
 
 <main id="main">
 <!-- HERO -->
-<section class="hero">
-  <div class="hero-num" aria-hidden="true">18</div>
+<section class="hero hero-search-enabled">
+  <div class="hero-art" aria-hidden="true">
+    <span class="hero-art-model hero-art-18">iPhone 18</span>
+    <span class="hero-art-model hero-art-17">iPhone 17</span>
+    <span class="hero-art-model hero-art-16">iPhone 16</span>
+    <span class="hero-art-model hero-art-15">iPhone 15</span>
+    <span class="hero-art-model hero-art-ipad">iPad</span>
+    <span class="hero-device hero-device-phone"></span>
+    <span class="hero-device hero-device-phone-secondary"></span>
+    <span class="hero-device hero-device-tablet"></span>
+  </div>
   <div class="hero-eyebrow">Apple Store Uganda · Kisa Maria · Kampala</div>
   <h1>APPLE <em>IN KAMPALA.</em></h1>
   <div class="hero-slogan">We Sell<span class="dot-sep">·</span>We Buy<span class="dot-sep">·</span>We Fix</div>
-  <p class="hero-sub">Brand new and UK used iPhones, MacBooks, iPads, AirPods, Apple Watches and accessories in Uganda. We also buy, swap and repair Apple devices.</p>
+  <p class="hero-sub">Your Apple world, all in one place. Explore iPhones, iPads, MacBooks, accessories and expert repairs in Uganda.</p>
+  <form class="hero-search" id="heroSiteSearch" role="search" autocomplete="off">
+    <label class="sr-only" for="heroSearchInput">Search the Apple Store Uganda website</label>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="heroSearchInput" type="search" name="q" placeholder="Search iPhones, iPads, MacBooks, repairs &amp; more…" aria-label="Search the entire website">
+    <button type="submit" aria-label="Search website"><span>Search</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg></button>
+    <div class="hero-search-results" id="heroSearchResults" role="listbox" aria-label="Search results" hidden></div>
+  </form>
   <div class="hero-actions">
-    <a href="https://wa.me/256756922058?text=Hello%20Apple%20Store%20Uganda%2C%20I%20want%20to%20buy%20an%20iPhone." class="btn-dark" target="_blank" rel="noopener" data-wa="hero">
-      <svg width="18" height="18" fill="currentColor" aria-hidden="true"><use href="#i-wa"></use></svg>
-      WhatsApp Order
-    </a>
-    <a href="/iphones-uganda.html" class="btn-ghost" data-open="page-iphone">Browse Products</a>
-    <a href="#sell" class="btn-ghost">Sell Your Device</a>
+    <a href="/iphones-uganda.html" class="btn-dark" data-open="page-iphone">Shop iPhones →</a>
+    <a href="#catalog" class="btn-ghost">Explore Products</a>
+    <a href="#contact" class="btn-ghost">Contact Us</a>
   </div>
   <div class="hero-ticker" aria-hidden="true">
-    <div class="ticker-inner"><span>IPHONE 18 PRO MAX</span><span class="dot">·</span><span>WE SELL · WE BUY · WE FIX</span><span class="dot">·</span><span>SCREEN REPAIR</span><span class="dot">·</span><span>MACBOOK NEO</span><span class="dot">·</span><span>NEW &amp; UK USED</span><span class="dot">·</span><span>IPAD PRO M5</span><span class="dot">·</span><span>BATTERY REPLACEMENT</span><span class="dot">·</span><span>APPLE WATCH ULTRA 4</span><span class="dot">·</span><span>AIRPODS PRO 3</span><span class="dot">·</span><span>SWAP &amp; TOP-UP</span><span class="dot">·</span><span>IPHONE DUO</span><span class="dot">·</span><span>KISA MARIA · KAMPALA</span><span class="dot">·</span><span>IPHONE 18 PRO MAX</span><span class="dot">·</span><span>WE SELL · WE BUY · WE FIX</span><span class="dot">·</span><span>SCREEN REPAIR</span><span class="dot">·</span><span>MACBOOK NEO</span><span class="dot">·</span><span>NEW &amp; UK USED</span><span class="dot">·</span><span>IPAD PRO M5</span><span class="dot">·</span><span>BATTERY REPLACEMENT</span><span class="dot">·</span><span>APPLE WATCH ULTRA 4</span><span class="dot">·</span><span>AIRPODS PRO 3</span><span class="dot">·</span><span>SWAP &amp; TOP-UP</span><span class="dot">·</span><span>IPHONE DUO</span><span class="dot">·</span><span>KISA MARIA · KAMPALA</span><span class="dot">·</span></div>
+    <div class="ticker-inner"><span>IPHONE 18 SERIES</span><span class="dot">·</span><span>WE SELL · WE BUY · WE FIX</span><span class="dot">·</span><span>IPHONE 17 · 16 · 15</span><span class="dot">·</span><span>MACBOOKS &amp; IPADS</span><span class="dot">·</span><span>NEW &amp; UK USED</span><span class="dot">·</span><span>APPLE ACCESSORIES</span><span class="dot">·</span><span>REPAIRS &amp; SWAPS</span><span class="dot">·</span><span>KAMPALA · UGANDA</span><span class="dot">·</span><span>IPHONE 18 SERIES</span><span class="dot">·</span><span>WE SELL · WE BUY · WE FIX</span><span class="dot">·</span><span>IPHONE 17 · 16 · 15</span><span class="dot">·</span><span>MACBOOKS &amp; IPADS</span><span class="dot">·</span><span>NEW &amp; UK USED</span><span class="dot">·</span><span>APPLE ACCESSORIES</span><span class="dot">·</span><span>REPAIRS &amp; SWAPS</span><span class="dot">·</span><span>KAMPALA · UGANDA</span><span class="dot">·</span></div>
   </div>
 </section>
 
@@ -1036,6 +1049,7 @@
 <script src="/assets/js/app.js" defer></script>
 <script src="/assets/js/repair-data.js" defer></script>
 <script src="/assets/js/forms.js" defer></script>
+<script src="/assets/js/hero-search.js" defer></script>
 <!--/build:bottom-->
 </body>
 </html>
