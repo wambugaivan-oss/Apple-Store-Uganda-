@@ -74,7 +74,7 @@ var repairGraph=[{'@context':'https://schema.org','@type':'BreadcrumbList','item
  {'@type':'ListItem','position':2,'name':'Repairs','item':'https://appleuganda.store/repair-service.html'},
  {'@type':'ListItem','position':3,'name':title,'item':can.href}
 ]},serviceSchema];
-var ld=document.getElementById('repair-detail-jsonld')||document.getElementById('repair-detail-bootstrap-jsonld');if(!ld){ld=document.createElement('script');ld.type='application/ld+json';}ld.id='repair-detail-jsonld';
+var ld=document.getElementById('repair-detail-jsonld')||document.getElementById('repair-detail-bootstrap-jsonld')||document.querySelector('script[type="application/ld+json"]');if(!ld){ld=document.createElement('script');ld.type='application/ld+json';}ld.id='repair-detail-jsonld';
 ld.textContent=JSON.stringify(repairGraph);document.head.appendChild(ld);
 }
 if(window.ASU_REPAIR_FULL){render(window.ASU_REPAIR_FULL);}else{root.innerHTML='<h1>Repair details unavailable</h1><p>Repair information could not be loaded. Please contact the store for the current part price.</p><a href="tel:+256756922058">Call 0756 922 058</a>';}
