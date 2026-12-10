@@ -13,7 +13,8 @@ const root = path.join(__dirname, '..');
 const data = JSON.parse(fs.readFileSync(path.join(root, 'data/products.json'))).products;
 const site = JSON.parse(fs.readFileSync(path.join(root, 'data/site.json')));
 const repairs = JSON.parse(fs.readFileSync(path.join(root, 'data/repairs.json')));
-const homePhoneCount = data.filter((p) => p.category === 'iphone' && p.featured).length;
+const homePhoneCount = new Set(data.filter((p) => p.category === 'iphone' && p.model !== 'iPhone 6s').map((p) => p.model)).size;
+const initialHomePhoneCount = Math.min(homePhoneCount, 40);
 const homeMoreCount = data.filter((p) => (p.category === 'mac' || p.category === 'ipad') && p.featured).length;
 const priceOf = (id, condition) => data.find((p) => p.id === id).variants.find((v) => v.condition === condition).price;
 const ugx = (n) => 'UGX ' + n.toLocaleString('en-US');
@@ -156,12 +157,15 @@ function ok(cond, name, extra) {
 
   /* ── Without JavaScript ── */
   let page = await open('/', { js: false });
-  ok(await visibleCount(page, '.prod-item-price') === homePhoneCount + homeMoreCount, 'no-JS: homepage prices visible', await visibleCount(page, '.prod-item-price'));
+  ok(await visibleCount(page, '.prod-item-price') === initialHomePhoneCount + homeMoreCount, 'no-JS: homepage shows 4 columns by 10 rows', await visibleCount(page, '.prod-item-price'));
   ok(await page.locator('#phones').isVisible() && (await page.locator('.about').evaluate((e) => getComputedStyle(e).opacity)) === '1', 'no-JS: sections visible');
   await page.context().close();
 
   /* ── Mobile prices and filters ── */
   page = await open('/');
+  ok(await visibleCount(page, '#phonesGrid .prod-item') === initialHomePhoneCount, 'mobile: initial iPhone grid shows 40 models');
+  if (await page.locator('#phonesGrid details.iphone-model-more summary').count()) await page.click('#phonesGrid details.iphone-model-more summary');
+  ok(await visibleCount(page, '#phonesGrid .prod-item') === homePhoneCount, 'mobile: show all iPhone models');
   ok(await visibleCount(page, '.prod-item-price') === homePhoneCount + homeMoreCount, 'mobile: homepage prices visible');
   ok(await visibleCount(page, '#iphone18 .ci-price-new') === data.filter((p) => p.group === 'iphone-18').length, 'mobile: catalogue prices visible');
   ok(await page.locator('#iphone18 .ci-spec').first().isVisible(), 'mobile: specs visible');
@@ -193,6 +197,28 @@ function ok(cond, name, extra) {
     ok(await visibleCount(page, `#${id} .catalog-item`) === all, id + ' All restores');
   }
   ok(listed === data.length, 'tabs show every product', [listed, data.length]);
+
+  /* ── iPhone model detail options ── */
+  page = await open('/item.html?id=ip18pm-256gb');
+  await page.waitForSelector('#iphoneCondition');
+  ok((await page.locator('h1').innerText()).includes('iPhone 18 Pro Max'), 'iPhone detail has model-specific H1');
+  ok((await page.title()).includes('Price in Uganda'), 'iPhone detail has Uganda price title');
+  ok(await page.locator('#iphoneStorage option').count() >= 4, 'iPhone detail offers storage choices');
+  ok(await page.locator('#iphoneCondition option').count() === 2, 'iPhone detail offers both conditions');
+  ok(await page.locator('.iphone-colour-choice').count() >= 3, 'iPhone detail offers colour choices');
+  ok(await page.locator('.iphone-addon').count() >= 4, 'iPhone detail offers optional accessories');
+  ok((await page.locator('#iphoneBuyNow').getAttribute('href')).startsWith('https://wa.me/' ), 'Buy Now starts an order enquiry');
+  ok((await page.locator('#iphoneWhatsApp').getAttribute('href')).startsWith('https://wa.me/' ), 'WhatsApp action opens a prefilled enquiry');
+  await page.selectOption('#iphoneStorage', '512GB');
+  ok((await page.locator('#iphoneSelectedPrice').innerText()).includes('UGX 8,900,000'), 'storage selection updates the matching Uganda guide price');
+  await page.locator('.iphone-colour-choice').nth(1).click();
+  ok(await page.locator('.iphone-colour-choice[aria-pressed="true"]').count() === 1, 'colour selection stays exclusive');
+  await page.locator('.iphone-addon input').first().check();
+  ok(decodeURIComponent(await page.locator('#iphoneBuyNow').getAttribute('href')).includes('Phone case / jacket'), 'selected accessory is included in the order message');
+  const groupSchema = await page.locator('script[type="application/ld+json"]').last().textContent();
+  ok(groupSchema.includes('ProductGroup') && groupSchema.includes('hasVariant'), 'iPhone detail exposes ProductGroup structured data');
+  ok((await page.locator('link[rel="canonical"]').getAttribute('href')).includes('item.html?id=ip18pm-256gb'), 'storage variants share the model canonical');
+  await page.context().close();
 
   /* ── Search ── */
   const results = async (q, cat = '', cond = '') => {

@@ -267,21 +267,71 @@
   }
 
   /* ---- Homepage groupings ---- */
-  var HOME_PHONES = function (p) { return p.category === 'iphone' && p.featured; };
   var HOME_MORE = function (p) { return (p.category === 'mac' || p.category === 'ipad') && p.featured; };
 
-  function byFeatured(a, b) { return a.featured - b.featured; }
+  function byFeatured(a, b) { return (a.featured || 9999) - (b.featured || 9999); }
 
-  function phoneFilter(p) {
-    var m = /^iphone-(\d+)$/.exec(p.group || '');
-    if (!m || +m[1] < 15) return 'older';
-    return /\b(Pro|Duo)\b/.test(p.name) ? 'flagship' : 'midrange';
+  /* Group every iPhone SKU into one model card. Storage and condition choices live on its detail page. */
+  function iphoneModels(products) {
+    var byModel = Object.create(null);
+    var out = [];
+    products.forEach(function (p) {
+      if (p.category !== 'iphone' || p.model === 'iPhone 6s') return;
+      var key = p.model || p.name;
+      if (!byModel[key]) {
+        byModel[key] = { model: key, products: [], primary: p };
+        out.push(byModel[key]);
+      }
+      var group = byModel[key];
+      group.products.push(p);
+      var hasNew = p.variants.some(function (v) { return v.condition === 'new'; });
+      var primaryHasNew = group.primary.variants.some(function (v) { return v.condition === 'new'; });
+      if (hasNew && !primaryHasNew) group.primary = p;
+    });
+    return out;
+  }
+
+  function phoneFilter(group) {
+    if (/Pro|Duo/.test(group.model)) return 'flagship';
+    var m = /iPhone\s+(\d+)/.exec(group.model);
+    return m && +m[1] >= 15 ? 'midrange' : 'older';
+  }
+
+  function iphoneCard(group, index, cfg) {
+    var allVariants = [];
+    group.products.forEach(function (p) {
+      (p.variants || []).forEach(function (v) { allVariants.push(v); });
+    });
+    var prices = allVariants.filter(function (v) { return validPrice(v.price); }).map(function (v) { return v.price; });
+    var highest = prices.length ? Math.max.apply(Math, prices) : null;
+    var conditions = [];
+    if (allVariants.some(function (v) { return v.condition === 'new'; })) conditions.push('Brand New');
+    if (allVariants.some(function (v) { return v.condition === 'uk-used'; })) conditions.push('UK Used');
+    var sample = group.products.filter(function (p) { return p.specs; })[0] || group.primary;
+    var image = group.products.reduce(function (found, p) { return found || (p.images && safeImage(p.images[0])); }, null);
+    var art = image
+      ? '<img class="iphone-card-photo" src="' + esc(image) + '" alt="Apple ' + esc(group.model) + '" width="320" height="320" loading="lazy" decoding="async">'
+      : '<span class="iphone-card-device" aria-hidden="true"><span></span></span>';
+    var guide = highest ? 'Market guide up to ' + formatUGX(highest) : 'Price on request';
+    var href = '/item.html?id=' + encodeURIComponent(group.primary.id);
+    return '<article class="prod-item iphone-model-card" data-cat="' + phoneFilter(group) + '" data-view="' + esc(group.primary.id) + '">' +
+      '<a class="item-link iphone-model-card-link" href="' + esc(href) + '" data-product="' + esc(group.primary.id) + '">' +
+      '<div class="iphone-card-art">' + art + '</div>' +
+      '<div class="iphone-card-kicker">APPLE IPHONE · ' + String(index).padStart(2, '0') + '</div>' +
+      '<h3 class="iphone-card-name">' + esc(group.model) + '</h3>' +
+      '<p class="iphone-card-spec">' + esc(sample.specs || 'Choose storage, colour and condition') + '</p>' +
+      '<div class="iphone-card-conditions">' + conditions.map(function (c) { return '<span>' + esc(c) + '</span>'; }).join('') + '</div>' +
+      '<span class="prod-item-price">' + esc(guide) + '</span>' +
+      '<span class="iphone-card-cta">Choose options <span aria-hidden="true">→</span></span>' +
+      '</a></article>';
   }
 
   function homePhones(products, cfg) {
-    return products.filter(HOME_PHONES).sort(byFeatured).map(function (p, i) {
-      return homeRow(p, i + 1, phoneFilter(p), cfg);
-    }).join('\n');
+    var models = iphoneModels(products);
+    var firstForty = models.slice(0, 40).map(function (group, i) { return iphoneCard(group, i + 1, cfg); }).join('\n');
+    var remaining = models.slice(40).map(function (group, i) { return iphoneCard(group, i + 41, cfg); }).join('\n');
+    return '<div class="iphone-model-grid">' + firstForty + '</div>' +
+      (remaining ? '<details class="iphone-model-more"><summary>Show ' + (models.length - 40) + ' more iPhone models</summary><div class="iphone-model-grid">' + remaining + '</div></details>' : '');
   }
 
   function homeMacIpad(products, cfg) {
@@ -406,6 +456,7 @@
     catalogRow: catalogRow,
     card: card,
     homePhones: homePhones,
+    iphoneModels: iphoneModels,
     homeMacIpad: homeMacIpad,
     catalogue: catalogue,
     swapOptions: swapOptions,

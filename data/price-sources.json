@@ -1,1056 +1,1628 @@
 {
- "checked": "2026-11-30",
- "about": "Where each price added or changed on 30 November 2026 came from. Market prices are published listings by other shops, not this shop's confirmed prices. Confirm each one, then set price_confirmed to true in products.json.",
- "sources": {
-  "gc": {
-   "name": "Gadget Craze Uganda (phones)",
-   "url": "https://gadgetcraze.ug/shop/category/phones-iphone-211"
-  },
-  "gc-mac": {
-   "name": "Gadget Craze Uganda (Apple computing)",
-   "url": "https://gadgetcraze.ug/shop/category/computing-apple-183"
-  },
-  "gc-ipad": {
-   "name": "Gadget Craze Uganda (iPad)",
-   "url": "https://gadgetcraze.ug/shop/category/tablets-apple-242"
-  },
-  "gc-audio": {
-   "name": "Gadget Craze Uganda (audio)",
-   "url": "https://gadgetcraze.ug/shop/category/headphones-earbuds-apple-198"
-  },
-  "gc-watch": {
-   "name": "Gadget Craze Uganda (watches)",
-   "url": "https://www.gadgetcraze.ug/shop/category/smart-watches-apple-238"
-  },
-  "hub-18": {
-   "name": "The Hub UG (iPhone 18 Pro guide)",
-   "url": "https://thehub.ug/iphone-18-pro-uganda-price-kampala-delivery/"
-  },
-  "hub-mac": {
-   "name": "The Hub UG (MacBooks)",
-   "url": "https://thehub.ug/product-category/electronics/computing/computers/laptops/macbooks/"
-  },
-  "hub-ipad": {
-   "name": "The Hub UG (iPads)",
-   "url": "https://thehub.ug/product-category/ipads/"
-  },
-  "hub-audio": {
-   "name": "The Hub UG (AirPods 5 page)",
-   "url": "https://thehub.ug/product/airpods-5-price-uganda/"
-  },
-  "dondolo": {
-   "name": "Dondolo (iPad Air M4)",
-   "url": "https://dondolo.co.ug/tablets/apple-ipad-air-11-inch-m4/"
-  },
-  "asu-com": {
-   "name": "applestoreuganda.com (iPhone 17e)",
-   "url": "https://applestoreuganda.com/product/iphone-17e-256gb-white-gadget-center-uganda/"
-  },
-  "essimu": {
-   "name": "Owner's Essimu Uganda price list (repository, September 2026)",
-   "url": "https://github.com/wambugaivan-oss/essimu-uganda-uk-used-phones-/blob/main/index.html"
-  }
- },
- "changes": [
-  {
-   "id": "ip18pm-256gb",
-   "condition": "new",
-   "previous": null,
-   "price": 7250000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip18pm-512gb",
-   "condition": "new",
-   "previous": null,
-   "price": 7950000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip18pm-1tb",
-   "condition": "new",
-   "previous": null,
-   "price": 10350000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip18pm-2tb",
-   "condition": "new",
-   "previous": null,
-   "price": 12500000,
-   "source": "hub-18",
-   "note": "new listing"
-  },
-  {
-   "id": "ip18p-256gb",
-   "condition": "new",
-   "previous": null,
-   "price": 6250000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip18p-512gb",
-   "condition": "new",
-   "previous": null,
-   "price": 7650000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip18p-1tb",
-   "condition": "new",
-   "previous": null,
-   "price": 8150000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ipduo-256gb",
-   "condition": "new",
-   "previous": null,
-   "price": 9850000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ipduo-512gb",
-   "condition": "new",
-   "previous": null,
-   "price": 11550000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip17pm-256gb",
-   "condition": "new",
-   "previous": null,
-   "price": 5800000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip17pm-512gb",
-   "condition": "new",
-   "previous": null,
-   "price": 6550000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip17pm-1tb",
-   "condition": "new",
-   "previous": null,
-   "price": 7250000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip17p-256gb",
-   "condition": "new",
-   "previous": null,
-   "price": 5450000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip17p-512gb",
-   "condition": "new",
-   "previous": null,
-   "price": 5950000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip17p-1tb",
-   "condition": "new",
-   "previous": null,
-   "price": 6400000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ipair-256gb",
-   "condition": "new",
-   "previous": null,
-   "price": 3850000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ipair-512gb",
-   "condition": "new",
-   "previous": null,
-   "price": 4000000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip17-256gb",
-   "condition": "new",
-   "previous": null,
-   "price": 4050000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip17-512gb",
-   "condition": "new",
-   "previous": null,
-   "price": 4300000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip17e-256gb",
-   "condition": "new",
-   "previous": null,
-   "price": 3700000,
-   "source": "asu-com",
-   "note": "new listing"
-  },
-  {
-   "id": "ip16pm",
-   "condition": "new",
-   "previous": 6200000,
-   "price": null,
-   "source": null,
-   "note": "brand new price now listed per storage size"
-  },
-  {
-   "id": "ip16pm-256gb",
-   "condition": "new",
-   "previous": null,
-   "price": 4350000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip16pm-512gb",
-   "condition": "new",
-   "previous": null,
-   "price": 4750000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip16pm-1tb",
-   "condition": "new",
-   "previous": null,
-   "price": 5050000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip16p",
-   "condition": "new",
-   "previous": 5200000,
-   "price": null,
-   "source": null,
-   "note": "brand new price now listed per storage size"
-  },
-  {
-   "id": "ip16p-256gb",
-   "condition": "new",
-   "previous": null,
-   "price": 4050000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip16plus",
-   "condition": "new",
-   "previous": 4200000,
-   "price": null,
-   "source": null,
-   "note": "brand new price now listed per storage size"
-  },
-  {
-   "id": "ip16plus-128gb",
-   "condition": "new",
-   "previous": null,
-   "price": 3250000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip16plus-256gb",
-   "condition": "new",
-   "previous": null,
-   "price": 3550000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip16",
-   "condition": "new",
-   "previous": 3800000,
-   "price": null,
-   "source": null,
-   "note": "brand new price now listed per storage size"
-  },
-  {
-   "id": "ip16-128gb",
-   "condition": "new",
-   "previous": null,
-   "price": 2750000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip16-256gb",
-   "condition": "new",
-   "previous": null,
-   "price": 3000000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip15pm",
-   "condition": "new",
-   "previous": 5500000,
-   "price": null,
-   "source": null,
-   "note": "brand new price now listed per storage size"
-  },
-  {
-   "id": "ip15pm-256gb",
-   "condition": "new",
-   "previous": null,
-   "price": 3350000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip15pm-512gb",
-   "condition": "new",
-   "previous": null,
-   "price": 3600000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip15pm-1tb",
-   "condition": "new",
-   "previous": null,
-   "price": 3850000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip15p",
-   "condition": "new",
-   "previous": 4600000,
-   "price": null,
-   "source": null,
-   "note": "brand new price now listed per storage size"
-  },
-  {
-   "id": "ip15p-256gb",
-   "condition": "new",
-   "previous": null,
-   "price": 3050000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip15plus",
-   "condition": "new",
-   "previous": 3600000,
-   "price": null,
-   "source": null,
-   "note": "brand new price now listed per storage size"
-  },
-  {
-   "id": "ip15plus-128gb",
-   "condition": "new",
-   "previous": null,
-   "price": 2400000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip15plus-256gb",
-   "condition": "new",
-   "previous": null,
-   "price": 2600000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip15",
-   "condition": "new",
-   "previous": 3200000,
-   "price": null,
-   "source": null,
-   "note": "brand new price now listed per storage size"
-  },
-  {
-   "id": "ip15-128gb",
-   "condition": "new",
-   "previous": null,
-   "price": 2250000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip15-256gb",
-   "condition": "new",
-   "previous": null,
-   "price": 2450000,
-   "source": "gc",
-   "note": "new listing"
-  },
-  {
-   "id": "ip16e",
-   "condition": "new",
-   "previous": null,
-   "price": 2200000,
-   "source": "essimu",
-   "note": "new listing"
-  },
-  {
-   "id": "ip16pm",
-   "condition": "uk-used",
-   "previous": 4200000,
-   "price": 3700000,
-   "source": "essimu",
-   "note": ""
-  },
-  {
-   "id": "ip16p",
-   "condition": "uk-used",
-   "previous": 3500000,
-   "price": 3200000,
-   "source": "essimu",
-   "note": ""
-  },
-  {
-   "id": "ip15p",
-   "condition": "uk-used",
-   "previous": 3000000,
-   "price": 2900000,
-   "source": "essimu",
-   "note": ""
-  },
-  {
-   "id": "ip15",
-   "condition": "uk-used",
-   "previous": 2100000,
-   "price": 2100000,
-   "source": "essimu",
-   "note": ""
-  },
-  {
-   "id": "ip14pm",
-   "condition": "uk-used",
-   "previous": 2400000,
-   "price": 2600000,
-   "source": "essimu",
-   "note": ""
-  },
-  {
-   "id": "ip14p",
-   "condition": "uk-used",
-   "previous": 2000000,
-   "price": 2200000,
-   "source": "essimu",
-   "note": ""
-  },
-  {
-   "id": "ip14",
-   "condition": "uk-used",
-   "previous": 1600000,
-   "price": 1500000,
-   "source": "essimu",
-   "note": ""
-  },
-  {
-   "id": "ip14plus",
-   "condition": "uk-used",
-   "previous": 1800000,
-   "price": 1700000,
-   "source": "essimu",
-   "note": ""
-  },
-  {
-   "id": "ip13pm",
-   "condition": "uk-used",
-   "previous": 1900000,
-   "price": 1900000,
-   "source": "essimu",
-   "note": ""
-  },
-  {
-   "id": "ip13p",
-   "condition": "uk-used",
-   "previous": 1600000,
-   "price": 1650000,
-   "source": "essimu",
-   "note": ""
-  },
-  {
-   "id": "ip13",
-   "condition": "uk-used",
-   "previous": 1400000,
-   "price": 1200000,
-   "source": "essimu",
-   "note": ""
-  },
-  {
-   "id": "ip13mini",
-   "condition": "uk-used",
-   "previous": 1100000,
-   "price": 980000,
-   "source": "essimu",
-   "note": ""
-  },
-  {
-   "id": "ip12pm",
-   "condition": "uk-used",
-   "previous": 1200000,
-   "price": 1400000,
-   "source": "essimu",
-   "note": ""
-  },
-  {
-   "id": "ip12",
-   "condition": "uk-used",
-   "previous": 900000,
-   "price": 920000,
-   "source": "essimu",
-   "note": ""
-  },
-  {
-   "id": "ip11pm",
-   "condition": "uk-used",
-   "previous": 780000,
-   "price": 1100000,
-   "source": "essimu",
-   "note": ""
-  },
-  {
-   "id": "ip11",
-   "condition": "uk-used",
-   "previous": 650000,
-   "price": 750000,
-   "source": "essimu",
-   "note": ""
-  },
-  {
-   "id": "ipse3",
-   "condition": "uk-used",
-   "previous": 800000,
-   "price": 430000,
-   "source": "essimu",
-   "note": ""
-  },
-  {
-   "id": "ip15pm",
-   "condition": "uk-used",
-   "previous": 3600000,
-   "price": null,
-   "source": null,
-   "note": "owner list says 3400000, which is not below the researched brand new price, so shown as price on request"
-  },
-  {
-   "id": "ip15plus",
-   "condition": "uk-used",
-   "previous": 2400000,
-   "price": null,
-   "source": null,
-   "note": "owner list says 2400000, which is not below the researched brand new price, so shown as price on request"
-  },
-  {
-   "id": "ip14pm",
-   "condition": "new",
-   "previous": 3600000,
-   "price": null,
-   "source": null,
-   "note": "old price was higher than newer models; no current source found"
-  },
-  {
-   "id": "ip14p",
-   "condition": "new",
-   "previous": 3000000,
-   "price": null,
-   "source": null,
-   "note": "old price was higher than newer models; no current source found"
-  },
-  {
-   "id": "ip12p",
-   "condition": "uk-used",
-   "previous": null,
-   "price": 1200000,
-   "source": "essimu",
-   "note": "new listing"
-  },
-  {
-   "id": "ip12mini",
-   "condition": "uk-used",
-   "previous": null,
-   "price": 750000,
-   "source": "essimu",
-   "note": "new listing"
-  },
-  {
-   "id": "ip11p",
-   "condition": "uk-used",
-   "previous": null,
-   "price": 980000,
-   "source": "essimu",
-   "note": "new listing"
-  },
-  {
-   "id": "ipxsmax",
-   "condition": "uk-used",
-   "previous": null,
-   "price": 580000,
-   "source": "essimu",
-   "note": "new listing"
-  },
-  {
-   "id": "ipxs",
-   "condition": "uk-used",
-   "previous": null,
-   "price": 500000,
-   "source": "essimu",
-   "note": "new listing"
-  },
-  {
-   "id": "ipxr",
-   "condition": "uk-used",
-   "previous": null,
-   "price": 530000,
-   "source": "essimu",
-   "note": "new listing"
-  },
-  {
-   "id": "ipx",
-   "condition": "uk-used",
-   "previous": null,
-   "price": 470000,
-   "source": "essimu",
-   "note": "new listing"
-  },
-  {
-   "id": "ip8plus",
-   "condition": "uk-used",
-   "previous": null,
-   "price": 310000,
-   "source": "essimu",
-   "note": "new listing"
-  },
-  {
-   "id": "ip8",
-   "condition": "uk-used",
-   "previous": null,
-   "price": 260000,
-   "source": "essimu",
-   "note": "new listing"
-  },
-  {
-   "id": "ip7plus",
-   "condition": "uk-used",
-   "previous": null,
-   "price": 220000,
-   "source": "essimu",
-   "note": "new listing"
-  },
-  {
-   "id": "ip7",
-   "condition": "uk-used",
-   "previous": null,
-   "price": 180000,
-   "source": "essimu",
-   "note": "new listing"
-  },
-  {
-   "id": "ip6s",
-   "condition": "uk-used",
-   "previous": null,
-   "price": 120000,
-   "source": "essimu",
-   "note": "new listing"
-  },
-  {
-   "id": "ipse2",
-   "condition": "uk-used",
-   "previous": null,
-   "price": 340000,
-   "source": "essimu",
-   "note": "new listing"
-  },
-  {
-   "id": "mbp14m6",
-   "condition": "new",
-   "previous": null,
-   "price": null,
-   "source": null,
-   "note": "new listing"
-  },
-  {
-   "id": "mbp14oled",
-   "condition": "new",
-   "previous": null,
-   "price": null,
-   "source": null,
-   "note": "new listing"
-  },
-  {
-   "id": "mbp16oled",
-   "condition": "new",
-   "previous": null,
-   "price": null,
-   "source": null,
-   "note": "new listing"
-  },
-  {
-   "id": "mbpm5max",
-   "condition": "new",
-   "previous": null,
-   "price": 18000000,
-   "source": "hub-mac",
-   "note": "new listing"
-  },
-  {
-   "id": "mbp16m5pro",
-   "condition": "new",
-   "previous": null,
-   "price": 16550000,
-   "source": "gc-mac",
-   "note": "new listing"
-  },
-  {
-   "id": "mbp14m5pro",
-   "condition": "new",
-   "previous": null,
-   "price": 10150000,
-   "source": "gc-mac",
-   "note": "new listing"
-  },
-  {
-   "id": "mbp14m5-1tb",
-   "condition": "new",
-   "previous": null,
-   "price": 8550000,
-   "source": "gc-mac",
-   "note": "new listing"
-  },
-  {
-   "id": "mbp14m5-512gb",
-   "condition": "new",
-   "previous": null,
-   "price": 7450000,
-   "source": "gc-mac",
-   "note": "new listing"
-  },
-  {
-   "id": "mbp14m4pro",
-   "condition": "new",
-   "previous": null,
-   "price": 8200000,
-   "source": "gc-mac",
-   "note": "new listing"
-  },
-  {
-   "id": "mba15m5",
-   "condition": "new",
-   "previous": null,
-   "price": null,
-   "source": null,
-   "note": "new listing"
-  },
-  {
-   "id": "mba13m5-1tb",
-   "condition": "new",
-   "previous": null,
-   "price": 7150000,
-   "source": "gc-mac",
-   "note": "new listing"
-  },
-  {
-   "id": "mba13m5-512gb",
-   "condition": "new",
-   "previous": null,
-   "price": 5750000,
-   "source": "gc-mac",
-   "note": "new listing"
-  },
-  {
-   "id": "mbneo-512gb",
-   "condition": "new",
-   "previous": null,
-   "price": 3850000,
-   "source": "gc-mac",
-   "note": "new listing"
-  },
-  {
-   "id": "mbneo-256gb",
-   "condition": "new",
-   "previous": null,
-   "price": 3450000,
-   "source": "gc-mac",
-   "note": "new listing"
-  },
-  {
-   "id": "imacm6",
-   "condition": "new",
-   "previous": null,
-   "price": null,
-   "source": null,
-   "note": "new listing"
-  },
-  {
-   "id": "macminim6",
-   "condition": "new",
-   "previous": null,
-   "price": null,
-   "source": null,
-   "note": "new listing"
-  },
-  {
-   "id": "macminim5pro",
-   "condition": "new",
-   "previous": null,
-   "price": null,
-   "source": null,
-   "note": "new listing"
-  },
-  {
-   "id": "macstudio",
-   "condition": "new",
-   "previous": null,
-   "price": null,
-   "source": null,
-   "note": "new listing"
-  },
-  {
-   "id": "mbp14m4",
-   "condition": "new",
-   "previous": 8800000,
-   "price": null,
-   "source": null,
-   "note": "old price was higher than the newer M5 model; no current source found"
-  },
-  {
-   "id": "ipadpro13m5-512gb",
-   "condition": "new",
-   "previous": null,
-   "price": 6250000,
-   "source": "hub-ipad",
-   "note": "new listing"
-  },
-  {
-   "id": "ipadpro13m5-256gb",
-   "condition": "new",
-   "previous": null,
-   "price": 5280000,
-   "source": "hub-ipad",
-   "note": "new listing"
-  },
-  {
-   "id": "ipadpro11m5c",
-   "condition": "new",
-   "previous": null,
-   "price": 5350000,
-   "source": "hub-ipad",
-   "note": "new listing"
-  },
-  {
-   "id": "ipadpro11m5",
-   "condition": "new",
-   "previous": null,
-   "price": 4480000,
-   "source": "hub-ipad",
-   "note": "new listing"
-  },
-  {
-   "id": "ipadair13m4",
-   "condition": "new",
-   "previous": null,
-   "price": null,
-   "source": null,
-   "note": "new listing"
-  },
-  {
-   "id": "ipadair11m4",
-   "condition": "new",
-   "previous": null,
-   "price": 3750000,
-   "source": "dondolo",
-   "note": "new listing"
-  },
-  {
-   "id": "ipadminia20",
-   "condition": "new",
-   "previous": null,
-   "price": null,
-   "source": null,
-   "note": "new listing"
-  },
-  {
-   "id": "ipad11-128gb",
-   "condition": "new",
-   "previous": null,
-   "price": 2200000,
-   "source": "gc-ipad",
-   "note": "new listing"
-  },
-  {
-   "id": "ipad11-256gb",
-   "condition": "new",
-   "previous": null,
-   "price": 2650000,
-   "source": "gc-ipad",
-   "note": "new listing"
-  },
-  {
-   "id": "ipadpro13m4",
-   "condition": "new",
-   "previous": 5800000,
-   "price": 4600000,
-   "source": "gc-ipad",
-   "note": "source lists 256GB"
-  },
-  {
-   "id": "ipad10",
-   "condition": "new",
-   "previous": 1800000,
-   "price": 1850000,
-   "source": "hub-ipad",
-   "note": "source lists 64GB"
-  },
-  {
-   "id": "ipadminiA17",
-   "condition": "new",
-   "previous": 3200000,
-   "price": 2300000,
-   "source": "gc-ipad",
-   "note": "source lists 256GB"
-  },
-  {
-   "id": "airpodspro3",
-   "condition": "new",
-   "previous": null,
-   "price": 980000,
-   "source": "gc-audio",
-   "note": "new listing"
-  },
-  {
-   "id": "airpods5",
-   "condition": "new",
-   "previous": null,
-   "price": 750000,
-   "source": "hub-audio",
-   "note": "new listing"
-  },
-  {
-   "id": "airpods5w",
-   "condition": "new",
-   "previous": null,
-   "price": 850000,
-   "source": "gc-audio",
-   "note": "new listing"
-  },
-  {
-   "id": "airpods4",
-   "condition": "new",
-   "previous": 420000,
-   "price": 550000,
-   "source": "gc-audio",
-   "note": ""
-  },
-  {
-   "id": "airpods4anc",
-   "condition": "new",
-   "previous": 580000,
-   "price": 750000,
-   "source": "gc-audio",
-   "note": ""
-  },
-  {
-   "id": "airpodsmax",
-   "condition": "new",
-   "previous": 1800000,
-   "price": 1900000,
-   "source": "gc-audio",
-   "note": "source lists the USB-C model"
-  },
-  {
-   "id": "aws12",
-   "condition": "new",
-   "previous": null,
-   "price": 1950000,
-   "source": "gc-watch",
-   "note": "new listing"
-  },
-  {
-   "id": "awultra4",
-   "condition": "new",
-   "previous": null,
-   "price": 3600000,
-   "source": "gc-watch",
-   "note": "new listing"
-  },
-  {
-   "id": "awultra3",
-   "condition": "new",
-   "previous": null,
-   "price": 2850000,
-   "source": "gc-watch",
-   "note": "new listing"
-  },
-  {
-   "id": "aws11",
-   "condition": "new",
-   "previous": null,
-   "price": 1680000,
-   "source": "gc-watch",
-   "note": "new listing"
-  },
-  {
-   "id": "awse3",
-   "condition": "new",
-   "previous": null,
-   "price": 1200000,
-   "source": "gc-watch",
-   "note": "new listing"
-  },
-  {
-   "id": "awultra2",
-   "condition": "new",
-   "previous": 2800000,
-   "price": 2550000,
-   "source": "gc-watch",
-   "note": ""
-  },
-  {
-   "id": "earpods-usbc",
-   "condition": "new",
-   "previous": null,
-   "price": 95000,
-   "source": "gc-audio",
-   "note": "new listing"
-  },
-  {
-   "id": "earpods-lightning",
-   "condition": "new",
-   "previous": null,
-   "price": 95000,
-   "source": "gc-audio",
-   "note": "new listing"
-  },
-  {
-   "id": "magicmouse",
-   "condition": "new",
-   "previous": null,
-   "price": 450000,
-   "source": "gc-mac",
-   "note": "new listing"
-  }
- ]
+  "checked": "2026-12-10",
+  "about": "Uganda market guide prices checked on 10 December 2026. These are third-party retailer listings and owner-provided reference prices, not Apple Store Uganda confirmed selling prices. Keep price_confirmed false until the store verifies its own exact unit, condition, storage and price.",
+  "sources": {
+    "gc": {
+      "name": "Gadget Craze Uganda (phones)",
+      "url": "https://gadgetcraze.ug/shop/category/phones-iphone-211"
+    },
+    "gc-mac": {
+      "name": "Gadget Craze Uganda (Apple computing)",
+      "url": "https://gadgetcraze.ug/shop/category/computing-apple-183"
+    },
+    "gc-ipad": {
+      "name": "Gadget Craze Uganda (iPad)",
+      "url": "https://gadgetcraze.ug/shop/category/tablets-apple-242"
+    },
+    "gc-audio": {
+      "name": "Gadget Craze Uganda (audio)",
+      "url": "https://gadgetcraze.ug/shop/category/headphones-earbuds-apple-198"
+    },
+    "gc-watch": {
+      "name": "Gadget Craze Uganda (watches)",
+      "url": "https://www.gadgetcraze.ug/shop/category/smart-watches-apple-238"
+    },
+    "hub-18": {
+      "name": "The Hub UG (iPhone 18 Pro guide)",
+      "url": "https://thehub.ug/iphone-18-pro-uganda-price-kampala-delivery/"
+    },
+    "hub-mac": {
+      "name": "The Hub UG (MacBooks)",
+      "url": "https://thehub.ug/product-category/electronics/computing/computers/laptops/macbooks/"
+    },
+    "hub-ipad": {
+      "name": "The Hub UG (iPads)",
+      "url": "https://thehub.ug/product-category/ipads/"
+    },
+    "hub-audio": {
+      "name": "The Hub UG (AirPods 5 page)",
+      "url": "https://thehub.ug/product/airpods-5-price-uganda/"
+    },
+    "dondolo": {
+      "name": "Dondolo (iPad Air M4)",
+      "url": "https://dondolo.co.ug/tablets/apple-ipad-air-11-inch-m4/"
+    },
+    "asu-com": {
+      "name": "applestoreuganda.com (iPhone 17e)",
+      "url": "https://applestoreuganda.com/product/iphone-17e-256gb-white-gadget-center-uganda/"
+    },
+    "essimu": {
+      "name": "Owner's Essimu Uganda price list (repository, September 2026)",
+      "url": "https://github.com/wambugaivan-oss/essimu-uganda-uk-used-phones-/blob/main/index.html"
+    },
+    "bagz": {
+      "name": "Bagz Apple Services (Uganda iPhone listings)",
+      "url": "https://bagzappleservices.com/c/iphones"
+    },
+    "fixit": {
+      "name": "Fix It Uganda (UK-used Grade A iPhones)",
+      "url": "https://fixitug.com/"
+    },
+    "smartphones": {
+      "name": "Smart Phones Uganda (UK-used and new iPhones)",
+      "url": "https://smartphonesuganda.com/iphones"
+    },
+    "device": {
+      "name": "DeviceTechUG (condition-specific iPhone listings)",
+      "url": "https://devicetechug.com/products?page=9"
+    },
+    "online": {
+      "name": "Online Tech Uganda (Apple devices; condition filters)",
+      "url": "https://www.onlinetechug.com/shop/brand/apple"
+    },
+    "applex": {
+      "name": "AppleXtreme Store Uganda (pre-owned iPhone guide prices)",
+      "url": "https://applextremestore.com/?page=preowned"
+    },
+    "apple-specs": {
+      "name": "Apple official iPhone Compare (storage and finish options)",
+      "url": "https://www.apple.com/iphone/compare/"
+    },
+    "applecenter": {
+      "name": "Apple Center Uganda (listed iPhone variants)",
+      "url": "https://applecenteruganda.com/product-category/iphones/iphone-16-pro-max/"
+    },
+    "thehub": {
+      "name": "The Hub Uganda (brand-new iPhone retail listings)",
+      "url": "https://thehub.ug/product-category/electronics/phones/mobile-phones/smartphones/iphones/"
+    },
+    "yotech": {
+      "name": "Yo Tech Store Uganda (brand-new iPhone listing)",
+      "url": "https://yotechstore.com/ug/products/apple-iphone-16-pro-max-1tb-single-sim-active"
+    },
+    "kwt": {
+      "name": "KWT Tech Mart Uganda (UK-used Apple iPhone listings)",
+      "url": "https://kwttechmart.ug/collections/apple-iphones"
+    }
+  },
+  "changes": [
+    {
+      "id": "ip18pm-256gb",
+      "condition": "new",
+      "previous": null,
+      "price": 7250000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip18pm-512gb",
+      "condition": "new",
+      "previous": null,
+      "price": 7950000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip18pm-1tb",
+      "condition": "new",
+      "previous": null,
+      "price": 10350000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip18pm-2tb",
+      "condition": "new",
+      "previous": null,
+      "price": 12500000,
+      "source": "hub-18",
+      "note": "new listing"
+    },
+    {
+      "id": "ip18p-256gb",
+      "condition": "new",
+      "previous": null,
+      "price": 6250000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip18p-512gb",
+      "condition": "new",
+      "previous": null,
+      "price": 7650000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip18p-1tb",
+      "condition": "new",
+      "previous": null,
+      "price": 8150000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ipduo-256gb",
+      "condition": "new",
+      "previous": null,
+      "price": 9850000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ipduo-512gb",
+      "condition": "new",
+      "previous": null,
+      "price": 11550000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip17pm-256gb",
+      "condition": "new",
+      "previous": null,
+      "price": 5800000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip17pm-512gb",
+      "condition": "new",
+      "previous": null,
+      "price": 6550000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip17pm-1tb",
+      "condition": "new",
+      "previous": null,
+      "price": 7250000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip17p-256gb",
+      "condition": "new",
+      "previous": null,
+      "price": 5450000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip17p-512gb",
+      "condition": "new",
+      "previous": null,
+      "price": 5950000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip17p-1tb",
+      "condition": "new",
+      "previous": null,
+      "price": 6400000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ipair-256gb",
+      "condition": "new",
+      "previous": null,
+      "price": 3850000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ipair-512gb",
+      "condition": "new",
+      "previous": null,
+      "price": 4000000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip17-256gb",
+      "condition": "new",
+      "previous": null,
+      "price": 4050000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip17-512gb",
+      "condition": "new",
+      "previous": null,
+      "price": 4300000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip17e-256gb",
+      "condition": "new",
+      "previous": null,
+      "price": 3700000,
+      "source": "asu-com",
+      "note": "new listing"
+    },
+    {
+      "id": "ip16pm",
+      "condition": "new",
+      "previous": 6200000,
+      "price": null,
+      "source": null,
+      "note": "brand new price now listed per storage size"
+    },
+    {
+      "id": "ip16pm-256gb",
+      "condition": "new",
+      "previous": null,
+      "price": 4350000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip16pm-512gb",
+      "condition": "new",
+      "previous": null,
+      "price": 4750000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip16pm-1tb",
+      "condition": "new",
+      "previous": null,
+      "price": 5050000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip16p",
+      "condition": "new",
+      "previous": 5200000,
+      "price": null,
+      "source": null,
+      "note": "brand new price now listed per storage size"
+    },
+    {
+      "id": "ip16p-256gb",
+      "condition": "new",
+      "previous": null,
+      "price": 4050000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip16plus",
+      "condition": "new",
+      "previous": 4200000,
+      "price": null,
+      "source": null,
+      "note": "brand new price now listed per storage size"
+    },
+    {
+      "id": "ip16plus-128gb",
+      "condition": "new",
+      "previous": null,
+      "price": 3250000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip16plus-256gb",
+      "condition": "new",
+      "previous": null,
+      "price": 3550000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip16",
+      "condition": "new",
+      "previous": 3800000,
+      "price": null,
+      "source": null,
+      "note": "brand new price now listed per storage size"
+    },
+    {
+      "id": "ip16-128gb",
+      "condition": "new",
+      "previous": null,
+      "price": 2750000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip16-256gb",
+      "condition": "new",
+      "previous": null,
+      "price": 3000000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip15pm",
+      "condition": "new",
+      "previous": 5500000,
+      "price": null,
+      "source": null,
+      "note": "brand new price now listed per storage size"
+    },
+    {
+      "id": "ip15pm-256gb",
+      "condition": "new",
+      "previous": null,
+      "price": 3350000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip15pm-512gb",
+      "condition": "new",
+      "previous": null,
+      "price": 3600000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip15pm-1tb",
+      "condition": "new",
+      "previous": null,
+      "price": 3850000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip15p",
+      "condition": "new",
+      "previous": 4600000,
+      "price": null,
+      "source": null,
+      "note": "brand new price now listed per storage size"
+    },
+    {
+      "id": "ip15p-256gb",
+      "condition": "new",
+      "previous": null,
+      "price": 3050000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip15plus",
+      "condition": "new",
+      "previous": 3600000,
+      "price": null,
+      "source": null,
+      "note": "brand new price now listed per storage size"
+    },
+    {
+      "id": "ip15plus-128gb",
+      "condition": "new",
+      "previous": null,
+      "price": 2400000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip15plus-256gb",
+      "condition": "new",
+      "previous": null,
+      "price": 2600000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip15",
+      "condition": "new",
+      "previous": 3200000,
+      "price": null,
+      "source": null,
+      "note": "brand new price now listed per storage size"
+    },
+    {
+      "id": "ip15-128gb",
+      "condition": "new",
+      "previous": null,
+      "price": 2250000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip15-256gb",
+      "condition": "new",
+      "previous": null,
+      "price": 2450000,
+      "source": "gc",
+      "note": "new listing"
+    },
+    {
+      "id": "ip16e",
+      "condition": "new",
+      "previous": null,
+      "price": 2200000,
+      "source": "essimu",
+      "note": "new listing"
+    },
+    {
+      "id": "ip16pm",
+      "condition": "uk-used",
+      "previous": 4200000,
+      "price": 3700000,
+      "source": "essimu",
+      "note": ""
+    },
+    {
+      "id": "ip16p",
+      "condition": "uk-used",
+      "previous": 3500000,
+      "price": 3200000,
+      "source": "essimu",
+      "note": ""
+    },
+    {
+      "id": "ip15p",
+      "condition": "uk-used",
+      "previous": 3000000,
+      "price": 2900000,
+      "source": "essimu",
+      "note": ""
+    },
+    {
+      "id": "ip15",
+      "condition": "uk-used",
+      "previous": 2100000,
+      "price": 2100000,
+      "source": "essimu",
+      "note": ""
+    },
+    {
+      "id": "ip14pm",
+      "condition": "uk-used",
+      "previous": 2400000,
+      "price": 2600000,
+      "source": "essimu",
+      "note": ""
+    },
+    {
+      "id": "ip14p",
+      "condition": "uk-used",
+      "previous": 2000000,
+      "price": 2200000,
+      "source": "essimu",
+      "note": ""
+    },
+    {
+      "id": "ip14",
+      "condition": "uk-used",
+      "previous": 1600000,
+      "price": 1500000,
+      "source": "essimu",
+      "note": ""
+    },
+    {
+      "id": "ip14plus",
+      "condition": "uk-used",
+      "previous": 1800000,
+      "price": 1700000,
+      "source": "essimu",
+      "note": ""
+    },
+    {
+      "id": "ip13pm",
+      "condition": "uk-used",
+      "previous": 1900000,
+      "price": 1900000,
+      "source": "essimu",
+      "note": ""
+    },
+    {
+      "id": "ip13p",
+      "condition": "uk-used",
+      "previous": 1600000,
+      "price": 1650000,
+      "source": "essimu",
+      "note": ""
+    },
+    {
+      "id": "ip13",
+      "condition": "uk-used",
+      "previous": 1400000,
+      "price": 1200000,
+      "source": "essimu",
+      "note": ""
+    },
+    {
+      "id": "ip13mini",
+      "condition": "uk-used",
+      "previous": 1100000,
+      "price": 980000,
+      "source": "essimu",
+      "note": ""
+    },
+    {
+      "id": "ip12pm",
+      "condition": "uk-used",
+      "previous": 1200000,
+      "price": 1400000,
+      "source": "essimu",
+      "note": ""
+    },
+    {
+      "id": "ip12",
+      "condition": "uk-used",
+      "previous": 900000,
+      "price": 920000,
+      "source": "essimu",
+      "note": ""
+    },
+    {
+      "id": "ip11pm",
+      "condition": "uk-used",
+      "previous": 780000,
+      "price": 1100000,
+      "source": "essimu",
+      "note": ""
+    },
+    {
+      "id": "ip11",
+      "condition": "uk-used",
+      "previous": 650000,
+      "price": 750000,
+      "source": "essimu",
+      "note": ""
+    },
+    {
+      "id": "ipse3",
+      "condition": "uk-used",
+      "previous": 800000,
+      "price": 430000,
+      "source": "essimu",
+      "note": ""
+    },
+    {
+      "id": "ip15pm",
+      "condition": "uk-used",
+      "previous": 3600000,
+      "price": null,
+      "source": null,
+      "note": "owner list says 3400000, which is not below the researched brand new price, so shown as price on request"
+    },
+    {
+      "id": "ip15plus",
+      "condition": "uk-used",
+      "previous": 2400000,
+      "price": null,
+      "source": null,
+      "note": "owner list says 2400000, which is not below the researched brand new price, so shown as price on request"
+    },
+    {
+      "id": "ip14pm",
+      "condition": "new",
+      "previous": 3600000,
+      "price": null,
+      "source": null,
+      "note": "old price was higher than newer models; no current source found"
+    },
+    {
+      "id": "ip14p",
+      "condition": "new",
+      "previous": 3000000,
+      "price": null,
+      "source": null,
+      "note": "old price was higher than newer models; no current source found"
+    },
+    {
+      "id": "ip12p",
+      "condition": "uk-used",
+      "previous": null,
+      "price": 1200000,
+      "source": "essimu",
+      "note": "new listing"
+    },
+    {
+      "id": "ip12mini",
+      "condition": "uk-used",
+      "previous": null,
+      "price": 750000,
+      "source": "essimu",
+      "note": "new listing"
+    },
+    {
+      "id": "ip11p",
+      "condition": "uk-used",
+      "previous": null,
+      "price": 980000,
+      "source": "essimu",
+      "note": "new listing"
+    },
+    {
+      "id": "ipxsmax",
+      "condition": "uk-used",
+      "previous": null,
+      "price": 580000,
+      "source": "essimu",
+      "note": "new listing"
+    },
+    {
+      "id": "ipxs",
+      "condition": "uk-used",
+      "previous": null,
+      "price": 500000,
+      "source": "essimu",
+      "note": "new listing"
+    },
+    {
+      "id": "ipxr",
+      "condition": "uk-used",
+      "previous": null,
+      "price": 530000,
+      "source": "essimu",
+      "note": "new listing"
+    },
+    {
+      "id": "ipx",
+      "condition": "uk-used",
+      "previous": null,
+      "price": 470000,
+      "source": "essimu",
+      "note": "new listing"
+    },
+    {
+      "id": "ip8plus",
+      "condition": "uk-used",
+      "previous": null,
+      "price": 310000,
+      "source": "essimu",
+      "note": "new listing"
+    },
+    {
+      "id": "ip8",
+      "condition": "uk-used",
+      "previous": null,
+      "price": 260000,
+      "source": "essimu",
+      "note": "new listing"
+    },
+    {
+      "id": "ip7plus",
+      "condition": "uk-used",
+      "previous": null,
+      "price": 220000,
+      "source": "essimu",
+      "note": "new listing"
+    },
+    {
+      "id": "ip7",
+      "condition": "uk-used",
+      "previous": null,
+      "price": 180000,
+      "source": "essimu",
+      "note": "new listing"
+    },
+    {
+      "id": "ip6s",
+      "condition": "uk-used",
+      "previous": null,
+      "price": 120000,
+      "source": "essimu",
+      "note": "new listing"
+    },
+    {
+      "id": "ipse2",
+      "condition": "uk-used",
+      "previous": null,
+      "price": 340000,
+      "source": "essimu",
+      "note": "new listing"
+    },
+    {
+      "id": "mbp14m6",
+      "condition": "new",
+      "previous": null,
+      "price": null,
+      "source": null,
+      "note": "new listing"
+    },
+    {
+      "id": "mbp14oled",
+      "condition": "new",
+      "previous": null,
+      "price": null,
+      "source": null,
+      "note": "new listing"
+    },
+    {
+      "id": "mbp16oled",
+      "condition": "new",
+      "previous": null,
+      "price": null,
+      "source": null,
+      "note": "new listing"
+    },
+    {
+      "id": "mbpm5max",
+      "condition": "new",
+      "previous": null,
+      "price": 18000000,
+      "source": "hub-mac",
+      "note": "new listing"
+    },
+    {
+      "id": "mbp16m5pro",
+      "condition": "new",
+      "previous": null,
+      "price": 16550000,
+      "source": "gc-mac",
+      "note": "new listing"
+    },
+    {
+      "id": "mbp14m5pro",
+      "condition": "new",
+      "previous": null,
+      "price": 10150000,
+      "source": "gc-mac",
+      "note": "new listing"
+    },
+    {
+      "id": "mbp14m5-1tb",
+      "condition": "new",
+      "previous": null,
+      "price": 8550000,
+      "source": "gc-mac",
+      "note": "new listing"
+    },
+    {
+      "id": "mbp14m5-512gb",
+      "condition": "new",
+      "previous": null,
+      "price": 7450000,
+      "source": "gc-mac",
+      "note": "new listing"
+    },
+    {
+      "id": "mbp14m4pro",
+      "condition": "new",
+      "previous": null,
+      "price": 8200000,
+      "source": "gc-mac",
+      "note": "new listing"
+    },
+    {
+      "id": "mba15m5",
+      "condition": "new",
+      "previous": null,
+      "price": null,
+      "source": null,
+      "note": "new listing"
+    },
+    {
+      "id": "mba13m5-1tb",
+      "condition": "new",
+      "previous": null,
+      "price": 7150000,
+      "source": "gc-mac",
+      "note": "new listing"
+    },
+    {
+      "id": "mba13m5-512gb",
+      "condition": "new",
+      "previous": null,
+      "price": 5750000,
+      "source": "gc-mac",
+      "note": "new listing"
+    },
+    {
+      "id": "mbneo-512gb",
+      "condition": "new",
+      "previous": null,
+      "price": 3850000,
+      "source": "gc-mac",
+      "note": "new listing"
+    },
+    {
+      "id": "mbneo-256gb",
+      "condition": "new",
+      "previous": null,
+      "price": 3450000,
+      "source": "gc-mac",
+      "note": "new listing"
+    },
+    {
+      "id": "imacm6",
+      "condition": "new",
+      "previous": null,
+      "price": null,
+      "source": null,
+      "note": "new listing"
+    },
+    {
+      "id": "macminim6",
+      "condition": "new",
+      "previous": null,
+      "price": null,
+      "source": null,
+      "note": "new listing"
+    },
+    {
+      "id": "macminim5pro",
+      "condition": "new",
+      "previous": null,
+      "price": null,
+      "source": null,
+      "note": "new listing"
+    },
+    {
+      "id": "macstudio",
+      "condition": "new",
+      "previous": null,
+      "price": null,
+      "source": null,
+      "note": "new listing"
+    },
+    {
+      "id": "mbp14m4",
+      "condition": "new",
+      "previous": 8800000,
+      "price": null,
+      "source": null,
+      "note": "old price was higher than the newer M5 model; no current source found"
+    },
+    {
+      "id": "ipadpro13m5-512gb",
+      "condition": "new",
+      "previous": null,
+      "price": 6250000,
+      "source": "hub-ipad",
+      "note": "new listing"
+    },
+    {
+      "id": "ipadpro13m5-256gb",
+      "condition": "new",
+      "previous": null,
+      "price": 5280000,
+      "source": "hub-ipad",
+      "note": "new listing"
+    },
+    {
+      "id": "ipadpro11m5c",
+      "condition": "new",
+      "previous": null,
+      "price": 5350000,
+      "source": "hub-ipad",
+      "note": "new listing"
+    },
+    {
+      "id": "ipadpro11m5",
+      "condition": "new",
+      "previous": null,
+      "price": 4480000,
+      "source": "hub-ipad",
+      "note": "new listing"
+    },
+    {
+      "id": "ipadair13m4",
+      "condition": "new",
+      "previous": null,
+      "price": null,
+      "source": null,
+      "note": "new listing"
+    },
+    {
+      "id": "ipadair11m4",
+      "condition": "new",
+      "previous": null,
+      "price": 3750000,
+      "source": "dondolo",
+      "note": "new listing"
+    },
+    {
+      "id": "ipadminia20",
+      "condition": "new",
+      "previous": null,
+      "price": null,
+      "source": null,
+      "note": "new listing"
+    },
+    {
+      "id": "ipad11-128gb",
+      "condition": "new",
+      "previous": null,
+      "price": 2200000,
+      "source": "gc-ipad",
+      "note": "new listing"
+    },
+    {
+      "id": "ipad11-256gb",
+      "condition": "new",
+      "previous": null,
+      "price": 2650000,
+      "source": "gc-ipad",
+      "note": "new listing"
+    },
+    {
+      "id": "ipadpro13m4",
+      "condition": "new",
+      "previous": 5800000,
+      "price": 4600000,
+      "source": "gc-ipad",
+      "note": "source lists 256GB"
+    },
+    {
+      "id": "ipad10",
+      "condition": "new",
+      "previous": 1800000,
+      "price": 1850000,
+      "source": "hub-ipad",
+      "note": "source lists 64GB"
+    },
+    {
+      "id": "ipadminiA17",
+      "condition": "new",
+      "previous": 3200000,
+      "price": 2300000,
+      "source": "gc-ipad",
+      "note": "source lists 256GB"
+    },
+    {
+      "id": "airpodspro3",
+      "condition": "new",
+      "previous": null,
+      "price": 980000,
+      "source": "gc-audio",
+      "note": "new listing"
+    },
+    {
+      "id": "airpods5",
+      "condition": "new",
+      "previous": null,
+      "price": 750000,
+      "source": "hub-audio",
+      "note": "new listing"
+    },
+    {
+      "id": "airpods5w",
+      "condition": "new",
+      "previous": null,
+      "price": 850000,
+      "source": "gc-audio",
+      "note": "new listing"
+    },
+    {
+      "id": "airpods4",
+      "condition": "new",
+      "previous": 420000,
+      "price": 550000,
+      "source": "gc-audio",
+      "note": ""
+    },
+    {
+      "id": "airpods4anc",
+      "condition": "new",
+      "previous": 580000,
+      "price": 750000,
+      "source": "gc-audio",
+      "note": ""
+    },
+    {
+      "id": "airpodsmax",
+      "condition": "new",
+      "previous": 1800000,
+      "price": 1900000,
+      "source": "gc-audio",
+      "note": "source lists the USB-C model"
+    },
+    {
+      "id": "aws12",
+      "condition": "new",
+      "previous": null,
+      "price": 1950000,
+      "source": "gc-watch",
+      "note": "new listing"
+    },
+    {
+      "id": "awultra4",
+      "condition": "new",
+      "previous": null,
+      "price": 3600000,
+      "source": "gc-watch",
+      "note": "new listing"
+    },
+    {
+      "id": "awultra3",
+      "condition": "new",
+      "previous": null,
+      "price": 2850000,
+      "source": "gc-watch",
+      "note": "new listing"
+    },
+    {
+      "id": "aws11",
+      "condition": "new",
+      "previous": null,
+      "price": 1680000,
+      "source": "gc-watch",
+      "note": "new listing"
+    },
+    {
+      "id": "awse3",
+      "condition": "new",
+      "previous": null,
+      "price": 1200000,
+      "source": "gc-watch",
+      "note": "new listing"
+    },
+    {
+      "id": "awultra2",
+      "condition": "new",
+      "previous": 2800000,
+      "price": 2550000,
+      "source": "gc-watch",
+      "note": ""
+    },
+    {
+      "id": "earpods-usbc",
+      "condition": "new",
+      "previous": null,
+      "price": 95000,
+      "source": "gc-audio",
+      "note": "new listing"
+    },
+    {
+      "id": "earpods-lightning",
+      "condition": "new",
+      "previous": null,
+      "price": 95000,
+      "source": "gc-audio",
+      "note": "new listing"
+    },
+    {
+      "id": "magicmouse",
+      "condition": "new",
+      "previous": null,
+      "price": 450000,
+      "source": "gc-mac",
+      "note": "new listing"
+    },
+    {
+      "id": "ip18pm-256gb",
+      "condition": "new",
+      "previous": 7250000,
+      "price": 8300000,
+      "source": "bagz",
+      "note": "Market guide only; Highest current brand-new Uganda retail listing found for this storage."
+    },
+    {
+      "id": "ip18pm-512gb",
+      "condition": "new",
+      "previous": 7950000,
+      "price": 8900000,
+      "source": "bagz",
+      "note": "Market guide only; Highest current brand-new Uganda retail listing found for this storage."
+    },
+    {
+      "id": "ip18pm-1tb",
+      "condition": "new",
+      "previous": 10350000,
+      "price": 11800000,
+      "source": "bagz",
+      "note": "Market guide only; Highest current brand-new Uganda retail listing found for this storage."
+    },
+    {
+      "id": "ip18pm-2tb",
+      "condition": "new",
+      "previous": 12500000,
+      "price": 14000000,
+      "source": "bagz",
+      "note": "Market guide only; Highest current brand-new Uganda retail listing found for this storage."
+    },
+    {
+      "id": "ip18p-256gb",
+      "condition": "new",
+      "previous": 6250000,
+      "price": 6500000,
+      "source": "bagz",
+      "note": "Market guide only; Highest current brand-new Uganda retail listing found for this storage."
+    },
+    {
+      "id": "ip18p-1tb",
+      "condition": "new",
+      "previous": 8150000,
+      "price": 9000000,
+      "source": "bagz",
+      "note": "Market guide only; Highest current brand-new Uganda retail listing found for this storage."
+    },
+    {
+      "id": "ipduo-256gb",
+      "condition": "new",
+      "previous": 9850000,
+      "price": 14000000,
+      "source": "bagz",
+      "note": "Market guide only; Highest current brand-new Uganda retail listing found for this storage."
+    },
+    {
+      "id": "ipduo-512gb",
+      "condition": "new",
+      "previous": 11550000,
+      "price": 15000000,
+      "source": "bagz",
+      "note": "Market guide only; Highest current brand-new Uganda retail listing found for this storage."
+    },
+    {
+      "id": "ip17pm-256gb",
+      "condition": "new",
+      "previous": 5800000,
+      "price": 5900000,
+      "source": "bagz",
+      "note": "Market guide only; Highest current brand-new Uganda retail listing found for this storage."
+    },
+    {
+      "id": "ip17pm-512gb",
+      "condition": "new",
+      "previous": 6550000,
+      "price": 6900000,
+      "source": "bagz",
+      "note": "Market guide only; Highest current brand-new Uganda retail listing found for this storage."
+    },
+    {
+      "id": "ip17pm-1tb",
+      "condition": "new",
+      "previous": 7250000,
+      "price": 7400000,
+      "source": "bagz",
+      "note": "Market guide only; Highest current brand-new Uganda retail listing found for this storage."
+    },
+    {
+      "id": "ip16pm-256gb",
+      "condition": "new",
+      "previous": 4350000,
+      "price": 4700000,
+      "source": "bagz",
+      "note": "Market guide only; Highest current brand-new Uganda retail listing found for this storage."
+    },
+    {
+      "id": "ip16pm-512gb",
+      "condition": "new",
+      "previous": 4750000,
+      "price": 5600000,
+      "source": "bagz",
+      "note": "Market guide only; Highest current brand-new Uganda retail listing found for this storage."
+    },
+    {
+      "id": "ip16pm-1tb",
+      "condition": "new",
+      "previous": 5050000,
+      "price": 6500000,
+      "source": "bagz",
+      "note": "Market guide only; Highest current brand-new Uganda retail listing found for this storage."
+    },
+    {
+      "id": "ip15pm-256gb",
+      "condition": "new",
+      "previous": 3350000,
+      "price": 3600000,
+      "source": "bagz",
+      "note": "Market guide only; Highest current brand-new Uganda retail listing found for this storage."
+    },
+    {
+      "id": "ip15pm-512gb",
+      "condition": "new",
+      "previous": 3600000,
+      "price": 3800000,
+      "source": "bagz",
+      "note": "Market guide only; Highest current brand-new Uganda retail listing found for this storage."
+    },
+    {
+      "id": "ip15pm-1tb",
+      "condition": "new",
+      "previous": 3850000,
+      "price": 4000000,
+      "source": "bagz",
+      "note": "Market guide only; Highest current brand-new Uganda retail listing found for this storage."
+    },
+    {
+      "id": "ip15p-256gb",
+      "condition": "new",
+      "previous": 3050000,
+      "price": 3400000,
+      "source": "bagz",
+      "note": "Market guide only; Highest current brand-new Uganda retail listing found for this storage."
+    },
+    {
+      "id": "ip15-128gb",
+      "condition": "new",
+      "previous": 2250000,
+      "price": 2400000,
+      "source": "bagz",
+      "note": "Market guide only; Highest current brand-new Uganda retail listing found for this storage."
+    },
+    {
+      "id": "ip15-256gb",
+      "condition": "new",
+      "previous": 2450000,
+      "price": 2500000,
+      "source": "bagz",
+      "note": "Market guide only; Highest current brand-new Uganda retail listing found for this storage."
+    },
+    {
+      "id": "ip15pm",
+      "condition": "uk-used",
+      "previous": null,
+      "price": 2910000,
+      "source": "fixit",
+      "note": "Market guide only; Current UK-used Grade A listing; replaces price-on-request where a comparable market listing is available."
+    },
+    {
+      "id": "ip14",
+      "condition": "uk-used",
+      "previous": 1500000,
+      "price": 1530000,
+      "source": "fixit",
+      "note": "Market guide only; Highest current UK-used Grade A listing found."
+    },
+    {
+      "id": "ip13",
+      "condition": "uk-used",
+      "previous": 1200000,
+      "price": 1280000,
+      "source": "fixit",
+      "note": "Market guide only; Highest current UK-used Grade A listing found."
+    },
+    {
+      "id": "ip12",
+      "condition": "uk-used",
+      "previous": 920000,
+      "price": 1100000,
+      "source": "online",
+      "note": "Market guide only; Current Uganda listing explicitly marked UK Used."
+    },
+    {
+      "id": "ipxr",
+      "condition": "uk-used",
+      "previous": 530000,
+      "price": 600000,
+      "source": "applextreme",
+      "note": "Market guide only; Current Uganda pre-owned guide price; confirm UK provenance and exact condition before quoting."
+    },
+    {
+      "id": "ip18p-256gb",
+      "condition": "new",
+      "previous": 6500000,
+      "price": 6800000,
+      "source": "bagz",
+      "note": "Market guide only; Highest published local listing found; market guide only."
+    },
+    {
+      "id": "ip18p-512gb",
+      "condition": "new",
+      "previous": 7650000,
+      "price": 7800000,
+      "source": "bagz",
+      "note": "Market guide only; Highest published local listing found; market guide only."
+    },
+    {
+      "id": "ip18p-1tb",
+      "condition": "new",
+      "previous": 9000000,
+      "price": 9400000,
+      "source": "bagz",
+      "note": "Market guide only; Highest published local listing found; market guide only."
+    },
+    {
+      "id": "ipduo-256gb",
+      "condition": "new",
+      "previous": 14000000,
+      "price": 15850000,
+      "source": "bagz",
+      "note": "Market guide only; Current Ugandan retailer listing; market guide only."
+    },
+    {
+      "id": "ipduo-512gb",
+      "condition": "new",
+      "previous": 15000000,
+      "price": 16800000,
+      "source": "bagz",
+      "note": "Market guide only; Current Ugandan retailer listing; market guide only."
+    },
+    {
+      "id": "ip17pm-256gb",
+      "condition": "new",
+      "previous": 5900000,
+      "price": 6000000,
+      "source": "bagz",
+      "note": "Market guide only; Current Ugandan retailer listing; market guide only."
+    },
+    {
+      "id": "ip15pm-256gb",
+      "condition": "new",
+      "previous": 3600000,
+      "price": 3800000,
+      "source": "bagz",
+      "note": "Market guide only; Highest current/archived local retail listing found."
+    },
+    {
+      "id": "ip15pm-512gb",
+      "condition": "new",
+      "previous": 3800000,
+      "price": 4050000,
+      "source": "bagz",
+      "note": "Market guide only; Highest current/archived local retail listing found."
+    },
+    {
+      "id": "ip15pm-1tb",
+      "condition": "new",
+      "previous": 4000000,
+      "price": 4250000,
+      "source": "bagz",
+      "note": "Market guide only; Highest current/archived local retail listing found."
+    },
+    {
+      "id": "ip15plus-128gb",
+      "condition": "new",
+      "previous": 2400000,
+      "price": 2600000,
+      "source": "bagz",
+      "note": "Market guide only; Highest published local listing found."
+    },
+    {
+      "id": "ip15plus-256gb",
+      "condition": "new",
+      "previous": 2600000,
+      "price": 2800000,
+      "source": "bagz",
+      "note": "Market guide only; Highest published local listing found."
+    },
+    {
+      "id": "ip16-128gb",
+      "condition": "new",
+      "previous": 2750000,
+      "price": 3000000,
+      "source": "bagz",
+      "note": "Market guide only; Current Ugandan retailer listing."
+    },
+    {
+      "id": "ip16-256gb",
+      "condition": "new",
+      "previous": 3000000,
+      "price": 3300000,
+      "source": "bagz",
+      "note": "Market guide only; Current Ugandan retailer listing."
+    },
+    {
+      "id": "ip16plus-256gb",
+      "condition": "new",
+      "previous": 3550000,
+      "price": 3850000,
+      "source": "bagz",
+      "note": "Market guide only; Current Ugandan retailer listing."
+    },
+    {
+      "id": "ip15pm",
+      "condition": "uk-used",
+      "previous": 2910000,
+      "price": 3100000,
+      "source": "device",
+      "note": "Market guide only; Specific UK-used 256GB listing; market guide only."
+    },
+    {
+      "id": "ip16",
+      "condition": "uk-used",
+      "previous": 2600000,
+      "price": 3100000,
+      "source": "device",
+      "note": "Market guide only; Specific UK-used 256GB listing; market guide only."
+    },
+    {
+      "id": "ip14pm",
+      "condition": "uk-used",
+      "previous": 2600000,
+      "price": 2700000,
+      "source": "device",
+      "note": "Market guide only; Specific UK-used 512GB listing; market guide only."
+    },
+    {
+      "id": "ip14p",
+      "condition": "uk-used",
+      "previous": 2200000,
+      "price": 2400000,
+      "source": "device",
+      "note": "Market guide only; Specific UK-used 256GB listing; market guide only."
+    },
+    {
+      "id": "ip13pm",
+      "condition": "uk-used",
+      "previous": 1900000,
+      "price": 2200000,
+      "source": "device",
+      "note": "Market guide only; Specific UK-used 256GB listing; market guide only."
+    },
+    {
+      "id": "ip13p",
+      "condition": "uk-used",
+      "previous": 1650000,
+      "price": 2000000,
+      "source": "device",
+      "note": "Market guide only; Specific UK-used 256GB listing; market guide only."
+    },
+    {
+      "id": "ip12pm",
+      "condition": "uk-used",
+      "previous": 1400000,
+      "price": 1650000,
+      "source": "bagz",
+      "note": "Market guide only; Specific UK-used 256GB listing; market guide only."
+    },
+    {
+      "id": "ip12p",
+      "condition": "uk-used",
+      "previous": 1200000,
+      "price": 1400000,
+      "source": "bagz",
+      "note": "Market guide only; Specific UK-used 256GB listing; market guide only."
+    },
+    {
+      "id": "ip12",
+      "condition": "uk-used",
+      "previous": 1100000,
+      "price": 1150000,
+      "source": "bagz",
+      "note": "Market guide only; Specific UK-used 128GB listing; market guide only."
+    },
+    {
+      "id": "ip11pm",
+      "condition": "uk-used",
+      "previous": 1100000,
+      "price": 1250000,
+      "source": "bagz",
+      "note": "Market guide only; Specific UK-used 256GB listing; market guide only."
+    },
+    {
+      "id": "ip11p",
+      "condition": "uk-used",
+      "previous": 980000,
+      "price": 1150000,
+      "source": "bagz",
+      "note": "Market guide only; Specific UK-used 256GB listing; market guide only."
+    },
+    {
+      "id": "ip11",
+      "condition": "uk-used",
+      "previous": 750000,
+      "price": 1000000,
+      "source": "bagz",
+      "note": "Market guide only; Specific UK-used 128GB listing; market guide only."
+    },
+    {
+      "id": "ipxsmax",
+      "condition": "uk-used",
+      "previous": 580000,
+      "price": 900000,
+      "source": "bagz",
+      "note": "Market guide only; Specific used 256GB listing; market guide only."
+    },
+    {
+      "id": "ipxr",
+      "condition": "uk-used",
+      "previous": 600000,
+      "price": 700000,
+      "source": "bagz",
+      "note": "Market guide only; Specific UK-used 64GB listing; market guide only."
+    },
+    {
+      "id": "ipx",
+      "condition": "uk-used",
+      "previous": 470000,
+      "price": 700000,
+      "source": "bagz",
+      "note": "Market guide only; Specific UK-used 256GB listing; market guide only."
+    },
+    {
+      "id": "ip16pm-256gb",
+      "condition": "new",
+      "previous": 4700000,
+      "price": 4800000,
+      "source": "applecenter",
+      "note": "Market guide only; Highest verified local retailer listing found for 256GB."
+    },
+    {
+      "id": "ip16pm-512gb",
+      "condition": "new",
+      "previous": 5600000,
+      "price": 4850000,
+      "source": "thehub",
+      "note": "Market guide only; Highest current local retail listing found for 512GB."
+    },
+    {
+      "id": "ip16pm-1tb",
+      "condition": "new",
+      "previous": 6500000,
+      "price": 5115000,
+      "source": "yotech",
+      "note": "Market guide only; Highest verified brand-new Kampala retail listing found for 1TB."
+    },
+    {
+      "id": "ip15pm",
+      "condition": "uk-used",
+      "previous": 3100000,
+      "price": 3967500,
+      "source": "kwt",
+      "note": "Market guide only; highest published UK-used Ugandan retailer listing found. iPhone 15 Pro Max 256GB UK Used listing. Verify availability and exact storage before quoting."
+    },
+    {
+      "id": "ip15p",
+      "condition": "uk-used",
+      "previous": 2900000,
+      "price": 3507500,
+      "source": "kwt",
+      "note": "Market guide only; highest published UK-used Ugandan retailer listing found. iPhone 15 Pro 256GB UK Used listing. Verify availability and exact storage before quoting."
+    },
+    {
+      "id": "ip15plus",
+      "condition": "uk-used",
+      "previous": null,
+      "price": 3162500,
+      "source": "kwt",
+      "note": "Market guide only; highest published UK-used Ugandan retailer listing found. iPhone 15 Plus 256GB UK Used listing. Verify availability and exact storage before quoting."
+    },
+    {
+      "id": "ip15",
+      "condition": "uk-used",
+      "previous": 2100000,
+      "price": 2645000,
+      "source": "kwt",
+      "note": "Market guide only; highest published UK-used Ugandan retailer listing found. iPhone 15 256GB UK Used listing. Verify availability and exact storage before quoting."
+    },
+    {
+      "id": "ip14pm",
+      "condition": "uk-used",
+      "previous": 2700000,
+      "price": 3450000,
+      "source": "kwt",
+      "note": "Market guide only; highest published UK-used Ugandan retailer listing found. iPhone 14 Pro Max 512GB UK Used listing. Verify availability and exact storage before quoting."
+    },
+    {
+      "id": "ip12pm",
+      "condition": "uk-used",
+      "previous": 1650000,
+      "price": 2012500,
+      "source": "kwt",
+      "note": "Market guide only; highest published UK-used Ugandan retailer listing found. iPhone 12 Pro Max 256GB UK Used listing. Verify availability and exact storage before quoting."
+    },
+    {
+      "id": "ip12",
+      "condition": "uk-used",
+      "previous": 1150000,
+      "price": 1380000,
+      "source": "kwt",
+      "note": "Market guide only; highest published UK-used Ugandan retailer listing found. iPhone 12 256GB UK Used listing. Verify availability and exact storage before quoting."
+    },
+    {
+      "id": "ip11",
+      "condition": "uk-used",
+      "previous": 1000000,
+      "price": 1069500,
+      "source": "kwt",
+      "note": "Market guide only; highest published UK-used Ugandan retailer listing found. iPhone 11 128GB UK Used listing. Verify availability and exact storage before quoting."
+    },
+    {
+      "id": "ip11p",
+      "condition": "uk-used",
+      "previous": 1150000,
+      "price": 1207500,
+      "source": "kwt",
+      "note": "Market guide only; highest published UK-used Ugandan retailer listing found. iPhone 11 Pro 64GB UK Used listing. Verify availability and exact storage before quoting."
+    }
+  ]
 }
