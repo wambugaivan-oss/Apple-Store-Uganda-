@@ -32,7 +32,7 @@ for (const p of products) {
   for (const image of p.images) {
     if (typeof image !== 'string' || !image.trim()) fail(p.id + ' has an empty or invalid product image entry');
     if (image.startsWith('/')) {
-      const localImage = path.join(root, image.replace(/^\\/+/, '').split(/[?#]/)[0]);
+      const localImage = path.join(root, image.replace(/^\/+/, '').split(/[?#]/)[0]);
       if (!fs.existsSync(localImage) || !fs.statSync(localImage).isFile()) fail(p.id + ' references a missing local product image: ' + image);
     } else {
       let parsedImage;
