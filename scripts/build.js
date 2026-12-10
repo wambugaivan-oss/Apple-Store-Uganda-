@@ -58,6 +58,20 @@ if (key) {
 const modelPages = R.build(site, repairs, products, pages);
 const allPages = pages.concat(modelPages);
 
+/* Stable, readable static URLs for product detail pages. */
+const slugify = (value) => String(value || '').toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const iphoneGroups = C.iphoneModels(products);
+const productPages = products.filter((p) => p.category !== 'iphone').map((p) => ({ primary: p, products: [p], name: p.name + (p.storage ? ' ' + p.storage : '') }))
+  .concat(iphoneGroups.map((g) => ({ primary: g.primary, products: g.products, name: g.model })));
+const usedProductSlugs = new Set();
+for (const page of productPages) {
+  let slug = slugify(page.name);
+  if (!slug || usedProductSlugs.has(slug)) slug = slug + '-' + page.primary.id.toLowerCase();
+  usedProductSlugs.add(slug);
+  page.path = '/products/' + slug + '.html';
+  page.products.forEach((p) => { p.seoUrl = page.path; });
+}
+
 /* ───── Browser data files ───── */
 const clientConfig = {
   whatsapp: site.whatsapp, phoneDisplay: site.phoneDisplay, email: site.email || '', gaMeasurementId: site.gaMeasurementId,
@@ -68,7 +82,158 @@ write('assets/js/config.js', banner + 'window.ASU_CONFIG = ' + JSON.stringify(cl
 write('assets/js/catalog-data.js', banner + 'window.ASU_PRODUCTS = ' + JSON.stringify(products).replace(/</g, '\\u003c') + ';');
 const accessories = JSON.parse(read('data/accessories.json'));
 write('assets/js/accessories-data.js', banner + 'window.ASU_ACCESSORIES = ' + JSON.stringify(accessories).replace(/</g, '\\u003c') + ';');
-write('assets/js/repair-data.js', banner + 'window.ASU_REPAIRS = ' + JSON.stringify(R.clientData(repairs)) + ';\nwindow.ASU_REPAIR_FULL = ' + JSON.stringify(repairs).replace(/</g, '\\u003c') + ';');
+const repairDetailPages = R.detailPages(repairs);
+const repairDetailUrls = Object.fromEntries(repairDetailPages.map((page) => [page.model + '|' + page.part, page.path]));
+/* Permanent server-side redirects keep old shared/search URLs working while
+ * consolidating them onto the clean static pages. */
+const vercelConfig = JSON.parse(read('vercel.json'));
+const retainedRedirects = (vercelConfig.redirects || []).filter((rule) => rule.source !== '/item.html' && rule.source !== '/repair-detail.html');
+const productRedirects = products.filter((p) => p.seoUrl).map((p) => ({
+  source: '/item.html',
+  has: [{ type: 'query', key: 'id', value: p.id }],
+  destination: p.seoUrl,
+  statusCode: 301
+}));
+const repairRedirects = repairDetailPages.map((page) => ({
+  source: '/repair-detail.html',
+  has: [
+    { type: 'query', key: 'model', value: page.model },
+    { type: 'query', key: 'part', value: page.part }
+  ],
+  destination: page.path,
+  statusCode: 301
+}));
+vercelConfig.redirects = retainedRedirects.concat(productRedirects, repairRedirects);
+if (vercelConfig.redirects.length > 1024) fail('Vercel redirect count exceeds the platform limit');
+write('vercel.json', JSON.stringify(vercelConfig, null, 2));
+
+write('assets/js/repair-data.js', banner + 'window.ASU_REPAIRS = ' + JSON.stringify(R.clientData(repairs)) + ';\nwindow.ASU_REPAIR_FULL = ' + JSON.stringify(repairs).replace(/</g, '\\u003c') + ';\nwindow.ASU_REPAIR_DETAIL_URLS = ' + JSON.stringify(repairDetailUrls) + ';');
+
+
+/* ───── Pre-render product pages ─────
+ * Query-string pages are difficult for crawlers to discover reliably. Each canonical
+ * product now has a real HTML file with its own title, description, canonical,
+ * visible product copy and structured data before JavaScript runs.
+ */
+function productText(p) {
+  return [p.description, p.specs, p.tag].filter(Boolean).join(' · ');
+}
+function productOffer(p, v, url) {
+  if (v.price_confirmed !== true || !C.validPrice(v.price)) return null;
+  const offer = { '@type': 'Offer', url, price: v.price, priceCurrency: 'UGX',
+    itemCondition: 'https://schema.org/' + (v.condition === 'new' ? 'NewCondition' : 'UsedCondition'),
+    seller: { '@type': 'Organization', name: site.name } };
+  const availability = { in_stock: 'InStock', out_of_stock: 'OutOfStock', on_request: 'BackOrder' }[v.stock];
+  if (availability) offer.availability = 'https://schema.org/' + availability;
+  return offer;
+}
+function renderProductPage(page) {
+  const p = page.primary;
+  const url = site.url + page.path;
+  const isIphone = p.category === 'iphone';
+  const title = (isIphone ? page.name + ' price in Uganda' : page.name + ' price & specifications in Uganda') + ' | Apple Store Uganda';
+  const description = (isIphone ? 'Compare ' + page.name + ' storage and condition options in Uganda.' : 'Explore ' + page.name + ' specifications and buying options in Uganda.') +
+    ' Check current availability and final price with Apple Store Uganda in Kampala.';
+  const allVariants = page.products.flatMap((item) => (item.variants || []).map((v) => ({ product: item, variant: v })));
+  const variantsHtml = allVariants.map(({ product, variant }) => {
+    const condition = C.CONDITION_LABEL[variant.condition] || variant.condition;
+    const price = C.validPrice(variant.price) ? C.formatUGX(variant.price) : 'Price on request';
+    const storage = product.storage ? ' · ' + product.storage : '';
+    return '<li><strong>' + esc(condition) + esc(storage) + ':</strong> ' + esc(price) + '</li>';
+  }).join('');
+  const facts = productText(p);
+  const image = p.images && p.images.length ? p.images[0] : '';
+  const intro = '<div class="detail-error product-static-intro"><p class="detail-kicker">' + esc(C.CATEGORIES.includes(p.category) ? p.category : 'Apple product') + ' · Kampala, Uganda</p>' +
+    '<h1 class="detail-title">' + esc(page.name) + '</h1>' +
+    (facts ? '<p class="detail-muted">' + esc(facts) + '</p>' : '') +
+    '<p class="detail-muted">Compare available configurations and conditions below. Prices are guides; confirm stock, condition and the final price before paying.</p>' +
+    '<h2>Available options</h2><ul>' + variantsHtml + '</ul>' +
+    '<p><a class="btn-dark" href="https://wa.me/' + esc(site.whatsapp) + '?text=' + encodeURIComponent('Hello Apple Store Uganda, please confirm availability and the latest price for ' + page.name + '.') + '" target="_blank" rel="noopener">Confirm price and availability on WhatsApp</a></p></div>';
+  const crumbs = [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: site.url + '/' },
+    { '@type': 'ListItem', position: 2, name: isIphone ? 'iPhones in Uganda' : 'Apple products', item: site.url + (isIphone ? '/iphones-uganda.html' : '/#catalog') },
+    { '@type': 'ListItem', position: 3, name: page.name, item: url }
+  ];
+  let productNode;
+  if (isIphone) {
+    const hasVariant = page.products.flatMap((item) => item.variants.map((v) => {
+      const node = { '@type': 'Product', name: item.name + (item.storage ? ' ' + item.storage : ''),
+        sku: item.id + '-' + v.condition, brand: { '@type': 'Brand', name: item.brand || 'Apple' },
+        description: productText(item) || description,
+        additionalProperty: [{ '@type': 'PropertyValue', name: 'Condition', value: C.CONDITION_LABEL[v.condition] || v.condition }] };
+      if (item.storage) node.size = item.storage;
+      if (item.images && item.images.length) node.image = item.images.map((src) => src.startsWith('/') ? site.url + src : src);
+      const offer = productOffer(item, v, url);
+      if (offer) node.offers = offer;
+      return node;
+    }));
+    productNode = { '@type': 'ProductGroup', '@id': url + '#product-group', url, name: page.name,
+      description, productGroupID: slugify(page.name), brand: { '@type': 'Brand', name: 'Apple' },
+      variesBy: ['https://schema.org/size', 'https://schema.org/itemCondition'], hasVariant };
+    if (image) productNode.image = [image.startsWith('/') ? site.url + image : image];
+  } else {
+    productNode = { '@type': 'Product', '@id': url + '#product', url, name: page.name,
+      sku: p.id, brand: { '@type': 'Brand', name: p.brand || 'Apple' },
+      description: facts || description, category: p.category };
+    if (image) productNode.image = [image.startsWith('/') ? site.url + image : image];
+    const offers = p.variants.map((v) => productOffer(p, v, url)).filter(Boolean);
+    if (offers.length) productNode.offers = offers;
+  }
+  const graph = [
+    { '@type': 'BreadcrumbList', '@id': url + '#breadcrumb', itemListElement: crumbs },
+    productNode
+  ];
+  let html = read('item.html');
+  html = html.replace(/<title>[\s\S]*?<\/title>/, '<title>' + esc(title) + '</title>');
+  html = html.replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + esc(description) + '">');
+  html = html.replace(/<script src="\/assets\/js\/catalog-data\.js"><\/script>\s*<script>[\s\S]*?<\/script>/, '');
+  html = html.replace('</head>', '<link rel="canonical" href="' + esc(url) + '"><meta property="og:title" content="' + esc(title) + '"><meta property="og:description" content="' + esc(description) + '"><meta property="og:url" content="' + esc(url) + '">' +
+    (image ? '<meta property="og:image" content="' + esc(image.startsWith('/') ? site.url + image : image) + '">' : '') +
+    '<script id="product-detail-jsonld" type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c') + '</script></head>');
+  html = html.replace('<body class="landing">', '<body class="landing" data-product-id="' + esc(p.id) + '" data-product-url="' + esc(url) + '">');
+  html = html.replace('<div id="itemDetail" aria-live="polite"><div class="detail-error"><p>Loading product details…</p></div></div>', '<div id="itemDetail" aria-live="polite">' + intro + '</div>');
+  html = html.replace('<script src="/assets/js/item-detail.js" defer></script>', '<script src="/assets/js/catalog-data.js" defer></script>\n<script src="/assets/js/item-detail.js" defer></script>');
+  write('products/' + page.path.split('/').pop(), html);
+}
+fs.mkdirSync(path.join(root, 'products'), { recursive: true });
+productPages.forEach(renderProductPage);
+
+
+/* ───── Pre-render priced repair detail pages ───── */
+function renderRepairDetailPage(page) {
+  const url = site.url + page.path;
+  const title = page.model + ' ' + page.part + ' in Kampala | Repair Price & Fitting | Apple Store Uganda';
+  const description = 'Repair ' + page.model + ' in Kampala: ' + page.part + '. Guide price ' + C.formatUGX(page.price) + '. Confirm part availability, fitting fee and final fitted price with Apple Store Uganda.';
+  const graph = [
+    { '@type': 'BreadcrumbList', '@id': url + '#breadcrumb', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: site.url + '/' },
+      { '@type': 'ListItem', position: 2, name: 'Repairs', item: site.url + '/repair-service.html' },
+      { '@type': 'ListItem', position: 3, name: page.model + ' ' + page.part, item: url }
+    ]},
+    { '@type': 'Service', '@id': url + '#service', name: page.model + ' ' + page.part,
+      serviceType: page.part, description, url, mainEntityOfPage: url,
+      provider: { '@type': 'LocalBusiness', name: site.name, telephone: site.phoneE164,
+        address: { '@type': 'PostalAddress', streetAddress: [site.location, site.street].filter(Boolean).join(', '), addressLocality: 'Kampala', addressCountry: 'UG' }},
+      areaServed: { '@type': 'City', name: 'Kampala' } }
+  ];
+  const message = 'Hello Apple Store Uganda, I need a repair for ' + page.model + ': ' + page.part + '. Guide price shown: ' + C.formatUGX(page.price) + '. Please confirm the part, fitting/labour fee, final fitted price, availability and warranty.';
+  const intro = '<div class="repair-layout"><div class="repair-blank" role="img" aria-label="Repair part illustration placeholder"></div><div><p class="detail-kicker">Repair service · Kampala, Uganda</p><h1 class="detail-title">' + esc(page.model + ' ' + page.part) + '</h1><p>' + esc(page.detail || ('Replacement or repair of ' + page.part.toLowerCase() + ' for ' + page.model + '.')) + '</p><div class="repair-price">' + esc(C.formatUGX(page.price)) + '</div><p class="repair-muted">Guide price only. Confirm the final fitted price, part availability and warranty before approving the repair.</p><div class="repair-actions"><a class="btn-dark" href="' + esc(C.waLink(site.whatsapp, message)) + '" target="_blank" rel="noopener" data-wa="repair">Ask on WhatsApp</a><a class="btn-ghost" href="tel:' + esc(site.phoneE164) + '">Call ' + esc(site.phoneDisplay) + '</a></div><p class="repair-muted">Typical fitting time: ' + esc(page.time || 'To be confirmed after inspection') + '</p></div></div>';
+  let html = read('repair-detail.html');
+  html = html.replace(/<title>[\s\S]*?<\/title>/, '<title>' + esc(title) + '</title>');
+  html = html.replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + esc(description) + '">');
+  const start = html.indexOf('<script>\n(function(){');
+  if (start >= 0) {
+    const end = html.indexOf('</script>', start);
+    if (end < 0) fail('repair detail metadata script is not closed');
+    html = html.slice(0, start) + html.slice(end + 9);
+  }
+  html = html.replace('</head>', '<link rel="canonical" href="' + esc(url) + '"><meta property="og:title" content="' + esc(title) + '"><meta property="og:description" content="' + esc(description) + '"><meta property="og:url" content="' + esc(url) + '"><script id="repair-detail-jsonld" type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c') + '</script></head>');
+  html = html.replace('<body class="landing">', '<body class="landing" data-repair-model="' + esc(page.model) + '" data-repair-part="' + esc(page.part) + '" data-repair-url="' + esc(page.path) + '">');
+  html = html.replace(/<main class="detail-wrap" id="repairDetail">[\s\S]*?<\/main>/, '<main class="detail-wrap" id="repairDetail"><nav class="breadcrumbs"><ol><li><a href="/">Home</a></li><li><a href="/repair-service.html">Repairs</a></li><li aria-current="page">' + esc(page.model + ' ' + page.part) + '</li></ol></nav>' + intro + '</main>');
+  write('repair-details/' + page.path.split('/').pop(), html);
+}
+fs.mkdirSync(path.join(root, 'repair-details'), { recursive: true });
+repairDetailPages.forEach(renderRepairDetailPage);
 
 /* ───── Structured data ───── */
 const BUSINESS = site.url + '/#business';
@@ -331,8 +496,7 @@ ${P.bottom(site)}
 </body>
 </html>`);
 
-const itemDetailUrls = products.filter((p) => p.category !== 'iphone').map((p) => '/item.html?id=' + encodeURIComponent(p.id))
-  .concat(C.iphoneModels(products).map((group) => '/item.html?id=' + encodeURIComponent(group.primary.id)));
+const itemDetailUrls = productPages.map((page) => page.path);
 const detailUrls = ['/apple-device-services-uganda.html','/apple-accessories-uganda.html','/repair-service.html?service=screen','/repair-service.html?service=battery','/repair-service.html?service=charging','/repair-service.html?service=camera','/repair-service.html?service=back','/repair-service.html?service=macbook','/repair-service.html?service=software','/repair-service.html?service=unlock','/repair-service.html?service=water','/repair-service.html?service=data','/terms.html'].concat(itemDetailUrls,
   allPages.flatMap((p) => (p.tables || []).flatMap((t) => t.rows.map((r) => r.href).filter(Boolean)))
 );

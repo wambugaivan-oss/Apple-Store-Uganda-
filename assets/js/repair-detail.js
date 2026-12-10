@@ -3,8 +3,14 @@
 var root=document.getElementById('repairDetail');
 var cfg=window.ASU_CONFIG||{};
 var q=new URLSearchParams(location.search);
-var model=q.get('model')||'';
-var part=q.get('part')||'';
+var model=q.get('model')||(document.body&&document.body.getAttribute('data-repair-model'))||'';
+var part=q.get('part')||(document.body&&document.body.getAttribute('data-repair-part'))||'';
+var repairUrls=window.ASU_REPAIR_DETAIL_URLS||{};
+var repairPath=repairUrls[model+'|'+part]||'';
+if(repairPath&&location.pathname===repairPath&&location.search&&history&&history.replaceState)history.replaceState(null,'',location.pathname);
+if(repairPath&&q.has('model')&&location.pathname!==repairPath){location.replace(repairPath);return;}
+function setNoIndex(){var robots=document.querySelector('meta[name="robots"]');if(!robots){robots=document.createElement('meta');robots.name='robots';document.head.appendChild(robots);}robots.content='noindex,follow';}
+if(!repairPath)setNoIndex();
 function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function money(v){return typeof v==='number'&&v>0?'UGX '+Math.round(v).toLocaleString('en-US'):'Ask for a quote';}
 function waLink(msg){return 'https://wa.me/'+(cfg.whatsapp||'256756922058')+'?text='+encodeURIComponent(msg);}
@@ -49,7 +55,7 @@ function render(data){
    var group=data.other.find(function(x){return x.name===model;});
    if(group){kind=model+' repair';var row=group.parts.find(function(x){return x[0].toLowerCase()===part.toLowerCase();});if(row){price=row[1];time=row[2]||'';detail='Replacement or repair of the '+part.toLowerCase()+' for '+model+'. Confirm the exact compatible part after inspection.';info={model:model,part:part,price:price};}}
  }
- if(!info){root.innerHTML='<h1>Repair details unavailable</h1><p>We could not match this repair item to the current price list. Contact us for a quote.</p><a href="/iphone-repair-kampala.html">Back to repair prices</a>';return;}
+ if(!info){var robots=document.querySelector('meta[name="robots"]');if(!robots){robots=document.createElement('meta');robots.name='robots';document.head.appendChild(robots);}robots.content='noindex,follow';root.innerHTML='<h1>Repair details unavailable</h1><p>We could not match this repair item to the current price list. Contact us for a quote.</p><a href="/iphone-repair-kampala.html">Back to repair prices</a>';return;}
  var amount=money(price);
  var message='Hello Apple Store Uganda, I need a repair for '+model+': '+part+'. Listed guide price: '+amount+'. Please confirm the part, fitting/labour fee, final fitted price, availability and warranty.';
  var wa=waLink(message);
@@ -57,13 +63,20 @@ function render(data){
  root.innerHTML='<div class="repair-layout"><div class="repair-blank" role="img" aria-label="Repair part image area intentionally left blank for a real photograph"></div><div><p class="detail-kicker">Repair service · Kampala, Uganda</p><h1 class="detail-title">'+esc(title)+'</h1><p>'+(detail?esc(detail):'Inspection and replacement or repair of the selected component, subject to the device diagnosis and compatible part availability.')+'</p><div class="repair-price">'+esc(amount)+'</div><p class="repair-muted">Guide price only. Confirm the final fitted price before approving the repair.</p><div class="repair-actions"><a class="btn-dark" href="'+esc(wa)+'" target="_blank" rel="noopener">Ask on WhatsApp</a><a class="btn-ghost" href="tel:+256756922058">Call 0756 922 058</a>'+(cfg.email?'<a class="btn-ghost" href="mailto:'+esc(cfg.email)+'?subject='+encodeURIComponent(title)+'">Email</a>':'')+'</div><p class="repair-muted">Fitting time: '+esc(time||'To be confirmed after inspection')+'</p></div></div><section class="repair-grid"><div class="repair-panel"><h2>Part & installation</h2><p><strong>Part / repair guide price:</strong> '+esc(amount)+'</p><p><strong>Installation / labour fee:</strong> Not separately itemised in the current price list. Ask for an itemised quote showing the part and fitting charge before work begins.</p><p><strong>Estimated fitting time:</strong> '+esc(time||'Confirm after inspection')+'</p></div><div class="repair-panel"><h2>How the repair works</h2><p>Bring or describe the device and the fault. We inspect it, check part compatibility and availability, then confirm the final price and expected time.</p><p>No repair should begin until you have approved the final quote.</p></div><div class="repair-panel"><h2>Warranty & terms</h2><p>Repair warranty cover varies by part and type of work. Before approving the repair, ask how long the cover lasts, what it includes and excludes, and have the agreed terms recorded on your receipt.</p><p>Ask about any applicable return or replacement terms for a supplied part before work begins.</p></div><div class="repair-panel"><h2>Contact & location</h2><p>Apple Store Uganda, Kisa Maria, William Street, Kampala.</p><p><a href="tel:+256756922058">Call 0756 922 058</a></p><p><a href="'+esc(wa)+'" target="_blank" rel="noopener">WhatsApp about this repair</a></p><p><a href="/#book-repair">Open repair booking form</a></p></div></section>';
  document.title=title+' | Repair Price & Fitting | Apple Store Uganda';
  var meta=document.querySelector('meta[name="description"]');if(meta)meta.content=title+'. '+amount+' guide price. Confirm part availability, installation fee and warranty with Apple Store Uganda.';
- var can=document.querySelector('link[rel="canonical"]');if(!can){can=document.createElement('link');can.rel='canonical';document.head.appendChild(can);}can.href='https://appleuganda.store/repair-detail.html?model='+encodeURIComponent(model)+'&part='+encodeURIComponent(part);
+ var can=document.querySelector('link[rel="canonical"]');if(!can){can=document.createElement('link');can.rel='canonical';document.head.appendChild(can);}can.href=repairPath?'https://appleuganda.store'+repairPath:'https://appleuganda.store/repair-detail.html?model='+encodeURIComponent(model)+'&part='+encodeURIComponent(part);
 function setMeta(selector,attr,value){var el=document.querySelector(selector);if(!el){el=document.createElement('meta');var parts=selector.match(/\[(name|property)="([^"]+)"\]/);if(parts)el.setAttribute(parts[1],parts[2]);document.head.appendChild(el);}el.setAttribute(attr,value);}
 var metaDescription=title+'. '+amount+' guide price. '+(detail||'Inspection and compatible-part repair subject to diagnosis.')+' Confirm part availability, fitting fee and warranty with Apple Store Uganda in Kampala.';
 setMeta('meta[property="og:title"]','content',title+' | Apple Store Uganda');setMeta('meta[property="og:description"]','content',metaDescription);setMeta('meta[property="og:url"]','content',can.href);setMeta('meta[name="twitter:title"]','content',title+' | Apple Store Uganda');setMeta('meta[name="twitter:description"]','content',metaDescription);
 var serviceSchema={'@context':'https://schema.org','@type':'Service','name':title,'serviceType':part,'description':metaDescription,'url':can.href,'provider':{'@type':'LocalBusiness','name':'Apple Store Uganda','telephone':'+256756922058','address':{'@type':'PostalAddress','streetAddress':'Kisa Maria, William Street','addressLocality':'Kampala','addressCountry':'UG'}},'areaServed':{'@type':'City','name':'Kampala'}};
-if(typeof price==='number'&&price>0&&model!=='iPhone'){serviceSchema.offers={'@type':'Offer','price':price,'priceCurrency':'UGX','url':can.href,'seller':{'@type':'Organization','name':'Apple Store Uganda'}};}
-var ld=document.createElement('script');ld.type='application/ld+json';ld.textContent=JSON.stringify(serviceSchema);document.head.appendChild(ld);
+// Displayed repair amounts are guide prices; fitting/labour is not itemised as a confirmed total, so omit Offer markup.
+serviceSchema['@id']=can.href+'#service';serviceSchema.mainEntityOfPage=can.href;
+var repairGraph=[{'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[
+ {'@type':'ListItem','position':1,'name':'Home','item':'https://appleuganda.store/'},
+ {'@type':'ListItem','position':2,'name':'Repairs','item':'https://appleuganda.store/repair-service.html'},
+ {'@type':'ListItem','position':3,'name':title,'item':can.href}
+]},serviceSchema];
+var ld=document.getElementById('repair-detail-jsonld')||document.getElementById('repair-detail-bootstrap-jsonld')||document.querySelector('script[type="application/ld+json"]');if(!ld){ld=document.createElement('script');ld.type='application/ld+json';}ld.id='repair-detail-jsonld';
+ld.textContent=JSON.stringify(repairGraph);document.head.appendChild(ld);
 }
 if(window.ASU_REPAIR_FULL){render(window.ASU_REPAIR_FULL);}else{root.innerHTML='<h1>Repair details unavailable</h1><p>Repair information could not be loaded. Please contact the store for the current part price.</p><a href="tel:+256756922058">Call 0756 922 058</a>';}
 })();

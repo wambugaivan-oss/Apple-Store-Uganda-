@@ -1,0 +1,84 @@
+name: Site build check
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: ['**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check JavaScript syntax
+        run: |
+          find assets/js scripts -type f -name '*.js' -print0 | xargs -0 -n1 node --check
+      - name: Build the static website
+        run: node scripts/build.js
+      - name: Verify generated product pages and sitemap
+        run: |
+          node <<'NODE'
+          const fs = require('fs');
+          const path = require('path');
+          const productsSource = fs.readFileSync('assets/js/catalog-data.js', 'utf8');
+          const products = JSON.parse(productsSource.match(/window\.ASU_PRODUCTS\s*=\s*(\[[\s\S]*?\]);/)[1]);
+          const repairSource = fs.readFileSync('assets/js/repair-data.js', 'utf8');
+          const repairMap = JSON.parse(repairSource.match(/window\.ASU_REPAIR_DETAIL_URLS\s*=\s*(\{[\s\S]*?\});/)[1]);
+          const productFiles = fs.readdirSync('products').filter(f => f.endsWith('.html'));
+          const repairFiles = fs.readdirSync('repair-details').filter(f => f.endsWith('.html'));
+          const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
+          const config = JSON.parse(fs.readFileSync('vercel.json', 'utf8'));
+          if (productFiles.length !== 124) throw new Error('Expected 124 static product pages, got ' + productFiles.length);
+          if (repairFiles.length !== Object.keys(repairMap).length) throw new Error('Repair page count does not match repair URL map');
+          for (const file of productFiles) {
+            const html = fs.readFileSync(path.join('products', file), 'utf8');
+            if (!/<title>[^<]+<\/title>/.test(html)) throw new Error(file + ': missing product title');
+            if (!/<link rel="canonical" href="https:\/\/appleuganda\.store\/products\//.test(html)) throw new Error(file + ': missing static canonical');
+            if (!/<h1 class="detail-title">[^<]+<\/h1>/.test(html)) throw new Error(file + ': missing visible product heading');
+            const schemas = html.match(/<script[^>]*type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/g) || [];
+            if (schemas.length !== 1) throw new Error(file + ': expected exactly one structured data block');
+            JSON.parse(schemas[0].replace(/^<script[^>]*>/, '').replace(/<\/script>$/, ''));
+            if (html.includes('Loading product details')) throw new Error(file + ': generic loading content was not replaced');
+            if (!sitemap.includes('/products/' + file)) throw new Error(file + ': not listed in sitemap');
+          }
+          for (const [key, url] of Object.entries(repairMap)) {
+            const file = path.basename(url);
+            const html = fs.readFileSync(path.join('repair-details', file), 'utf8');
+            if (!/<title>[^<]+<\/title>/.test(html)) throw new Error(file + ': missing repair title');
+            if (!html.includes('<link rel="canonical" href="https://appleuganda.store' + url + '">')) throw new Error(file + ': wrong repair canonical');
+            if (!html.includes('data-repair-model=') || !html.includes('data-repair-part=')) throw new Error(file + ': missing repair identity');
+            const schemas = html.match(/<script[^>]*type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/g) || [];
+            if (schemas.length !== 1) throw new Error(file + ': expected exactly one structured data block');
+            JSON.parse(schemas[0].replace(/^<script[^>]*>/, '').replace(/<\/script>$/, ''));
+            if (!sitemap.includes(url)) throw new Error(file + ': not listed in sitemap');
+          }
+          const productRedirects = config.redirects.filter(r => r.source === '/item.html');
+          const repairRedirects = config.redirects.filter(r => r.source === '/repair-detail.html');
+          if (products.some(p => p.id !== 'ip6s' && !p.seoUrl)) throw new Error('A supported product is missing its static URL');
+          if (productRedirects.length !== products.filter(p => p.seoUrl).length) throw new Error('Legacy product redirect count mismatch');
+          if (repairRedirects.length !== Object.keys(repairMap).length) throw new Error('Legacy repair redirect count mismatch');
+          if (/item\.html\?id=|repair-detail\.html\?model=/.test(sitemap)) throw new Error('Legacy query URLs remain in sitemap');
+          console.log('Verified ' + productFiles.length + ' product pages, ' + repairFiles.length + ' repair pages, and ' + config.redirects.length + ' redirects.');
+          NODE
+      - name: Check patch whitespace
+        run: git diff --check
+      - name: Commit generated static pages
+        if: github.event_name == 'push' && github.actor != 'github-actions[bot]'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: regenerate static product pages"
+            git push
+          fi

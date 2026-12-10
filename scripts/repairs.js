@@ -236,7 +236,7 @@ function modelPage(site, data, products, model, index) {
     const price = priceFor(data, model, key);
     return {
       name: label, detail: detail + (price.value && time ? ' · fitting about ' + time : ''), price: price.text, value: price.value,
-      href: '/repair-detail.html?model=' + encodeURIComponent(n) + '&part=' + encodeURIComponent(label),
+      href: price.value ? detailPath(n, label) : null,
       wa: `Hello Apple Store Uganda, I need help with my ${n}: ${label}. Price shown: ${price.text}. Is the part available?`
     };
   });
@@ -259,7 +259,7 @@ function deviceTables(data, device) {
     id: 'prices-' + slug(o.name), heading: o.name + ' repair prices', note: priceNote(data), columns: ['Repair', 'Price'],
     rows: o.parts.map(([part, price, time]) => ({
       name: part, detail: 'Typical fitting time: ' + time, price: ugx(price), value: price,
-      href: '/repair-detail.html?model=' + encodeURIComponent(o.name) + '&part=' + encodeURIComponent(part),
+      href: detailPath(o.name, part),
       wa: `Hello Apple Store Uganda, I need a repair: ${o.name}, ${part}. Price shown: ${ugx(price)}. Is the part available?`
     }))
   }));
@@ -306,6 +306,29 @@ function build(site, data, products, pages) {
   return data.iphones.map((m, i) => modelPage(site, data, products, m, i));
 }
 
+function detailPath(model, part) {
+  return '/repair-details/' + slug(model) + '-' + slug(part) + '.html';
+}
+function detailPages(data) {
+  const pages = [];
+  data.iphones.forEach((model) => {
+    servicesFor(FACTS[model.name]).forEach(([key, label, detail, time]) => {
+      const price = priceFor(data, model, key);
+      if (!price.value) return;
+      pages.push({ model: model.name, part: label, detail, time, price: price.value, path: detailPath(model.name, label) });
+    });
+  });
+  data.other.forEach((group) => group.parts.forEach(([part, price, time]) => {
+    pages.push({ model: group.name, part, detail: 'Replacement or repair of the ' + part.toLowerCase() + ' for ' + group.name + '. Confirm the exact compatible part after inspection.', time, price, path: detailPath(group.name, part) });
+  }));
+  const paths = new Set();
+  pages.forEach((page) => {
+    if (paths.has(page.path)) throw new Error('Duplicate repair detail path: ' + page.path);
+    paths.add(page.path);
+  });
+  return pages;
+}
+
 /* Homepage repair cards: "from" price for each card. */
 function homeFrom(data) {
   return {
@@ -328,4 +351,4 @@ function clientData(data) {
   };
 }
 
-module.exports = { build, homeFrom, homeLinks, clientData, pathFor };
+module.exports = { build, homeFrom, homeLinks, clientData, pathFor, detailPath, detailPages };

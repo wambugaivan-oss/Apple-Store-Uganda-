@@ -89,7 +89,7 @@ function collect(q){
   addResult(found,{
    id:id,title:title,
    desc:[p.category,p.storage,p.tag,p.specs].filter(Boolean).join(' · '),
-   url:'/item.html?id='+encodeURIComponent(id),type:'Product',
+   url:p.seoUrl||('/item.html?id='+encodeURIComponent(id)),type:'Product',
    search:[p.name,p.model,p.brand,p.category,p.group,p.storage,p.ram,p.tag,p.specs,p.description].join(' ')
   },q);
   seen['p:'+id]=true;
