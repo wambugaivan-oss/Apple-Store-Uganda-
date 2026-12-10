@@ -6,13 +6,30 @@ var items=[];
 var active='All';
 var query='';
 function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
-function money(v){return 'UGX '+Number(v||0).toLocaleString('en-US');}
-function wa(item){var msg='Hello Apple Store Uganda, I am interested in '+item.name+'. Please confirm that it is genuine/original Apple stock, the exact model/compatibility, current price and availability.';return 'https://wa.me/'+(cfg.whatsapp||'256756922058')+'?text='+encodeURIComponent(msg);}
+function money(v){return typeof v==='number'&&isFinite(v)&&v>0?'UGX '+Math.round(v).toLocaleString('en-US'):'Price on request';}
+function link(item,action){
+ var msg=action==='buy'
+  ?'Hello Apple Store Uganda, I would like to BUY '+item.name+'. Please confirm the exact model/compatibility, current price, availability and delivery or collection options.'
+  :'Hello Apple Store Uganda, I have a question about '+item.name+'. Please confirm compatibility, original or third-party status, current price and availability.';
+ return 'https://wa.me/'+(cfg.whatsapp||'256756922058')+'?text='+encodeURIComponent(msg);
+}
 function render(){
  var shown=items.filter(function(x){var hay=(x.name+' '+x.category+' '+x.detail).toLowerCase();return (active==='All'||x.category===active)&&hay.indexOf(query)>=0;});
  var count=document.getElementById('accessoryCount');
  if(count)count.textContent=shown.length+' matching accessories';
- root.innerHTML=shown.map(function(x){return '<article class="accessory-card"><div class="accessory-card-top"><span class="accessory-category">'+esc(x.category)+'</span><span class="accessory-mark" aria-hidden="true">APPLE</span></div><h2>'+esc(x.name)+'</h2><p>'+esc(x.detail)+'</p><div class="accessory-card-bottom"><strong>'+money(x.price)+'</strong><a href="'+esc(wa(x))+'" target="_blank" rel="noopener">Check availability <span aria-hidden="true">→</span></a></div><small class="accessory-reference">Uganda online listing reference · <a href="'+esc(x.source)+'" target="_blank" rel="noopener">Source listing</a></small></article>';}).join('')||'<p class="repair-no-results">No accessories match that search. Try another name or category.</p>';
+ root.innerHTML=shown.map(function(x){
+  return '<article class="accessory-card">'+
+   '<div class="accessory-card-top"><span class="accessory-category">'+esc(x.category)+'</span><span class="accessory-mark" aria-hidden="true">ACCESSORY</span></div>'+
+   '<h2>'+esc(x.name)+'</h2><p>'+esc(x.detail)+'</p>'+
+   '<div class="accessory-card-price"><strong>'+money(x.price)+'</strong><small>Highest credible local listing found</small></div>'+
+   '<div class="accessory-card-actions">'+
+    '<a class="accessory-buy" href="'+esc(link(x,'buy'))+'" target="_blank" rel="noopener">Buy</a>'+
+    '<a class="accessory-whatsapp" href="'+esc(link(x,'ask'))+'" target="_blank" rel="noopener">WhatsApp</a>'+
+    '<a class="accessory-call" href="tel:+256756922058">Call</a>'+
+   '</div>'+
+   '<small class="accessory-reference">Uganda online listing reference · <a href="'+esc(x.source)+'" target="_blank" rel="noopener">View source</a></small>'+
+  '</article>';
+ }).join('')||'<p class="repair-no-results">No accessories match that search. Try another name or category.</p>';
 }
 fetch('/data/accessories.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('Accessory list unavailable');return r.json();}).then(function(data){
  items=data.items||[];

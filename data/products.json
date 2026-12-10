@@ -3868,11 +3868,11 @@
       "variants": [
         {
           "condition": "new",
-          "price": 95000,
+          "price": 200000,
           "stock": "unknown",
           "price_confirmed": false,
           "deal": false,
-          "source": "gc-audio"
+          "source": "accessory-guide"
         }
       ]
     },
@@ -3896,11 +3896,11 @@
       "variants": [
         {
           "condition": "new",
-          "price": 95000,
+          "price": 150000,
           "stock": "unknown",
           "price_confirmed": false,
           "deal": false,
-          "source": "gc-audio"
+          "source": "accessory-guide"
         }
       ]
     },
@@ -3924,11 +3924,11 @@
       "variants": [
         {
           "condition": "new",
-          "price": 450000,
+          "price": 520000,
           "stock": "unknown",
           "price_confirmed": false,
           "deal": false,
-          "source": "gc-mac"
+          "source": "accessory-guide"
         }
       ]
     },
@@ -3952,10 +3952,11 @@
       "variants": [
         {
           "condition": "new",
-          "price": 120000,
+          "price": 250000,
           "stock": "unknown",
           "price_confirmed": false,
-          "deal": false
+          "deal": false,
+          "source": "accessory-guide"
         }
       ]
     },
@@ -3979,10 +3980,11 @@
       "variants": [
         {
           "condition": "new",
-          "price": 280000,
+          "price": 250000,
           "stock": "unknown",
           "price_confirmed": false,
-          "deal": false
+          "deal": false,
+          "source": "accessory-guide"
         }
       ]
     },
@@ -4087,10 +4089,11 @@
       "variants": [
         {
           "condition": "new",
-          "price": 55000,
+          "price": 200000,
           "stock": "unknown",
           "price_confirmed": false,
-          "deal": false
+          "deal": false,
+          "source": "accessory-guide"
         }
       ]
     },
@@ -4249,10 +4252,11 @@
       "variants": [
         {
           "condition": "new",
-          "price": 180000,
+          "price": 650000,
           "stock": "unknown",
           "price_confirmed": false,
-          "deal": false
+          "deal": false,
+          "source": "accessory-guide"
         }
       ]
     },
@@ -4303,10 +4307,11 @@
       "variants": [
         {
           "condition": "new",
-          "price": 380000,
+          "price": 1600000,
           "stock": "unknown",
           "price_confirmed": false,
-          "deal": false
+          "deal": false,
+          "source": "accessory-guide"
         },
         {
           "condition": "uk-used",
