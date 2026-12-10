@@ -14,6 +14,7 @@ const data = JSON.parse(fs.readFileSync(path.join(root, 'data/products.json'))).
 const site = JSON.parse(fs.readFileSync(path.join(root, 'data/site.json')));
 const repairs = JSON.parse(fs.readFileSync(path.join(root, 'data/repairs.json')));
 const homePhoneCount = new Set(data.filter((p) => p.category === 'iphone' && p.model !== 'iPhone 6s').map((p) => p.model)).size;
+const initialHomePhoneCount = Math.min(homePhoneCount, 40);
 const homeMoreCount = data.filter((p) => (p.category === 'mac' || p.category === 'ipad') && p.featured).length;
 const priceOf = (id, condition) => data.find((p) => p.id === id).variants.find((v) => v.condition === condition).price;
 const ugx = (n) => 'UGX ' + n.toLocaleString('en-US');
@@ -156,12 +157,15 @@ function ok(cond, name, extra) {
 
   /* ── Without JavaScript ── */
   let page = await open('/', { js: false });
-  ok(await visibleCount(page, '.prod-item-price') === homePhoneCount + homeMoreCount, 'no-JS: homepage prices visible', await visibleCount(page, '.prod-item-price'));
+  ok(await visibleCount(page, '.prod-item-price') === initialHomePhoneCount + homeMoreCount, 'no-JS: homepage shows 4 columns by 10 rows', await visibleCount(page, '.prod-item-price'));
   ok(await page.locator('#phones').isVisible() && (await page.locator('.about').evaluate((e) => getComputedStyle(e).opacity)) === '1', 'no-JS: sections visible');
   await page.context().close();
 
   /* ── Mobile prices and filters ── */
   page = await open('/');
+  ok(await visibleCount(page, '#phonesGrid .prod-item') === initialHomePhoneCount, 'mobile: initial iPhone grid shows 40 models');
+  if (await page.locator('#phonesGrid details.iphone-model-more summary').count()) await page.click('#phonesGrid details.iphone-model-more summary');
+  ok(await visibleCount(page, '#phonesGrid .prod-item') === homePhoneCount, 'mobile: show all iPhone models');
   ok(await visibleCount(page, '.prod-item-price') === homePhoneCount + homeMoreCount, 'mobile: homepage prices visible');
   ok(await visibleCount(page, '#iphone18 .ci-price-new') === data.filter((p) => p.group === 'iphone-18').length, 'mobile: catalogue prices visible');
   ok(await page.locator('#iphone18 .ci-spec').first().isVisible(), 'mobile: specs visible');
