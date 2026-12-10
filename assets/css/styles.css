@@ -2753,3 +2753,35 @@ body { background: var(--bg); color: var(--dark); }
 .iphone-model-more>summary:after{content:"＋";margin-left:8px}
 .iphone-model-more[open]>summary:after{content:"−"}
 .iphone-model-more .iphone-model-grid{margin-top:10px}
+
+
+/* ── Mobile-first iPhone catalogue refinement ── */
+.iphone-model-grid,.iphone-model-more,#phonesGrid{min-width:0;max-width:100%;}
+.iphone-card-art-placeholder{display:flex;align-items:center;justify-content:center;width:100%;height:100%;color:#101c35;}
+.iphone-card-art-placeholder img{display:block;width:46px;height:46px;max-width:70%;object-fit:contain;opacity:.86;}
+.iphone-card-device{display:none!important;}
+@media(max-width:600px){
+  #phonesGrid{width:100%;overflow:visible;}
+  .iphone-model-grid{grid-template-columns:minmax(0,1fr);gap:10px;width:100%;}
+  .iphone-model-card{width:100%;min-width:0;border-radius:14px;}
+  .iphone-model-card .iphone-model-card-link{display:grid;grid-template-columns:64px minmax(0,1fr);grid-template-rows:auto auto auto auto auto auto;grid-template-areas:"art kicker" "art name" "art spec" "art conditions" "art price" "art cta";column-gap:12px;row-gap:4px;align-items:center;padding:12px;min-height:116px;height:auto;}
+  .iphone-card-art{grid-area:art;width:64px;height:64px;min-height:64px;align-self:center;border-radius:12px;background:#f2f4f7;}
+  .iphone-card-art-placeholder img{width:38px;height:38px;}
+  .iphone-card-kicker{grid-area:kicker;font-size:.58rem;line-height:1.25;letter-spacing:.09em;overflow-wrap:anywhere;}
+  .iphone-card-name{grid-area:name;font-family:inherit;font-size:.94rem;line-height:1.25;min-height:0;font-weight:750;overflow-wrap:anywhere;}
+  .iphone-card-spec{grid-area:spec;font-size:.72rem;line-height:1.35;min-height:0;-webkit-line-clamp:2;}
+  .iphone-card-conditions{grid-area:conditions;gap:5px;}
+  .iphone-card-conditions span{font-size:.61rem;padding:4px 7px;}
+  .iphone-model-card .prod-item-price{grid-area:price;font-size:.74rem;line-height:1.35;margin:2px 0;overflow-wrap:anywhere;}
+  .iphone-card-cta{grid-area:cta;font-size:.72rem;padding-top:6px;margin-top:2px;}
+  .iphone-model-card:hover{transform:none;box-shadow:none;}
+  .iphone-model-more{margin-top:12px;padding:8px;border-radius:12px;}
+  .iphone-model-more>summary{min-height:44px;display:flex;align-items:center;justify-content:center;font-size:.8rem;}
+  .iphone-model-more .iphone-model-grid{margin-top:8px;}
+}
+@media(max-width:360px){
+  .iphone-model-card .iphone-model-card-link{grid-template-columns:56px minmax(0,1fr);column-gap:9px;padding:10px;}
+  .iphone-card-art{width:56px;height:56px;min-height:56px;}
+  .iphone-card-name{font-size:.88rem;}
+  .iphone-card-spec{font-size:.68rem;}
+}
