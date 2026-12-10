@@ -131,18 +131,17 @@ function renderProductPage(page) {
   ];
   let productNode;
   if (isIphone) {
-    const hasVariant = page.products.map((item) => {
-      const v = item.variants[0] || {};
+    const hasVariant = page.products.flatMap((item) => item.variants.map((v) => {
       const node = { '@type': 'Product', name: item.name + (item.storage ? ' ' + item.storage : ''),
-        sku: item.id, brand: { '@type': 'Brand', name: item.brand || 'Apple' },
+        sku: item.id + '-' + v.condition, brand: { '@type': 'Brand', name: item.brand || 'Apple' },
         description: productText(item) || description,
         additionalProperty: [{ '@type': 'PropertyValue', name: 'Condition', value: C.CONDITION_LABEL[v.condition] || v.condition }] };
       if (item.storage) node.size = item.storage;
       if (item.images && item.images.length) node.image = item.images.map((src) => src.startsWith('/') ? site.url + src : src);
-      const offers = item.variants.map((variant) => productOffer(item, variant, url)).filter(Boolean);
-      if (offers.length) node.offers = offers;
+      const offer = productOffer(item, v, url);
+      if (offer) node.offers = offer;
       return node;
-    });
+    }));
     productNode = { '@type': 'ProductGroup', '@id': url + '#product-group', url, name: page.name,
       description, productGroupID: slugify(page.name), brand: { '@type': 'Brand', name: 'Apple' },
       variesBy: ['https://schema.org/size', 'https://schema.org/itemCondition'], hasVariant };
@@ -167,7 +166,7 @@ function renderProductPage(page) {
     (image ? '<meta property="og:image" content="' + esc(image.startsWith('/') ? site.url + image : image) + '">' : '') +
     '<script type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c') + '</script></head>');
   html = html.replace('<body class="landing">', '<body class="landing" data-product-id="' + esc(p.id) + '" data-product-url="' + esc(url) + '">');
-  html = html.replace(/<div id="itemDetail" aria-live="polite">[\s\S]*?<\/div>/, '<div id="itemDetail" aria-live="polite">' + intro + '</div>');
+  html = html.replace('<div id="itemDetail" aria-live="polite"><div class="detail-error"><p>Loading product details…</p></div></div>', '<div id="itemDetail" aria-live="polite">' + intro + '</div>');
   html = html.replace('<script src="/assets/js/item-detail.js" defer></script>', '<script src="/assets/js/catalog-data.js" defer></script>\n<script src="/assets/js/item-detail.js" defer></script>');
   write('products/' + page.path.split('/').pop(), html);
 }
