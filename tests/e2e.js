@@ -13,7 +13,7 @@ const root = path.join(__dirname, '..');
 const data = JSON.parse(fs.readFileSync(path.join(root, 'data/products.json'))).products;
 const site = JSON.parse(fs.readFileSync(path.join(root, 'data/site.json')));
 const repairs = JSON.parse(fs.readFileSync(path.join(root, 'data/repairs.json')));
-const homePhoneCount = data.filter((p) => p.category === 'iphone' && p.featured).length;
+const homePhoneCount = new Set(data.filter((p) => p.category === 'iphone' && p.model !== 'iPhone 6s').map((p) => p.model)).size;
 const homeMoreCount = data.filter((p) => (p.category === 'mac' || p.category === 'ipad') && p.featured).length;
 const priceOf = (id, condition) => data.find((p) => p.id === id).variants.find((v) => v.condition === condition).price;
 const ugx = (n) => 'UGX ' + n.toLocaleString('en-US');
