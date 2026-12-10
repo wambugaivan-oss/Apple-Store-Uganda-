@@ -327,9 +327,11 @@
   }
 
   function homePhones(products, cfg) {
-    return '<div class="iphone-model-grid">' + iphoneModels(products).map(function (group, i) {
-      return iphoneCard(group, i + 1, cfg);
-    }).join('\n') + '</div>';
+    var models = iphoneModels(products);
+    var firstForty = models.slice(0, 40).map(function (group, i) { return iphoneCard(group, i + 1, cfg); }).join('\n');
+    var remaining = models.slice(40).map(function (group, i) { return iphoneCard(group, i + 41, cfg); }).join('\n');
+    return '<div class="iphone-model-grid">' + firstForty + '</div>' +
+      (remaining ? '<details class="iphone-model-more"><summary>Show ' + (models.length - 40) + ' more iPhone models</summary><div class="iphone-model-grid">' + remaining + '</div></details>' : '');
   }
 
   function homeMacIpad(products, cfg) {
