@@ -31,15 +31,26 @@ function render(){
   '</article>';
  }).join('')||'<p class="repair-no-results">No accessories match that search. Try another name or category.</p>';
 }
-fetch('/data/accessories.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('Accessory list unavailable');return r.json();}).then(function(data){
- items=data.items||[];
+function loadData(data){
+ items=Array.isArray(data.items)?data.items:[];
  var cats=['All'].concat(Array.from(new Set(items.map(function(x){return x.category;}))).sort());
  var filters=document.getElementById('accessoryFilters');
- filters.innerHTML=cats.map(function(c){return '<button type="button" data-category="'+esc(c)+'" class="'+(c==='All'?'active':'')+'">'+esc(c)+'</button>';}).join('');
- filters.addEventListener('click',function(e){var b=e.target.closest('button[data-category]');if(!b)return;active=b.dataset.category;filters.querySelectorAll('button').forEach(function(x){x.classList.toggle('active',x===b);});render();});
+ if(filters){
+  filters.innerHTML=cats.map(function(c){return '<button type="button" data-category="'+esc(c)+'" class="'+(c==='All'?'active':'')+'">'+esc(c)+'</button>';}).join('');
+  filters.addEventListener('click',function(e){var b=e.target.closest('button[data-category]');if(!b)return;active=b.dataset.category;filters.querySelectorAll('button').forEach(function(x){x.classList.toggle('active',x===b);});render();});
+ }
  var search=document.getElementById('accessorySearch');
- search.addEventListener('input',function(){query=search.value.trim().toLowerCase();render();});
- var note=document.getElementById('priceBasis');if(note)note.textContent=data.price_basis+' Checked '+data.checked_on+'.';
+ if(search)search.addEventListener('input',function(){query=search.value.trim().toLowerCase();render();});
+ var note=document.getElementById('priceBasis');if(note)note.textContent=(data.price_basis||'Prices are guide references from Uganda retail listings.')+' Checked '+(data.checked_on||'')+'.';
  render();
-}).catch(function(){root.innerHTML='<p class="repair-no-results">The accessory list could not be loaded. Please contact us on WhatsApp for availability and prices.</p>';});
+}
+if(root){
+ if(window.ASU_ACCESSORIES&&Array.isArray(window.ASU_ACCESSORIES.items)){
+  loadData(window.ASU_ACCESSORIES);
+ }else{
+  fetch('/data/accessories.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('Accessory list unavailable');return r.json();}).then(loadData).catch(function(){
+   root.innerHTML='<p class="repair-no-results">The accessory list could not be loaded. Please contact us on WhatsApp for availability and prices.</p>';
+  });
+ }
+}
 })();
