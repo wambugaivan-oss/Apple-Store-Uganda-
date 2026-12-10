@@ -332,7 +332,7 @@
     var photo = group.products.reduce(function (found, p) { return found || (p.images && safeImage(p.images[0])); }, null);
     var pos = iphoneArtPosition(group.model);
     var art = photo
-      ? '<img class="iphone-card-photo" src="' + esc(photo) + '" alt="Apple ' + esc(group.model) + ' product image" width="320" height="320" loading="lazy" decoding="async">'
+      ? '<img class="iphone-card-photo" src="' + esc(photo) + '" alt="Apple ' + esc(group.model) + ' product image" width="320" height="320" loading="lazy" decoding="async" onerror="this.onerror=null;var d=document.createElement(\'div\');d.className=\'iphone-card-photo iphone-card-sprite\';d.setAttribute(\'role\',\'img\');d.setAttribute(\'aria-label\',this.alt);d.style.backgroundImage=\'url(/assets/img/iphones/iphone-catalog-sprite.webp)\';d.style.backgroundPosition=\'' + pos.x + '% ' + pos.y + '%\';this.replaceWith(d)">'
       : '<div class="iphone-card-photo iphone-card-sprite" role="img" aria-label="Apple ' + esc(group.model) + ' product image" style="background-image:url(' + esc(iphoneArtPath(group.model)) + ');background-position:' + pos.x + '% ' + pos.y + '%"></div>';
     var guide = highest ? 'Market guide up to ' + formatUGX(highest) : 'Price on request';
     var href = '/item.html?id=' + encodeURIComponent(group.primary.id);
