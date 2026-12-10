@@ -92,8 +92,7 @@ const productRedirects = products.map((p) => ({
   source: '/item.html',
   has: [{ type: 'query', key: 'id', value: p.id }],
   destination: p.seoUrl,
-  statusCode: 301,
-  preserveQueryParams: false
+  statusCode: 301
 }));
 const repairRedirects = repairDetailPages.map((page) => ({
   source: '/repair-detail.html',
@@ -102,8 +101,7 @@ const repairRedirects = repairDetailPages.map((page) => ({
     { type: 'query', key: 'part', value: page.part }
   ],
   destination: page.path,
-  statusCode: 301,
-  preserveQueryParams: false
+  statusCode: 301
 }));
 vercelConfig.redirects = retainedRedirects.concat(productRedirects, repairRedirects);
 if (vercelConfig.redirects.length > 1024) fail('Vercel redirect count exceeds the platform limit');
