@@ -3248,3 +3248,58 @@ body.site-search-active::before {
 .hero-search-quicklinks a:hover,.hero-search-quicklinks a:focus-visible {
   background:#edf3ff; border-color:#b8c9ec; outline:0;
 }
+
+
+/* Premium SVG category icons */
+.categories .cat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 218px;
+}
+.categories .cat-icon {
+  width: 62px;
+  height: 62px;
+  display: grid;
+  place-items: center;
+  margin: 0 0 22px;
+  border: 1px solid rgba(145, 177, 226, .24);
+  border-radius: 18px;
+  color: #b9d2ff;
+  background: linear-gradient(145deg, rgba(80, 126, 196, .19), rgba(255,255,255,.035));
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.09), 0 8px 24px rgba(0,0,0,.18);
+  position: relative;
+  z-index: 1;
+  transition: transform .28s ease, color .28s ease, background .28s ease, border-color .28s ease, box-shadow .28s ease;
+}
+.categories .cat-icon svg {
+  width: 34px;
+  height: 34px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  overflow: visible;
+}
+.categories .cat-card:hover .cat-icon,
+.categories .cat-card:focus-visible .cat-icon {
+  color: #fff;
+  border-color: rgba(255,255,255,.48);
+  background: linear-gradient(145deg, rgba(255,255,255,.2), rgba(255,255,255,.08));
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.2), 0 10px 30px rgba(0,0,0,.2);
+  transform: translateY(-3px) scale(1.04);
+}
+.categories .cat-card:focus-visible {
+  outline: 2px solid #9fc4ff;
+  outline-offset: 4px;
+}
+.categories .cat-name { margin-bottom: 9px; }
+@media (max-width: 600px) {
+  .categories .cat-card { min-height: 196px; padding: 24px 18px; }
+  .categories .cat-icon { width: 54px; height: 54px; border-radius: 16px; margin-bottom: 17px; }
+  .categories .cat-icon svg { width: 30px; height: 30px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .categories .cat-icon { transition: none; }
+}
