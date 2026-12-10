@@ -140,7 +140,7 @@ fill('catalogue', C.catalogue(products, site));
 fill('swap-options', C.swapOptions(products));
 fill('deals', C.deals(products, site));
 const count = (cats) => products.filter((p) => cats.includes(p.category)).length + ' listed';
-fill('count-iphone', count(['iphone']));
+fill('count-iphone', C.iphoneModels(products).length + ' models');
 fill('count-macipad', count(['mac', 'ipad']));
 fill('bottom', P.bottom(site, { forms: true }));
 for (const [key, value] of Object.entries(R.homeFrom(repairs))) {
@@ -317,7 +317,9 @@ ${P.bottom(site)}
 </body>
 </html>`);
 
-const detailUrls = ['/apple-device-services-uganda.html','/apple-accessories-uganda.html','/repair-service.html?service=screen','/repair-service.html?service=battery','/repair-service.html?service=charging','/repair-service.html?service=camera','/repair-service.html?service=back','/repair-service.html?service=macbook','/repair-service.html?service=software','/repair-service.html?service=unlock','/repair-service.html?service=water','/repair-service.html?service=data','/terms.html'].concat(products.map((p) => '/item.html?id=' + encodeURIComponent(p.id)),
+const itemDetailUrls = products.filter((p) => p.category !== 'iphone').map((p) => '/item.html?id=' + encodeURIComponent(p.id))
+  .concat(C.iphoneModels(products).map((group) => '/item.html?id=' + encodeURIComponent(group.primary.id)));
+const detailUrls = ['/apple-device-services-uganda.html','/apple-accessories-uganda.html','/repair-service.html?service=screen','/repair-service.html?service=battery','/repair-service.html?service=charging','/repair-service.html?service=camera','/repair-service.html?service=back','/repair-service.html?service=macbook','/repair-service.html?service=software','/repair-service.html?service=unlock','/repair-service.html?service=water','/repair-service.html?service=data','/terms.html'].concat(itemDetailUrls,
   allPages.flatMap((p) => (p.tables || []).flatMap((t) => t.rows.map((r) => r.href).filter(Boolean)))
 );
 const urls = [...new Set(['/', ...allPages.map((p) => p.path), ...detailUrls])];
