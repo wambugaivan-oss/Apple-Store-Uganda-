@@ -2779,7 +2779,8 @@ body { background: var(--bg); color: var(--dark); }
 @media(max-width:600px){.iphone-addons{grid-template-columns:1fr}.iphone-addon{padding:10px}}
 
 
-/* ── Appearance preferences: light, medium and dark ── */
+/* ── Appearance preferences: original look by default, with optional themes ── */
+:root[data-theme="medium"] { color-scheme: light; }
 :root[data-theme="light"] {
   color-scheme: light;
   --bg: #ffffff;
@@ -2790,18 +2791,15 @@ body { background: var(--bg); color: var(--dark); }
   --muted: #6e6e73;
   --white: #ffffff;
 }
-:root[data-theme="medium"] {
-  color-scheme: light;
-}
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #111318;
-  --bg2: #1b1e24;
-  --dark: #f5f5f7;
-  --blue: #dce2ea;
-  --blue-light: #b9c1cc;
-  --muted: #a3aab5;
-  --white: #111318;
+  --bg: #15171b;
+  --bg2: #1d2026;
+  --dark: #f2f1ed;
+  --blue: #aab5c5;
+  --blue-light: #c4ccd7;
+  --muted: #a3a9b3;
+  --white: #171a20;
 }
 .theme-control {
   display: inline-flex;
@@ -2837,6 +2835,8 @@ body { background: var(--bg); color: var(--dark); }
   background: var(--bg2);
   box-shadow: 0 4px 20px rgba(0,0,0,.12);
 }
+
+/* Dark mode uses a softer charcoal palette rather than pure black. */
 :root[data-theme="dark"] body,
 :root[data-theme="dark"] .hero,
 :root[data-theme="dark"] .products,
@@ -2845,22 +2845,28 @@ body { background: var(--bg); color: var(--dark); }
 :root[data-theme="dark"] .catalog,
 :root[data-theme="dark"] .faq,
 :root[data-theme="dark"] .related,
-:root[data-theme="dark"] .repair-directory {
-  background-color: var(--bg);
-  color: var(--dark);
+:root[data-theme="dark"] .repair-directory,
+:root[data-theme="dark"] .accessory-directory {
+  background: #15171b;
+  color: #f2f1ed;
 }
 :root[data-theme="dark"] #mainNav {
-  background: rgba(17,19,24,.94);
-  border-bottom-color: rgba(255,255,255,.12);
+  background: rgba(21,23,27,.96);
+  border-bottom-color: #343840;
 }
 :root[data-theme="dark"] .nav-mark img { filter: brightness(0) invert(1); }
+:root[data-theme="dark"] #mainNav .nav-right a:not(.nav-wa) { color: #b8bec8; }
+:root[data-theme="dark"] #mainNav .nav-right a:not(.nav-wa):hover { color: #fff; }
 :root[data-theme="dark"] .independent-notice {
-  background: rgba(27,30,36,.97);
-  border-bottom-color: rgba(255,255,255,.12);
+  background: #202329;
+  border-bottom-color: #363b44;
 }
 :root[data-theme="dark"] .independent-notice p,
-:root[data-theme="dark"] .independent-notice strong { color: #e8eaf0; }
-:root[data-theme="dark"] .mobile-menu { background: var(--bg); }
+:root[data-theme="dark"] .independent-notice strong { color: #e5e7eb; }
+:root[data-theme="dark"] .mobile-menu { background: #15171b; }
+:root[data-theme="dark"] .mobile-menu a,
+:root[data-theme="dark"] .mobile-close { color: #f2f1ed; }
+:root[data-theme="dark"] .nav-ham span { background-color: #f2f1ed; }
 :root[data-theme="dark"] .categories,
 :root[data-theme="dark"] .statement,
 :root[data-theme="dark"] footer,
@@ -2868,20 +2874,53 @@ body { background: var(--bg); color: var(--dark); }
 :root[data-theme="dark"] .slogan-bar,
 :root[data-theme="dark"] .hero-ticker,
 :root[data-theme="dark"] .simple-repair-footer {
-  background: #080a0e;
-  color: #f5f5f7;
-  border-color: #292d35;
+  background: #101216;
+  color: #f2f1ed;
+  border-color: #343840;
 }
+:root[data-theme="dark"] .categories .cat-title { color: #aeb5c0; }
 :root[data-theme="dark"] .cat-card {
-  background: #171a20;
-  color: #f5f5f7;
-  border-color: #303540;
+  background: #202329;
+  color: #f2f1ed;
+  border-color: #343840;
 }
-:root[data-theme="dark"] .cat-card .cat-desc { color: #aeb5c0; }
-:root[data-theme="dark"] .cat-title { color: #aeb5c0; }
-:root[data-theme="dark"] .statement p { color: #f5f5f7; }
+:root[data-theme="dark"] .cat-card::before { background: #303846; }
+:root[data-theme="dark"] .cat-card .cat-desc { color: #b3bac4; }
+:root[data-theme="dark"] .statement p { color: #f2f1ed; }
+:root[data-theme="dark"] .statement p strong { color: #c4ccd7; }
+:root[data-theme="dark"] .products-dark {
+  background: #101216;
+  color: #f2f1ed;
+}
+:root[data-theme="dark"] .products-dark .prod-header { border-color: #343840; }
+:root[data-theme="dark"] .products-dark .prod-title,
+:root[data-theme="dark"] .products-dark .prod-item { color: #f2f1ed; }
+:root[data-theme="dark"] .products-dark .prod-count,
+:root[data-theme="dark"] .products-dark .prod-item-desc,
+:root[data-theme="dark"] .products-dark .prod-item-idx { color: #a3a9b3; }
+:root[data-theme="dark"] .products-dark .prod-item { border-color: #343840; }
+:root[data-theme="dark"] .products-dark .prod-search {
+  border-color: #454b56;
+  color: #f2f1ed;
+  background: #202329;
+}
+:root[data-theme="dark"] .products-dark .filter-btn {
+  border-color: #454b56;
+  color: #c0c5cd;
+}
+:root[data-theme="dark"] .products-dark .filter-btn:hover,
+:root[data-theme="dark"] .products-dark .filter-btn.active {
+  background: #e8e7e2;
+  color: #171a20;
+  border-color: #e8e7e2;
+}
+:root[data-theme="dark"] .banner { background: #343b47; }
+:root[data-theme="dark"] .banner h2 { color: #f2f1ed; }
+:root[data-theme="dark"] .banner .btn-white { color: #171a20; background: #f2f1ed; }
 :root[data-theme="dark"] .prod-header,
-:root[data-theme="dark"] .iphone-card-cta { border-color: #363b45; }
+:root[data-theme="dark"] .iphone-card-cta,
+:root[data-theme="dark"] .price-table th,
+:root[data-theme="dark"] .price-table td { border-color: #383e48; }
 :root[data-theme="dark"] .prod-item,
 :root[data-theme="dark"] .catalog-item,
 :root[data-theme="dark"] .product-card,
@@ -2897,58 +2936,90 @@ body { background: var(--bg); color: var(--dark); }
 :root[data-theme="dark"] .checkout-modal,
 :root[data-theme="dark"] .repair-no-results,
 :root[data-theme="dark"] .faq details {
-  background: #1b1e24;
-  color: #f5f5f7;
-  border-color: #363b45;
+  background: #202329;
+  color: #f2f1ed;
+  border-color: #383e48;
 }
-:root[data-theme="dark"] .iphone-card-art,
-:root[data-theme="dark"] .iphone-card-conditions span {
-  background: #272c35;
-  color: #e3e7ed;
-}
+:root[data-theme="dark"] .prod-item { background: transparent; }
+:root[data-theme="dark"] .prod-item-name,
+:root[data-theme="dark"] .prod-item-price,
 :root[data-theme="dark"] .iphone-model-card .iphone-model-card-link,
 :root[data-theme="dark"] .iphone-model-card .prod-item-price,
 :root[data-theme="dark"] .iphone-model-more > summary,
 :root[data-theme="dark"] .iphone-addon strong,
 :root[data-theme="dark"] .repair-price-result strong,
 :root[data-theme="dark"] .repair-directory-panel h2,
-:root[data-theme="dark"] .repair-diagnostic-panel h2 {
-  color: #f5f5f7;
-}
+:root[data-theme="dark"] .repair-diagnostic-panel h2 { color: #f2f1ed; }
+:root[data-theme="dark"] .prod-item-desc,
 :root[data-theme="dark"] .iphone-addon small,
 :root[data-theme="dark"] .repair-price-result small,
 :root[data-theme="dark"] .repair-directory-panel p,
-:root[data-theme="dark"] .repair-diagnostic-panel p { color: #b3bac5; }
+:root[data-theme="dark"] .repair-diagnostic-panel p { color: #b3bac4; }
+:root[data-theme="dark"] .iphone-card-art,
+:root[data-theme="dark"] .iphone-card-conditions span { background: #303640; color: #e5e7eb; }
 :root[data-theme="dark"] input,
 :root[data-theme="dark"] textarea,
-:root[data-theme="dark"] select {
-  background-color: #171a20;
-  color: #f5f5f7;
-  border-color: #454c58;
+:root[data-theme="dark"] select,
+:root[data-theme="dark"] .prod-search {
+  background-color: #202329;
+  color: #f2f1ed;
+  border-color: #454b56;
 }
 :root[data-theme="dark"] input::placeholder,
-:root[data-theme="dark"] textarea::placeholder { color: #9ba3af; }
+:root[data-theme="dark"] textarea::placeholder { color: #9da5b1; }
 :root[data-theme="dark"] .item-actions .btn-call,
 :root[data-theme="dark"] .repair-filter-row button {
-  background: #292e38;
-  color: #f5f5f7;
-  border-color: #454c58;
+  background: #303640;
+  color: #f2f1ed;
+  border-color: #4a515d;
 }
 :root[data-theme="dark"] .repair-filter-row button.active {
-  background: #f5f5f7;
-  color: #111318;
-  border-color: #f5f5f7;
+  background: #f2f1ed;
+  color: #171a20;
+  border-color: #f2f1ed;
 }
 :root[data-theme="dark"] .simple-repair-nav {
-  background: #171a20;
-  border-bottom-color: #363b45;
+  background: #202329;
+  border-bottom-color: #383e48;
 }
 :root[data-theme="dark"] .simple-brand,
-:root[data-theme="dark"] .simple-repair-nav nav a { color: #f5f5f7; }
-:root[data-theme="dark"] .terms-content p { color: #c2c8d1; }
-:root[data-theme="dark"] .price-table th,
-:root[data-theme="dark"] .price-table td { border-color: #363b45; }
-:root[data-theme="dark"] ::selection { background: #596273; color: #fff; }
+:root[data-theme="dark"] .simple-repair-nav nav a { color: #f2f1ed; }
+:root[data-theme="dark"] .terms-content p { color: #c4c8cf; }
+:root[data-theme="dark"] .accessory-intro p,
+:root[data-theme="dark"] .accessory-results-count,
+:root[data-theme="dark"] .accessory-card p,
+:root[data-theme="dark"] .accessory-category,
+:root[data-theme="dark"] .accessory-reference { color: #b3bac4; }
+:root[data-theme="dark"] .accessory-search,
+:root[data-theme="dark"] .accessory-filters button {
+  background: #202329;
+  color: #f2f1ed;
+  border-color: #454b56;
+}
+:root[data-theme="dark"] .accessory-filters button.active {
+  background: #e8e7e2;
+  color: #171a20;
+  border-color: #e8e7e2;
+}
+:root[data-theme="dark"] .accessory-card-price strong,
+:root[data-theme="dark"] .accessory-card-bottom a { color: #f2f1ed; }
+:root[data-theme="dark"] .accessory-card-price,
+:root[data-theme="dark"] .accessory-card-bottom { border-color: #383e48; }
+:root[data-theme="dark"] .accessory-card-actions .accessory-call {
+  background: #303640;
+  color: #f2f1ed;
+  border-color: #4a515d;
+}
+:root[data-theme="dark"] .accessory-note {
+  background: #202329;
+  color: #c4c8cf;
+}
+:root[data-theme="dark"] .accessory-cta { color: #f2f1ed; }
+:root[data-theme="dark"] .accessory-reference a { color: #b3bac4; }
+:root[data-theme="dark"] .cart-panel,
+:root[data-theme="dark"] .checkout-modal { background: #202329; }
+:root[data-theme="dark"] ::selection { background: #586477; color: #fff; }
+
 @media (max-width: 1100px) {
   #mainNav .nav-right { gap: 16px; }
 }
