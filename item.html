@@ -71,7 +71,8 @@
   var model=p.model||p.name;
   var group=p.category==='iphone'?products.filter(function(x){return x.category==='iphone'&&(x.model||x.name)===model;}):[];
   var primary=group.length?(group.find(function(x){return (x.variants||[]).some(function(v){return v.condition==='new';});})||group[0]):p;
-  var url='https://appleuganda.store/item.html?id='+encodeURIComponent(primary.id);
+  var url='https://appleuganda.store'+(primary.seoUrl||('/item.html?id='+encodeURIComponent(primary.id)));
+  if(primary.seoUrl&&location.pathname!==primary.seoUrl){location.replace(primary.seoUrl);return;}
   var name=p.category==='iphone'?model:(p.name+(p.storage&&p.name.indexOf(p.storage)===-1?' '+p.storage:''));
   var title=p.category==='iphone'?model+' Price in Uganda | Brand New & UK Used | Apple Store Uganda':name+' | Specifications & Price | Apple Store Uganda';
   var desc=p.category==='iphone'
