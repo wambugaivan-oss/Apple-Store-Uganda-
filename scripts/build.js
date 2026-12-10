@@ -82,7 +82,9 @@ write('assets/js/config.js', banner + 'window.ASU_CONFIG = ' + JSON.stringify(cl
 write('assets/js/catalog-data.js', banner + 'window.ASU_PRODUCTS = ' + JSON.stringify(products).replace(/</g, '\\u003c') + ';');
 const accessories = JSON.parse(read('data/accessories.json'));
 write('assets/js/accessories-data.js', banner + 'window.ASU_ACCESSORIES = ' + JSON.stringify(accessories).replace(/</g, '\\u003c') + ';');
-write('assets/js/repair-data.js', banner + 'window.ASU_REPAIRS = ' + JSON.stringify(R.clientData(repairs)) + ';\nwindow.ASU_REPAIR_FULL = ' + JSON.stringify(repairs).replace(/</g, '\\u003c') + ';');
+const repairDetailPages = R.detailPages(repairs);
+const repairDetailUrls = Object.fromEntries(repairDetailPages.map((page) => [page.model + '|' + page.part, page.path]));
+write('assets/js/repair-data.js', banner + 'window.ASU_REPAIRS = ' + JSON.stringify(R.clientData(repairs)) + ';\nwindow.ASU_REPAIR_FULL = ' + JSON.stringify(repairs).replace(/</g, '\\u003c') + ';\nwindow.ASU_REPAIR_DETAIL_URLS = ' + JSON.stringify(repairDetailUrls) + ';');
 
 
 /* ───── Pre-render product pages ─────
@@ -172,6 +174,43 @@ function renderProductPage(page) {
 }
 fs.mkdirSync(path.join(root, 'products'), { recursive: true });
 productPages.forEach(renderProductPage);
+
+
+/* ───── Pre-render priced repair detail pages ───── */
+function renderRepairDetailPage(page) {
+  const url = site.url + page.path;
+  const title = page.model + ' ' + page.part + ' in Kampala | Repair Price & Fitting | Apple Store Uganda';
+  const description = 'Repair ' + page.model + ' in Kampala: ' + page.part + '. Guide price UGX ' + C.formatUGX(page.price) + '. Confirm part availability, fitting fee and final fitted price with Apple Store Uganda.';
+  const graph = [
+    { '@type': 'BreadcrumbList', '@id': url + '#breadcrumb', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: site.url + '/' },
+      { '@type': 'ListItem', position: 2, name: 'Repairs', item: site.url + '/repair-service.html' },
+      { '@type': 'ListItem', position: 3, name: page.model + ' ' + page.part, item: url }
+    ]},
+    { '@type': 'Service', '@id': url + '#service', name: page.model + ' ' + page.part,
+      serviceType: page.part, description, url, mainEntityOfPage: url,
+      provider: { '@type': 'LocalBusiness', name: site.name, telephone: site.phoneE164,
+        address: { '@type': 'PostalAddress', streetAddress: [site.location, site.street].filter(Boolean).join(', '), addressLocality: 'Kampala', addressCountry: 'UG' }},
+      areaServed: { '@type': 'City', name: 'Kampala' } }
+  ];
+  const message = 'Hello Apple Store Uganda, I need a repair for ' + page.model + ': ' + page.part + '. Guide price shown: UGX ' + C.formatUGX(page.price) + '. Please confirm the part, fitting/labour fee, final fitted price, availability and warranty.';
+  const intro = '<div class="repair-layout"><div class="repair-blank" role="img" aria-label="Repair part illustration placeholder"></div><div><p class="detail-kicker">Repair service · Kampala, Uganda</p><h1 class="detail-title">' + esc(page.model + ' ' + page.part) + '</h1><p>' + esc(page.detail || ('Replacement or repair of ' + page.part.toLowerCase() + ' for ' + page.model + '.')) + '</p><div class="repair-price">UGX ' + esc(C.formatUGX(page.price)) + '</div><p class="repair-muted">Guide price only. Confirm the final fitted price, part availability and warranty before approving the repair.</p><div class="repair-actions"><a class="btn-dark" href="' + esc(C.waLink(site.whatsapp, message)) + '" target="_blank" rel="noopener" data-wa="repair">Ask on WhatsApp</a><a class="btn-ghost" href="tel:' + esc(site.phoneE164) + '">Call ' + esc(site.phoneDisplay) + '</a></div><p class="repair-muted">Typical fitting time: ' + esc(page.time || 'To be confirmed after inspection') + '</p></div></div>';
+  let html = read('repair-detail.html');
+  html = html.replace(/<title>[\s\S]*?<\/title>/, '<title>' + esc(title) + '</title>');
+  html = html.replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + esc(description) + '">');
+  const start = html.indexOf('<script>\n(function(){');
+  if (start >= 0) {
+    const end = html.indexOf('</script>', start);
+    if (end < 0) fail('repair detail metadata script is not closed');
+    html = html.slice(0, start) + html.slice(end + 9);
+  }
+  html = html.replace('</head>', '<link rel="canonical" href="' + esc(url) + '"><meta property="og:title" content="' + esc(title) + '"><meta property="og:description" content="' + esc(description) + '"><meta property="og:url" content="' + esc(url) + '"><script type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c') + '</script></head>');
+  html = html.replace('<body class="landing">', '<body class="landing" data-repair-model="' + esc(page.model) + '" data-repair-part="' + esc(page.part) + '" data-repair-url="' + esc(page.path) + '">');
+  html = html.replace(/<main class="detail-wrap" id="repairDetail">[\s\S]*?<\/main>/, '<main class="detail-wrap" id="repairDetail"><nav class="breadcrumbs"><ol><li><a href="/">Home</a></li><li><a href="/repair-service.html">Repairs</a></li><li aria-current="page">' + esc(page.model + ' ' + page.part) + '</li></ol></nav>' + intro + '</main>');
+  write('repair-details/' + page.path.split('/').pop(), html);
+}
+fs.mkdirSync(path.join(root, 'repair-details'), { recursive: true });
+repairDetailPages.forEach(renderRepairDetailPage);
 
 /* ───── Structured data ───── */
 const BUSINESS = site.url + '/#business';
