@@ -2762,3 +2762,9 @@ body { background: var(--bg); color: var(--dark); }
  .iphone-model-more>summary{min-height:46px;display:flex;align-items:center;justify-content:center}
 }
 @media(max-width:360px){.iphone-card-art{height:190px}.iphone-model-card .iphone-model-card-link{padding:12px}}
+
+/* Consistent three-action product controls: Buy, WhatsApp and Call. */
+.item-actions .btn-call{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:8px 14px;background:#f1f2f4;color:#17191d;font-size:.65rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;text-decoration:none;border:1px solid #d9dce1;}
+.item-actions .btn-call:hover{background:#e4e6e9;}
+.item-actions .prod-item-addcart{font-size:.65rem;letter-spacing:1px;text-transform:uppercase;}
+@media(max-width:600px){.item-actions{display:flex;flex-wrap:wrap;gap:6px}.item-actions>*{flex:1 1 82px;min-width:0}.item-actions .prod-item-addcart,.item-actions .btn-enquire,.item-actions .btn-call{min-height:42px;padding:9px 8px;text-align:center}}
