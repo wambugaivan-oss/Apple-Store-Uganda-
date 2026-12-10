@@ -37,6 +37,10 @@ function serviceOptions(p){
  if(p.category==='mac'||p.category==='ipad')return [['Screen replacement','screen'],['Battery replacement','battery'],['Charging port repair','charging'],['Water damage assessment','water'],['Software assessment','software'],['Data recovery assessment','data']];
  return services;
 }
+function repairDetailUrl(model,part){
+ var urls=window.ASU_REPAIR_DETAIL_URLS||{};
+ return urls[model+'|'+part]||('/repair-detail.html?model='+encodeURIComponent(model)+'&part='+encodeURIComponent(part));
+}
 function repairHref(p,service){
  if(service==='water'||service==='software'||service==='data')return '/repair-service.html?service='+service;
  var group=repairGroup(p);
@@ -47,13 +51,13 @@ function repairHref(p,service){
  else if(service==='watchcase')part='Back Housing / Case';
  else if(service==='watchbutton')part='Button / Crown Flex Cable';
  else {var selected=services.find(function(x){return x[1]===service;});part=selected?selected[0]:'';}
- if(group && p.category==='iphone')return '/repair-detail.html?model='+encodeURIComponent(group)+'&part='+encodeURIComponent(part);
+ if(group && p.category==='iphone')return repairDetailUrl(group,part);
  if(group){
    var family=repair.other&&repair.other.find(function(x){return x.name===group;});
    if(family){
      var key=service==='watchcase'?'back':service==='watchbutton'?'button':service==='case'?'case':service==='earbud'?'earbud':service;
      var match=family.parts.find(function(x){var label=x[0].toLowerCase();return service==='screen'?label.indexOf('screen')===0:service==='battery'?label.indexOf('battery')===0:service==='charging'?label.indexOf('charging')===0:service==='watchcase'?label.indexOf('back housing')===0:service==='watchbutton'?label.indexOf('button')===0:service==='case'?label.indexOf('charging case')===0:service==='earbud'?label.indexOf('single earbud')===0:false;});
-     if(match)return '/repair-detail.html?model='+encodeURIComponent(group)+'&part='+encodeURIComponent(match[0]);
+     if(match)return repairDetailUrl(group,match[0]);
    }
  }
  return '/repair-service.html?service='+service;
