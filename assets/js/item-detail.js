@@ -22,6 +22,34 @@ function setCanonical(url){
  return url;
 }
 function waLink(message){return 'https://wa.me/'+(cfg.whatsapp||'256756922058')+'?text='+encodeURIComponent(message);}
+function loadAccessoryOptions(targetId,deviceCategory,onChange){
+ var target=document.getElementById(targetId);
+ if(!target)return;
+ var groups={
+  iphone:['Power adapters','Cables','Wireless charging','Audio','Tracking','iPhone cases','Screen protectors','Third-party charging'],
+  mac:['Power adapters','Cables','Mac accessories','Third-party charging'],
+  ipad:['Power adapters','Cables','iPad accessories','Wireless charging','Audio'],
+  watch:['Watch accessories','Wireless charging','Power adapters'],
+  airpods:['Audio','Cables','Wireless charging'],
+  accessory:['Power adapters','Cables','Wireless charging','Audio','Tracking','iPhone cases','Screen protectors','iPad accessories','Mac accessories','Watch accessories','Third-party charging','Home accessories']
+ };
+ fetch('/data/accessories.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('Accessories unavailable');return r.json();}).then(function(data){
+  var allowed=groups[deviceCategory]||groups.accessory;
+  var items=(data.items||[]).filter(function(x){return allowed.indexOf(x.category)>=0;});
+  if(deviceCategory==='accessory')items=items.slice(0,18);
+  target.innerHTML=items.map(function(x){
+   var price=money(x.price);
+   return '<label class="iphone-addon"><input type="checkbox" value="'+esc(x.name+' ('+price+')')+'"><span><strong>'+esc(x.name)+'</strong><small>'+esc(price)+' · '+esc(x.detail||'Check compatibility')+'</small></span></label>';
+  }).join('')||'<p>No matching accessories are listed yet. <a href="/apple-accessories-uganda.html">Browse all accessories</a>.</p>';
+  target.querySelectorAll('input[type="checkbox"]').forEach(function(input){input.addEventListener('change',function(){if(onChange)onChange();});});
+  if(onChange)onChange();
+ }).catch(function(){
+  target.innerHTML='<p>Accessory prices are being updated. <a href="/apple-accessories-uganda.html">Browse all accessories</a>.</p>';
+ });
+}
+function selectedAccessoryText(rootNode){
+ return [].slice.call(rootNode.querySelectorAll('.iphone-addon input:checked')).map(function(el){return el.value;});
+}
 var p=products.find(function(x){return x.id===id;});
 if(!p){root.innerHTML='<div class="detail-error"><h1>Product not found</h1><p>The item may have been updated or removed from the catalogue.</p><a class="btn-dark" href="/#catalog">Back to catalogue</a></div>';return;}
 
@@ -165,7 +193,7 @@ function renderIphone(current){
     '<p class="iphone-guide-note">Indicative Uganda market-guide price only. Exact stock, storage, colour and Apple Store Uganda selling price are confirmed with the store before payment.</p>'+
    '</div>'+
    '<div class="detail-actions">'+
-    '<a class="btn-dark" id="iphoneBuyNow" href="#" target="_blank" rel="noopener" data-wa="product" data-product="'+esc(primary.id)+'">Buy Now</a>'+
+    '<a class="btn-dark" id="iphoneBuyNow" href="#" target="_blank" rel="noopener" data-wa="product" data-product="'+esc(primary.id)+'">Buy</a>'+
     '<a class="btn-ghost" id="iphoneWhatsApp" href="#" target="_blank" rel="noopener" data-wa="product" data-product="'+esc(primary.id)+'">WhatsApp</a>'+
     '<a class="btn-ghost" href="tel:+256756922058">Call</a>'+
    '</div>'+
@@ -174,14 +202,8 @@ function renderIphone(current){
  '</div>'+
  '<section class="detail-sections">'+
   '<div class="detail-panel iphone-accessory-panel"><h2>Optional accessories</h2><p>Choose useful extras to include in your enquiry. Accessory price and compatibility are confirmed with the store.</p>'+
-   '<div class="iphone-addons">'+
-    '<label class="iphone-addon"><input type="checkbox" value="Phone case / jacket"><span>Phone case / jacket</span></label>'+
-    '<label class="iphone-addon"><input type="checkbox" value="Screen protector"><span>Screen protector</span></label>'+
-    '<label class="iphone-addon"><input type="checkbox" value="Charger"><span>Charger</span></label>'+
-    '<label class="iphone-addon"><input type="checkbox" value="Charging cable"><span>Charging cable</span></label>'+
-    '<label class="iphone-addon"><input type="checkbox" value="MagSafe accessory"><span>MagSafe accessory</span></label>'+
-    '<label class="iphone-addon"><input type="checkbox" value="AirPods"><span>AirPods</span></label>'+
-   '</div>'+
+   '<div class="iphone-addons" id="iphoneAccessoryOptions"><p>Loading compatible accessories and Uganda guide prices…</p></div>'+
+   '<p class="iphone-guide-note">Prices are Uganda market references, not confirmed store quotes. Compatibility and availability are checked before ordering. <a href="/apple-accessories-uganda.html">Browse all accessories</a>.</p>'+
   '</div>'+
   '<div class="detail-panel"><h2>'+esc(model)+' specifications</h2><p>'+esc(specs)+'</p><p>Available configurations vary by generation. The storage choices above are model-supported options; a displayed guide price appears only where a matching catalogue listing exists.</p><p><a href="/iphones-uganda.html">Browse all iPhones in Uganda</a> · <a href="/brand-new-iphones-uganda.html">Brand new iPhones</a> · <a href="/uk-used-iphones-uganda.html">UK used iPhones</a></p></div>'+
   '<div class="detail-panel"><h2>Buying '+esc(model)+' in Kampala and Uganda</h2><p>Ask Apple Store Uganda to confirm the exact storage, colour, condition, stock and final price. Nationwide delivery and Kampala collection options are confirmed before an order is accepted.</p><p>For UK-used iPhones, ask to check battery health, Activation Lock, network lock, screen, cameras, buttons, charging and any replaced parts on the actual handset.</p></div>'+
@@ -205,7 +227,7 @@ function renderIphone(current){
  conditionSelect.addEventListener('change',function(){selectedCondition=conditionSelect.value;update();});
  storageSelect.addEventListener('change',function(){selectedStorage=storageSelect.value;update();});
  root.querySelectorAll('.iphone-colour-choice').forEach(function(btn){btn.addEventListener('click',function(){selectedColour=btn.getAttribute('data-colour');root.querySelectorAll('.iphone-colour-choice').forEach(function(other){other.setAttribute('aria-pressed',other===btn?'true':'false');});update();});});
- root.querySelectorAll('.iphone-addon input').forEach(function(input){input.addEventListener('change',update);});
+ loadAccessoryOptions('iphoneAccessoryOptions','iphone',update);
  update();
  document.title=model+' Price in Uganda | Brand New & UK Used | Apple Store Uganda';
  var desc=model+' price in Uganda. Compare Brand New and UK Used condition, storage and colours. Add optional accessories and order from Apple Store Uganda in Kampala. Confirm current price and availability on WhatsApp or call 0756 922 058.';
@@ -245,7 +267,7 @@ var otherOptions=products.filter(function(x){return x.id!==p.id&&x.category===p.
 var optionsHtml=otherOptions.length?'<div class="detail-panel"><h2>Other configurations & conditions</h2><div class="detail-contact">'+otherOptions.map(function(x){var text=(x.storage||'Other configuration')+(x.ram?' · '+x.ram:'');return '<a href="/item.html?id='+encodeURIComponent(x.id)+'">'+esc(text)+'</a>';}).join(' · ')+'</div></div>':'';
 if(p.tag)specs.push(['Model / range',p.tag]);
 var priceHtml=variants.map(function(v){return '<div class="detail-price"><span><strong>'+esc(label(v.condition))+'</strong><br><small class="detail-muted">'+esc(stock(v.stock))+'</small></span><strong>'+esc(money(v.price))+'</strong></div>';}).join('');
-root.innerHTML='<div class="detail-layout"><div class="detail-image" role="img" aria-label="Product image area intentionally left blank for a real product photograph"></div><div><p class="detail-kicker">'+esc(category(p.category))+' · Apple Store Uganda</p><h1 class="detail-title">'+esc(name)+'</h1><p class="detail-muted">'+esc(p.tag||'Product details')+'</p><p>'+esc(description)+'</p><div class="detail-price-list">'+(priceHtml||'<p>Ask us for the current price.</p>')+'</div><div class="detail-actions"><a class="btn-dark" href="'+esc(wa)+'" target="_blank" rel="noopener" data-wa="product" data-product="'+esc(p.id)+'">Ask on WhatsApp</a><a class="btn-ghost" href="tel:+256756922058">Call the store</a>'+(email?'<a class="btn-ghost" href="mailto:'+esc(email)+'?subject='+encodeURIComponent('Enquiry about '+name)+'">Email</a>':'')+'</div><div class="detail-contact"><a href="tel:+256756922058">0756 922 058</a><a href="'+esc(wa)+'" target="_blank" rel="noopener">WhatsApp</a>'+(email?'<a href="mailto:'+esc(email)+'">'+esc(email)+'</a>':'<span class="detail-muted">Store email address to be added</span>')+'</div></div></div><section class="detail-sections"><div class="detail-panel"><h2>Specifications & metadata</h2><div class="detail-specs">'+specs.map(function(s){return '<div class="detail-spec"><small>'+esc(s[0])+'</small><strong>'+esc(s[1])+'</strong></div>';}).join('')+'</div>'+(p.specs?'<h3>Key specifications</h3><p>'+esc(p.specs)+'</p>':'')+'</div><div class="detail-panel"><h2>Before you buy</h2><p>Confirm the exact model, storage, colour, condition, stock status and what is included with this particular unit before paying.</p><p>Warranty cover differs between products, conditions and repairs. Ask how long it lasts, what it covers and excludes, and have the agreed terms recorded with your receipt.</p></div><div class="detail-panel"><h2>Delivery & payment</h2><p>Delivery availability, fee and timing depend on your location and are confirmed before you agree. Shop collection is also available in Kampala.</p><p>This website does not take payments. Do not send money until the store has confirmed availability, the final price and the payment arrangement.</p></div></section>';
+root.innerHTML='<div class="detail-layout"><div class="detail-image" role="img" aria-label="Product image area intentionally left blank for a real product photograph"></div><div><p class="detail-kicker">'+esc(category(p.category))+' · Apple Store Uganda</p><h1 class="detail-title">'+esc(name)+'</h1><p class="detail-muted">'+esc(p.tag||'Product details')+'</p><p>'+esc(description)+'</p><div class="detail-price-list">'+(priceHtml||'<p>Ask us for the current price.</p>')+'</div><div class="detail-actions"><a class="btn-dark" id="genericBuy" href="'+esc(waLink('Hello Apple Store Uganda, I would like to BUY '+name+'. Please confirm the final price and availability.'))+'" target="_blank" rel="noopener" data-wa="product" data-product="'+esc(p.id)+'">Buy</a><a class="btn-ghost" id="genericWhatsApp" href="'+esc(wa)+'" target="_blank" rel="noopener" data-wa="product" data-product="'+esc(p.id)+'">WhatsApp</a><a class="btn-ghost" href="tel:+256756922058">Call</a></div><div class="detail-contact"><a href="tel:+256756922058">0756 922 058</a><span>Nationwide enquiries · Kampala collection</span></div></div></div><section class="detail-sections"><div class="detail-panel"><h2>Accessories for '+esc(name)+'</h2><p>Select compatible extras to include in your enquiry. Listed prices are Uganda market references.</p><div id="genericAccessoryOptions" class="iphone-addons"><p>Loading compatible accessories…</p></div><p><a href="/apple-accessories-uganda.html">Browse the full accessories catalogue</a></p></div><div class="detail-panel"><h2>Specifications & metadata</h2><div class="detail-specs">'+specs.map(function(s){return '<div class="detail-spec"><small>'+esc(s[0])+'</small><strong>'+esc(s[1])+'</strong></div>';}).join('')+'</div>'+(p.specs?'<h3>Key specifications</h3><p>'+esc(p.specs)+'</p>':'')+'</div><div class="detail-panel"><h2>Before you buy</h2><p>Confirm the exact model, storage, colour, condition, stock status and what is included with this particular unit before paying.</p><p>Warranty cover differs between products, conditions and repairs. Ask how long it lasts, what it covers and excludes, and have the agreed terms recorded with your receipt.</p></div><div class="detail-panel"><h2>Delivery & payment</h2><p>Delivery availability, fee and timing depend on your location and are confirmed before you agree. Shop collection is also available in Kampala.</p><p>This website does not take payments. Do not send money until the store has confirmed availability, the final price and the payment arrangement.</p></div></section>';
 document.title=name+' | Specifications & Price | Apple Store Uganda';
 var desc=document.querySelector('meta[name="description"]');if(desc)desc.content=name+' details, specifications, condition and listed prices in Kampala, Uganda. Confirm availability with Apple Store Uganda.';
 var canonical=setCanonical('https://appleuganda.store/item.html?id='+encodeURIComponent(id));
@@ -254,5 +276,14 @@ setMeta('meta[name="twitter:title"]','content',name+' | Apple Store Uganda');set
 var footerEmail=document.getElementById('footerEmail');if(footerEmail&&email)footerEmail.innerHTML=' · <a href="mailto:'+esc(email)+'">'+esc(email)+'</a>';
 var schema={'@context':'https://schema.org','@type':'Product','@id':canonical+'#product','url':canonical,'name':name,'brand':{'@type':'Brand','name':p.brand||'Apple'},'description':description,'sku':p.id,'category':category(p.category)};
 var confirmed=variants.filter(function(v){return v.price_confirmed===true&&typeof v.price==='number'&&v.price>0;});if(confirmed.length){schema.offers=confirmed.map(function(v){var offer={'@type':'Offer','url':canonical,'price':v.price,'priceCurrency':'UGX','itemCondition':'https://schema.org/'+(v.condition==='new'?'NewCondition':'UsedCondition'),'seller':{'@type':'Organization','name':'Apple Store Uganda'}};var av={in_stock:'InStock',out_of_stock:'OutOfStock',on_request:'BackOrder'}[v.stock];if(av)offer.availability='https://schema.org/'+av;return offer;});}if(Array.isArray(p.images)&&p.images.length)schema.image=p.images.map(function(u){return u.charAt(0)==='/'?'https://appleuganda.store'+u:u;});
+var genericBuy=document.getElementById('genericBuy');
+var genericWhatsApp=document.getElementById('genericWhatsApp');
+function updateGenericAccessoryLinks(){
+ var chosen=selectedAccessoryText(root);
+ var suffix=chosen.length?'\nOptional accessories: '+chosen.join(', '):'';
+ genericBuy.href=waLink('Hello Apple Store Uganda, I would like to BUY '+name+'.'+suffix+' Please confirm the final price, compatibility and availability.');
+ genericWhatsApp.href=waLink(waText+suffix);
+}
+loadAccessoryOptions('genericAccessoryOptions',p.category,updateGenericAccessoryLinks);
 var script=document.createElement('script');script.type='application/ld+json';script.textContent=JSON.stringify(schema);document.head.appendChild(script);
 })();
