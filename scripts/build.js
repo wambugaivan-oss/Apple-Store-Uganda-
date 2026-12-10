@@ -84,6 +84,31 @@ const accessories = JSON.parse(read('data/accessories.json'));
 write('assets/js/accessories-data.js', banner + 'window.ASU_ACCESSORIES = ' + JSON.stringify(accessories).replace(/</g, '\\u003c') + ';');
 const repairDetailPages = R.detailPages(repairs);
 const repairDetailUrls = Object.fromEntries(repairDetailPages.map((page) => [page.model + '|' + page.part, page.path]));
+/* Permanent server-side redirects keep old shared/search URLs working while
+ * consolidating them onto the clean static pages. */
+const vercelConfig = JSON.parse(read('vercel.json'));
+const retainedRedirects = (vercelConfig.redirects || []).filter((rule) => rule.source !== '/item.html' && rule.source !== '/repair-detail.html');
+const productRedirects = products.map((p) => ({
+  source: '/item.html',
+  has: [{ type: 'query', key: 'id', value: p.id }],
+  destination: p.seoUrl,
+  statusCode: 301,
+  preserveQueryParams: false
+}));
+const repairRedirects = repairDetailPages.map((page) => ({
+  source: '/repair-detail.html',
+  has: [
+    { type: 'query', key: 'model', value: page.model },
+    { type: 'query', key: 'part', value: page.part }
+  ],
+  destination: page.path,
+  statusCode: 301,
+  preserveQueryParams: false
+}));
+vercelConfig.redirects = retainedRedirects.concat(productRedirects, repairRedirects);
+if (vercelConfig.redirects.length > 1024) fail('Vercel redirect count exceeds the platform limit');
+write('vercel.json', JSON.stringify(vercelConfig, null, 2));
+
 write('assets/js/repair-data.js', banner + 'window.ASU_REPAIRS = ' + JSON.stringify(R.clientData(repairs)) + ';\nwindow.ASU_REPAIR_FULL = ' + JSON.stringify(repairs).replace(/</g, '\\u003c') + ';\nwindow.ASU_REPAIR_DETAIL_URLS = ' + JSON.stringify(repairDetailUrls) + ';');
 
 
