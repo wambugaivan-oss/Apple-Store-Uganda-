@@ -245,9 +245,9 @@ function renderIphone(current){
   (product.variants||[]).forEach(function(v){
    // Only expose Product variants with a genuine, confirmed selling price.
    // Guide prices remain visible to shoppers but are not Product rich-result offers.
-   if(v.price_confirmed!==true||typeof v.price!=='number'||!isFinite(v.price)||v.price<=0)return;
-   var variant={'@type':'Product','name':product.name+(product.storage?' '+product.storage:''),'sku':product.id+'-'+v.condition,'brand':{'@type':'Brand','name':'Apple'},'description':product.description||product.specs||description};
-    var variantImages=imageUrls(product.images);if(variantImages.length)variant.image=variantImages;
+   var variantImages=imageUrls(product.images);
+   if(v.price_confirmed!==true||typeof v.price!=='number'||!isFinite(v.price)||v.price<=0||!variantImages.length)return;
+   var variant={'@type':'Product','name':product.name+(product.storage?' '+product.storage:''),'sku':product.id+'-'+v.condition,'brand':{'@type':'Brand','name':'Apple'},'description':product.description||product.specs||description,'image':variantImages};
    if(product.storage)variant.size=product.storage;
    variant.additionalProperty=[{'@type':'PropertyValue','name':'Condition','value':label(v.condition)}];
    variant.offers={'@type':'Offer','price':v.price,'priceCurrency':'UGX','url':canonical,'itemCondition':'https://schema.org/'+(v.condition==='new'?'NewCondition':'UsedCondition'),'seller':{'@type':'Organization','name':'Apple Store Uganda'}};
@@ -287,7 +287,7 @@ var confirmed=variants.filter(function(v){return v.price_confirmed===true&&typeo
 var graph=[{'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Home','item':'https://appleuganda.store/'},{'@type':'ListItem','position':2,'name':'Products','item':'https://appleuganda.store/#catalog'},{'@type':'ListItem','position':3,'name':name,'item':canonical}]}];
 // Product rich results need a genuine Offer, review or aggregate rating.
 // Never fabricate prices, reviews or ratings to qualify.
-if(confirmed.length){
+if(confirmed.length&&productImages.length){
  var schema={'@context':'https://schema.org','@type':'Product','@id':canonical+'#product','url':canonical,'name':name,'brand':{'@type':'Brand','name':p.brand||'Apple'},'description':description,'sku':p.id,'category':category(p.category)};
  schema.offers=confirmed.map(function(v){var offer={'@type':'Offer','url':canonical,'price':v.price,'priceCurrency':'UGX','itemCondition':'https://schema.org/'+(v.condition==='new'?'NewCondition':'UsedCondition'),'seller':{'@type':'Organization','name':'Apple Store Uganda'}};var av={in_stock:'InStock',out_of_stock:'OutOfStock',on_request:'BackOrder'}[v.stock];if(av)offer.availability='https://schema.org/'+av;return offer;});
  if(productImages.length)schema.image=productImages;
