@@ -7,7 +7,7 @@
   var q=new URLSearchParams(location.search),model=q.get('model')||'',part=q.get('part')||'';
   function meta(selector,attr,value){
     var el=document.querySelector(selector);
-    if(!el){el=document.createElement('meta');var m=selector.match(/\\[(name|property)="([^"]+)"\\]/);if(m)el.setAttribute(m[1],m[2]);document.head.appendChild(el);}
+    if(!el){el=document.createElement('meta');var m=selector.match(/\[(name|property)="([^"]+)"\]/);if(m)el.setAttribute(m[1],m[2]);document.head.appendChild(el);}
     el.setAttribute(attr,value);
   }
   var canonical='https://appleuganda.store/repair-detail.html?model='+encodeURIComponent(model)+'&part='+encodeURIComponent(part);
