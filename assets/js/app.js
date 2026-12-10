@@ -6,6 +6,12 @@
 (function () {
   'use strict';
 
+  /* Load the shared appearance selector before the optional shop behaviour. */
+  var appearanceScript = document.createElement('script');
+  appearanceScript.src = '/assets/js/theme.js';
+  appearanceScript.defer = true;
+  document.head.appendChild(appearanceScript);
+
   var C = window.ASUCatalog;
   var cfg = window.ASU_CONFIG || {};
   if (!C || !cfg.whatsapp) return;
