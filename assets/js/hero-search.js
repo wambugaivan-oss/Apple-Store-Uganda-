@@ -106,7 +106,7 @@ function collect(q){
   seen['a:'+id]=true;
  });
  pages.forEach(function(p){addResult(found,{title:p.title,desc:'Website page',url:p.url,type:'Page',search:p.title+' '+p.terms},q);});
- return found.sort(function(a,b){return b.score-a.score||a.title.localeCompare(b.title);}).slice(0,10);
+ return found.sort(function(a,b){return b.score-a.score||a.title.localeCompare(b.title);});
 }
 function activate(){
  form.classList.add('is-active');
@@ -122,7 +122,13 @@ function deactivate(){
 function show(){
  var q=input.value.trim();
  if(document.activeElement===input||q.length>=2)activate();
- if(q.length<2){panel.hidden=true;panel.innerHTML='';return;}
+ if(q.length<2){
+  if(document.activeElement===input){
+   panel.hidden=false;
+   panel.innerHTML='<div class="hero-search-empty"><strong>Popular places to start</strong><div class="hero-search-quicklinks"><a href="/iphones-uganda.html">iPhones</a><a href="/macbooks-uganda.html">MacBooks</a><a href="/ipads-uganda.html">iPads</a><a href="/apple-accessories-uganda.html">Accessories</a><a href="/repair-service.html">Repairs</a><a href="/sell-apple-device-uganda.html">Sell your device</a></div></div>';
+  }else{panel.hidden=true;panel.innerHTML='';}
+  return;
+ }
  if(!ready){panel.hidden=false;panel.innerHTML='<div class="hero-search-empty">Loading the store catalogue…</div>';return;}
  var results=collect(q);
  panel.hidden=false;
