@@ -117,21 +117,21 @@ function deactivate(){
  form.classList.remove('is-active');
  var hero=form.closest('.hero-search-enabled');if(hero)hero.classList.remove('search-active');
  document.body.classList.remove('site-search-active');
- panel.hidden=true;
+ panel.hidden=true;input.setAttribute('aria-expanded','false');
 }
 function show(){
  var q=input.value.trim();
  if(document.activeElement===input||q.length>=2)activate();
  if(q.length<2){
   if(document.activeElement===input){
-   panel.hidden=false;
+   panel.hidden=false;input.setAttribute('aria-expanded','true');
    panel.innerHTML='<div class="hero-search-empty"><strong>Popular places to start</strong><div class="hero-search-quicklinks"><a href="/iphones-uganda.html">iPhones</a><a href="/macbooks-uganda.html">MacBooks</a><a href="/ipads-uganda.html">iPads</a><a href="/apple-accessories-uganda.html">Accessories</a><a href="/repair-service.html">Repairs</a><a href="/sell-apple-device-uganda.html">Sell your device</a></div></div>';
-  }else{panel.hidden=true;panel.innerHTML='';}
+  }else{panel.hidden=true;input.setAttribute('aria-expanded','false');panel.innerHTML='';}
   return;
  }
- if(!ready){panel.hidden=false;panel.innerHTML='<div class="hero-search-empty">Loading the store catalogue…</div>';return;}
+ if(!ready){panel.hidden=false;input.setAttribute('aria-expanded','true');panel.innerHTML='<div class="hero-search-empty">Loading the store catalogue…</div>';return;}
  var results=collect(q);
- panel.hidden=false;
+ panel.hidden=false;input.setAttribute('aria-expanded','true');
  panel.innerHTML=results.length?results.map(function(r){
   return '<a class="hero-search-result" role="option" href="'+esc(r.url)+'"><strong>'+esc(r.title)+'</strong><small>'+esc(r.type+' · '+r.desc)+'</small></a>';
  }).join(''):'<div class="hero-search-empty">No matching product or page found. Try another spelling or a shorter model name.</div>';
