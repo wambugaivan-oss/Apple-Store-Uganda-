@@ -3868,11 +3868,11 @@
       "variants": [
         {
           "condition": "new",
-          "price": 95000,
+          "price": 200000,
           "stock": "unknown",
           "price_confirmed": false,
           "deal": false,
-          "source": "gc-audio"
+          "source": "accessory-guide"
         }
       ]
     },
@@ -3896,11 +3896,11 @@
       "variants": [
         {
           "condition": "new",
-          "price": 95000,
+          "price": 150000,
           "stock": "unknown",
           "price_confirmed": false,
           "deal": false,
-          "source": "gc-audio"
+          "source": "accessory-guide"
         }
       ]
     },
@@ -3924,11 +3924,11 @@
       "variants": [
         {
           "condition": "new",
-          "price": 450000,
+          "price": 520000,
           "stock": "unknown",
           "price_confirmed": false,
           "deal": false,
-          "source": "gc-mac"
+          "source": "accessory-guide"
         }
       ]
     },
@@ -3952,10 +3952,11 @@
       "variants": [
         {
           "condition": "new",
-          "price": 120000,
+          "price": 250000,
           "stock": "unknown",
           "price_confirmed": false,
-          "deal": false
+          "deal": false,
+          "source": "accessory-guide"
         }
       ]
     },
@@ -3979,10 +3980,11 @@
       "variants": [
         {
           "condition": "new",
-          "price": 280000,
+          "price": 250000,
           "stock": "unknown",
           "price_confirmed": false,
-          "deal": false
+          "deal": false,
+          "source": "accessory-guide"
         }
       ]
     },
@@ -4087,10 +4089,11 @@
       "variants": [
         {
           "condition": "new",
-          "price": 55000,
+          "price": 200000,
           "stock": "unknown",
           "price_confirmed": false,
-          "deal": false
+          "deal": false,
+          "source": "accessory-guide"
         }
       ]
     },
@@ -4249,10 +4252,11 @@
       "variants": [
         {
           "condition": "new",
-          "price": 180000,
+          "price": 650000,
           "stock": "unknown",
           "price_confirmed": false,
-          "deal": false
+          "deal": false,
+          "source": "accessory-guide"
         }
       ]
     },
@@ -4303,10 +4307,11 @@
       "variants": [
         {
           "condition": "new",
-          "price": 380000,
+          "price": 1600000,
           "stock": "unknown",
           "price_confirmed": false,
-          "deal": false
+          "deal": false,
+          "source": "accessory-guide"
         },
         {
           "condition": "uk-used",
@@ -4341,6 +4346,1311 @@
           "stock": "unknown",
           "price_confirmed": false,
           "deal": false
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-5w-adapter",
+      "name": "Apple 5W USB Power Adapter",
+      "brand": "Apple",
+      "model": "Apple 5W USB Power Adapter",
+      "category": "accessory",
+      "group": "charging",
+      "storage": null,
+      "ram": null,
+      "tag": "POWER ADAPTERS",
+      "badge": null,
+      "specs": "USB-A power adapter; legacy low-power charging.",
+      "description": "USB-A power adapter; legacy low-power charging.",
+      "emoji": "🔌",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://iphoneuganda.com/product-category/accessories/adapters/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 50000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-12w-adapter",
+      "name": "Apple 12W USB Power Adapter",
+      "brand": "Apple",
+      "model": "Apple 12W USB Power Adapter",
+      "category": "accessory",
+      "group": "charging",
+      "storage": null,
+      "ram": null,
+      "tag": "POWER ADAPTERS",
+      "badge": null,
+      "specs": "USB-A adapter for compatible iPhone and iPad models.",
+      "description": "USB-A adapter for compatible iPhone and iPad models.",
+      "emoji": "🔌",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://appleshopuganda.com/product-category/apple-accessories/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 100000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-20w-adapter",
+      "name": "Apple 20W USB-C Power Adapter",
+      "brand": "Apple",
+      "model": "Apple 20W USB-C Power Adapter",
+      "category": "accessory",
+      "group": "charging",
+      "storage": null,
+      "ram": null,
+      "tag": "POWER ADAPTERS",
+      "badge": null,
+      "specs": "USB-C power adapter for compatible iPhone and iPad fast charging.",
+      "description": "USB-C power adapter for compatible iPhone and iPad fast charging.",
+      "emoji": "🔌",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://iphoneuganda.com/product-category/accessories/adapters/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 150000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-35w-dual-adapter",
+      "name": "Apple 35W Dual USB-C Compact Power Adapter",
+      "brand": "Apple",
+      "model": "Apple 35W Dual USB-C Compact Power Adapter",
+      "category": "accessory",
+      "group": "charging",
+      "storage": null,
+      "ram": null,
+      "tag": "POWER ADAPTERS",
+      "badge": null,
+      "specs": "Two USB-C ports in a compact adapter.",
+      "description": "Two USB-C ports in a compact adapter.",
+      "emoji": "🔌",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://iphoneuganda.com/product-category/accessories/adapters/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 125000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-61w-adapter",
+      "name": "Apple 61W USB-C Power Adapter",
+      "brand": "Apple",
+      "model": "Apple 61W USB-C Power Adapter",
+      "category": "accessory",
+      "group": "charging",
+      "storage": null,
+      "ram": null,
+      "tag": "POWER ADAPTERS",
+      "badge": null,
+      "specs": "USB-C adapter for compatible MacBook models.",
+      "description": "USB-C adapter for compatible MacBook models.",
+      "emoji": "🔌",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://iphoneuganda.com/product-category/accessories/adapters/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 170000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-67w-adapter",
+      "name": "Apple 67W USB-C Power Adapter",
+      "brand": "Apple",
+      "model": "Apple 67W USB-C Power Adapter",
+      "category": "accessory",
+      "group": "charging",
+      "storage": null,
+      "ram": null,
+      "tag": "POWER ADAPTERS",
+      "badge": null,
+      "specs": "USB-C adapter for compatible MacBook Air models.",
+      "description": "USB-C adapter for compatible MacBook Air models.",
+      "emoji": "🔌",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://iphoneuganda.com/product-category/accessories/adapters/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 150000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-87w-adapter",
+      "name": "Apple 87W USB-C Power Adapter",
+      "brand": "Apple",
+      "model": "Apple 87W USB-C Power Adapter",
+      "category": "accessory",
+      "group": "charging",
+      "storage": null,
+      "ram": null,
+      "tag": "POWER ADAPTERS",
+      "badge": null,
+      "specs": "Higher-wattage USB-C adapter for compatible MacBook Pro models. Confirm connector and model compatibility.",
+      "description": "Higher-wattage USB-C adapter for compatible MacBook Pro models. Confirm connector and model compatibility.",
+      "emoji": "🔌",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://applecenteruganda.com/product-category/apple-accessories-in-uganda/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 300000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-96w-adapter",
+      "name": "Apple 96W USB-C Power Adapter",
+      "brand": "Apple",
+      "model": "Apple 96W USB-C Power Adapter",
+      "category": "accessory",
+      "group": "charging",
+      "storage": null,
+      "ram": null,
+      "tag": "POWER ADAPTERS",
+      "badge": null,
+      "specs": "USB-C adapter for compatible 16-inch MacBook Pro models.",
+      "description": "USB-C adapter for compatible 16-inch MacBook Pro models.",
+      "emoji": "🔌",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://iphoneuganda.com/product-category/accessories/adapters/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 300000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-usbc-cable-1m",
+      "name": "Apple USB-C Charge Cable (1m)",
+      "brand": "Apple",
+      "model": "Apple USB-C Charge Cable (1m)",
+      "category": "accessory",
+      "group": "charging",
+      "storage": null,
+      "ram": null,
+      "tag": "CABLES",
+      "badge": null,
+      "specs": "USB-C to USB-C charging cable, 1 metre.",
+      "description": "USB-C to USB-C charging cable, 1 metre.",
+      "emoji": "🔌",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://appleshopuganda.com/apple-accessories-uganda/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 100000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-lightning-usb-cable",
+      "name": "Apple Lightning to USB Cable (1m)",
+      "brand": "Apple",
+      "model": "Apple Lightning to USB Cable (1m)",
+      "category": "accessory",
+      "group": "charging",
+      "storage": null,
+      "ram": null,
+      "tag": "CABLES",
+      "badge": null,
+      "specs": "Lightning to USB-A cable for compatible older iPhones and accessories.",
+      "description": "Lightning to USB-A cable for compatible older iPhones and accessories.",
+      "emoji": "🔌",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://appleshopuganda.com/product-category/apple-accessories/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 50000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-usbc-lightning-cable",
+      "name": "Apple USB-C to Lightning Cable (1m)",
+      "brand": "Apple",
+      "model": "Apple USB-C to Lightning Cable (1m)",
+      "category": "accessory",
+      "group": "charging",
+      "storage": null,
+      "ram": null,
+      "tag": "CABLES",
+      "badge": null,
+      "specs": "For compatible Lightning iPhones and USB-C power adapters.",
+      "description": "For compatible Lightning iPhones and USB-C power adapters.",
+      "emoji": "🔌",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://applestoreuganda.com/shop/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 100000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-magsafe3-cable",
+      "name": "Apple USB-C to MagSafe 3 Cable (2m)",
+      "brand": "Apple",
+      "model": "Apple USB-C to MagSafe 3 Cable (2m)",
+      "category": "accessory",
+      "group": "charging",
+      "storage": null,
+      "ram": null,
+      "tag": "CABLES",
+      "badge": null,
+      "specs": "MagSafe 3 charging cable for compatible MacBook models.",
+      "description": "MagSafe 3 charging cable for compatible MacBook models.",
+      "emoji": "🔌",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://applestoreuganda.com/shop/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 250000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-watch-magnetic-cable",
+      "name": "Apple Watch Magnetic Charging Cable (1m)",
+      "brand": "Apple",
+      "model": "Apple Watch Magnetic Charging Cable (1m)",
+      "category": "accessory",
+      "group": "charging",
+      "storage": null,
+      "ram": null,
+      "tag": "WATCH ACCESSORIES",
+      "badge": null,
+      "specs": "Magnetic charging cable for compatible Apple Watch models.",
+      "description": "Magnetic charging cable for compatible Apple Watch models.",
+      "emoji": "⌚",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://applestoreuganda.com/shop/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 250000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-power-extension",
+      "name": "Apple Power Adapter Extension Cable (1.8m)",
+      "brand": "Apple",
+      "model": "Apple Power Adapter Extension Cable (1.8m)",
+      "category": "accessory",
+      "group": "charging",
+      "storage": null,
+      "ram": null,
+      "tag": "CABLES",
+      "badge": null,
+      "specs": "Extension cable for compatible Apple power adapters.",
+      "description": "Extension cable for compatible Apple power adapters.",
+      "emoji": "🔌",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://applestoreuganda.com/shop/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 250000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-magsafe-battery",
+      "name": "Apple MagSafe Battery Pack",
+      "brand": "Apple",
+      "model": "Apple MagSafe Battery Pack",
+      "category": "accessory",
+      "group": "charging",
+      "storage": null,
+      "ram": null,
+      "tag": "WIRELESS CHARGING",
+      "badge": null,
+      "specs": "Legacy MagSafe battery accessory; confirm compatibility and availability before ordering.",
+      "description": "Legacy MagSafe battery accessory; confirm compatibility and availability before ordering.",
+      "emoji": "🔌",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://appleshopuganda.com/product-category/apple-accessories/iphone-accessories/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 500000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-earpods-35",
+      "name": "Apple EarPods with 3.5mm Headphone Plug",
+      "brand": "Apple",
+      "model": "Apple EarPods with 3.5mm Headphone Plug",
+      "category": "accessory",
+      "group": "audio",
+      "storage": null,
+      "ram": null,
+      "tag": "AUDIO",
+      "badge": null,
+      "specs": "Wired EarPods with 3.5mm connector.",
+      "description": "Wired EarPods with 3.5mm connector.",
+      "emoji": "🎧",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://applecenteruganda.com/product-category/apple-accessories-in-uganda/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 100000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-airpods-2nd-gen",
+      "name": "Apple AirPods (2nd generation)",
+      "brand": "Apple",
+      "model": "Apple AirPods (2nd generation)",
+      "category": "accessory",
+      "group": "audio",
+      "storage": null,
+      "ram": null,
+      "tag": "AUDIO",
+      "badge": null,
+      "specs": "Wireless earbuds; confirm generation, case and stock before ordering.",
+      "description": "Wireless earbuds; confirm generation, case and stock before ordering.",
+      "emoji": "🎧",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://appleshopuganda.com/product-category/apple-accessories/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 650000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-airpods-pro-2nd-gen",
+      "name": "Apple AirPods Pro (2nd generation)",
+      "brand": "Apple",
+      "model": "Apple AirPods Pro (2nd generation)",
+      "category": "accessory",
+      "group": "audio",
+      "storage": null,
+      "ram": null,
+      "tag": "AUDIO",
+      "badge": null,
+      "specs": "Wireless earbuds with active noise cancellation; confirm exact generation and case.",
+      "description": "Wireless earbuds with active noise cancellation; confirm exact generation and case.",
+      "emoji": "🎧",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://appleshopuganda.com/product-category/apple-accessories/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 1100000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-airtag",
+      "name": "Apple AirTag",
+      "brand": "Apple",
+      "model": "Apple AirTag",
+      "category": "accessory",
+      "group": "tracking",
+      "storage": null,
+      "ram": null,
+      "tag": "TRACKING",
+      "badge": null,
+      "specs": "Item tracker; confirm whether the listing is for a single AirTag or a multi-pack.",
+      "description": "Item tracker; confirm whether the listing is for a single AirTag or a multi-pack.",
+      "emoji": "🔌",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://appleshopuganda.com/product-category/apple-accessories/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 500000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-pencil-1st",
+      "name": "Apple Pencil (1st generation)",
+      "brand": "Apple",
+      "model": "Apple Pencil (1st generation)",
+      "category": "accessory",
+      "group": "ipad-accessories",
+      "storage": null,
+      "ram": null,
+      "tag": "IPAD ACCESSORIES",
+      "badge": null,
+      "specs": "Stylus for supported iPad models. Compatibility varies by iPad generation.",
+      "description": "Stylus for supported iPad models. Compatibility varies by iPad generation.",
+      "emoji": "✏️",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://applestoreuganda.com/shop/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 350000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-pencil-2nd",
+      "name": "Apple Pencil (2nd generation)",
+      "brand": "Apple",
+      "model": "Apple Pencil (2nd generation)",
+      "category": "accessory",
+      "group": "ipad-accessories",
+      "storage": null,
+      "ram": null,
+      "tag": "IPAD ACCESSORIES",
+      "badge": null,
+      "specs": "Stylus for supported iPad models. Check compatibility before purchase.",
+      "description": "Stylus for supported iPad models. Check compatibility before purchase.",
+      "emoji": "✏️",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://applecenteruganda.com/product-category/apple-accessories-in-uganda/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 650000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-ipad-magic-keyboard-129",
+      "name": "Apple Magic Keyboard for iPad Pro 12.9-inch",
+      "brand": "Apple",
+      "model": "Apple Magic Keyboard for iPad Pro 12.9-inch",
+      "category": "accessory",
+      "group": "ipad-accessories",
+      "storage": null,
+      "ram": null,
+      "tag": "IPAD ACCESSORIES",
+      "badge": null,
+      "specs": "Keyboard case for compatible 12.9-inch iPad Pro generations.",
+      "description": "Keyboard case for compatible 12.9-inch iPad Pro generations.",
+      "emoji": "✏️",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://appleshopuganda.com/product-category/apple-accessories/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 1300000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-usbc-av-adapter",
+      "name": "Apple USB-C Digital AV Multiport Adapter",
+      "brand": "Apple",
+      "model": "Apple USB-C Digital AV Multiport Adapter",
+      "category": "accessory",
+      "group": "mac-accessories",
+      "storage": null,
+      "ram": null,
+      "tag": "MAC ACCESSORIES",
+      "badge": null,
+      "specs": "USB-C multiport adapter with HDMI for compatible Macs and iPads.",
+      "description": "USB-C multiport adapter with HDMI for compatible Macs and iPads.",
+      "emoji": "💻",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://appleshopuganda.com/apple-accessories-uganda/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 180000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-iphone-18pm-silicone-case",
+      "name": "Apple iPhone 18 Pro Max Silicone Case with MagSafe",
+      "brand": "Apple",
+      "model": "Apple iPhone 18 Pro Max Silicone Case with MagSafe",
+      "category": "accessory",
+      "group": "iphone-cases",
+      "storage": null,
+      "ram": null,
+      "tag": "IPHONE CASES",
+      "badge": null,
+      "specs": "Silicone case with MagSafe alignment; confirm exact colour and fit.",
+      "description": "Silicone case with MagSafe alignment; confirm exact colour and fit.",
+      "emoji": "🛡️",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://iphoneuganda.com/product-category/accessories/?orderby=menu_order",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 180000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-iphone-18pm-clear-case",
+      "name": "Apple iPhone 18 Pro Max Clear Case with MagSafe",
+      "brand": "Apple",
+      "model": "Apple iPhone 18 Pro Max Clear Case with MagSafe",
+      "category": "accessory",
+      "group": "iphone-cases",
+      "storage": null,
+      "ram": null,
+      "tag": "IPHONE CASES",
+      "badge": null,
+      "specs": "Clear case with MagSafe alignment; confirm exact model fit.",
+      "description": "Clear case with MagSafe alignment; confirm exact model fit.",
+      "emoji": "🛡️",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://iphoneuganda.com/product-category/accessories/?orderby=menu_order",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 175000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-iphone-18pm-techwoven-case",
+      "name": "Apple iPhone 18 Pro Max TechWoven Case with MagSafe",
+      "brand": "Apple",
+      "model": "Apple iPhone 18 Pro Max TechWoven Case with MagSafe",
+      "category": "accessory",
+      "group": "iphone-cases",
+      "storage": null,
+      "ram": null,
+      "tag": "IPHONE CASES",
+      "badge": null,
+      "specs": "Woven case with MagSafe alignment; confirm exact model fit.",
+      "description": "Woven case with MagSafe alignment; confirm exact model fit.",
+      "emoji": "🛡️",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://iphoneuganda.com/product-category/accessories/?orderby=menu_order",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 215000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-watch-band",
+      "name": "Apple Watch bands",
+      "brand": "Apple",
+      "model": "Apple Watch bands",
+      "category": "accessory",
+      "group": "charging",
+      "storage": null,
+      "ram": null,
+      "tag": "WATCH ACCESSORIES",
+      "badge": null,
+      "specs": "Band prices vary by material, size and watch case. Confirm the exact band and fit.",
+      "description": "Band prices vary by material, size and watch case. Confirm the exact band and fit.",
+      "emoji": "⌚",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://appleshopuganda.com/apple-accessories-uganda/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 150000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-magic-keyboard-touchid",
+      "name": "Apple Magic Keyboard with Touch ID",
+      "brand": "Apple",
+      "model": "Apple Magic Keyboard with Touch ID",
+      "category": "accessory",
+      "group": "mac-accessories",
+      "storage": null,
+      "ram": null,
+      "tag": "MAC ACCESSORIES",
+      "badge": null,
+      "specs": "Wireless Mac keyboard with Touch ID. Confirm layout and Mac compatibility.",
+      "description": "Wireless Mac keyboard with Touch ID. Confirm layout and Mac compatibility.",
+      "emoji": "✏️",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://iphoneuganda.com/product-category/accessories/page/5/?orderby=price",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 560000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-magic-trackpad",
+      "name": "Apple Magic Trackpad",
+      "brand": "Apple",
+      "model": "Apple Magic Trackpad",
+      "category": "accessory",
+      "group": "mac-accessories",
+      "storage": null,
+      "ram": null,
+      "tag": "MAC ACCESSORIES",
+      "badge": null,
+      "specs": "Wireless multi-touch trackpad for compatible Mac setups.",
+      "description": "Wireless multi-touch trackpad for compatible Mac setups.",
+      "emoji": "💻",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://iphoneuganda.com/product-category/accessories/page/5/?orderby=price",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 590000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-magic-keyboard-numpad",
+      "name": "Apple Magic Keyboard with Numeric Keypad",
+      "brand": "Apple",
+      "model": "Apple Magic Keyboard with Numeric Keypad",
+      "category": "accessory",
+      "group": "mac-accessories",
+      "storage": null,
+      "ram": null,
+      "tag": "MAC ACCESSORIES",
+      "badge": null,
+      "specs": "Full-size wireless keyboard with numeric keypad. Confirm layout and device compatibility.",
+      "description": "Full-size wireless keyboard with numeric keypad. Confirm layout and device compatibility.",
+      "emoji": "✏️",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://iphoneuganda.com/product-category/accessories/page/5/?orderby=price",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 480000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-hyperdrive-7in1-hub",
+      "name": "HyperDrive 7-in-1 USB-C Hub + Stand",
+      "brand": "HyperDrive",
+      "model": "HyperDrive 7-in-1 USB-C Hub + Stand",
+      "category": "accessory",
+      "group": "mac-accessories",
+      "storage": null,
+      "ram": null,
+      "tag": "MAC ACCESSORIES",
+      "badge": null,
+      "specs": "Third-party USB-C hub with HDMI and foldable stand; check port and display compatibility.",
+      "description": "Third-party USB-C hub with HDMI and foldable stand; check port and display compatibility.",
+      "emoji": "💻",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://iphoneuganda.com/product-category/accessories/page/5/?orderby=price",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 450000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-hyperdrive-8in1-hub",
+      "name": "HyperDrive SLIM 8-in-1 USB-C Hub",
+      "brand": "HyperDrive",
+      "model": "HyperDrive SLIM 8-in-1 USB-C Hub",
+      "category": "accessory",
+      "group": "mac-accessories",
+      "storage": null,
+      "ram": null,
+      "tag": "MAC ACCESSORIES",
+      "badge": null,
+      "specs": "Third-party USB-C hub for compatible MacBook and iPad models.",
+      "description": "Third-party USB-C hub for compatible MacBook and iPad models.",
+      "emoji": "💻",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://iphoneuganda.com/product-category/accessories/page/4/?orderby=price",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 270000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-hyperdrive-hdmi-vga",
+      "name": "HyperDrive USB-C to HDMI and VGA Adapter",
+      "brand": "HyperDrive",
+      "model": "HyperDrive USB-C to HDMI and VGA Adapter",
+      "category": "accessory",
+      "group": "mac-accessories",
+      "storage": null,
+      "ram": null,
+      "tag": "MAC ACCESSORIES",
+      "badge": null,
+      "specs": "Third-party video adapter for compatible USB-C MacBooks and iPads.",
+      "description": "Third-party video adapter for compatible USB-C MacBooks and iPads.",
+      "emoji": "💻",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://appleshopuganda.com/apple-accessories-uganda/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 150000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-iphone17pm-silicone-case",
+      "name": "iPhone 17 Pro Max Silicone Case with MagSafe",
+      "brand": "Apple",
+      "model": "iPhone 17 Pro Max Silicone Case with MagSafe",
+      "category": "accessory",
+      "group": "iphone-cases",
+      "storage": null,
+      "ram": null,
+      "tag": "IPHONE CASES",
+      "badge": null,
+      "specs": "MagSafe-compatible silicone case; confirm exact model and colour.",
+      "description": "MagSafe-compatible silicone case; confirm exact model and colour.",
+      "emoji": "🛡️",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://applextremestore.com/?page=shop",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 250000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-iphone16-finewoven-case",
+      "name": "iPhone 16 FineWoven Case with MagSafe",
+      "brand": "Apple",
+      "model": "iPhone 16 FineWoven Case with MagSafe",
+      "category": "accessory",
+      "group": "iphone-cases",
+      "storage": null,
+      "ram": null,
+      "tag": "IPHONE CASES",
+      "badge": null,
+      "specs": "MagSafe-compatible woven case; confirm exact iPhone 16 model fit.",
+      "description": "MagSafe-compatible woven case; confirm exact iPhone 16 model fit.",
+      "emoji": "🛡️",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://iphoneuganda.com/product-category/accessories/iphone-cases/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 205000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-iphone-privacy-screen-protector",
+      "name": "iPhone Privacy Tempered Glass Screen Protector",
+      "brand": "Apple",
+      "model": "iPhone Privacy Tempered Glass Screen Protector",
+      "category": "accessory",
+      "group": "iphone-cases",
+      "storage": null,
+      "ram": null,
+      "tag": "SCREEN PROTECTORS",
+      "badge": null,
+      "specs": "Third-party privacy glass; fit and coverage depend on the iPhone model.",
+      "description": "Third-party privacy glass; fit and coverage depend on the iPhone model.",
+      "emoji": "🛡️",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://iphonedoctorug.com/iphone-screen-protector",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 55000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-iphone-ceramic-screen-protector",
+      "name": "iPhone Ceramic Screen Protector",
+      "brand": "Apple",
+      "model": "iPhone Ceramic Screen Protector",
+      "category": "accessory",
+      "group": "iphone-cases",
+      "storage": null,
+      "ram": null,
+      "tag": "SCREEN PROTECTORS",
+      "badge": null,
+      "specs": "Third-party ceramic screen film; confirm exact model fit.",
+      "description": "Third-party ceramic screen film; confirm exact model fit.",
+      "emoji": "🛡️",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://iphonedoctorug.com/iphone-screen-protector",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 35000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-airpods-max2-usbc",
+      "name": "Apple AirPods Max 2 (USB-C)",
+      "brand": "Apple",
+      "model": "Apple AirPods Max 2 (USB-C)",
+      "category": "accessory",
+      "group": "audio",
+      "storage": null,
+      "ram": null,
+      "tag": "AUDIO",
+      "badge": null,
+      "specs": "Over-ear Apple headphones. Confirm generation, colour and availability.",
+      "description": "Over-ear Apple headphones. Confirm generation, colour and availability.",
+      "emoji": "🎧",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://appleshopuganda.com/shop/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 2500000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-tv-4k",
+      "name": "Apple TV 4K",
+      "brand": "Apple",
+      "model": "Apple TV 4K",
+      "category": "accessory",
+      "group": "home",
+      "storage": null,
+      "ram": null,
+      "tag": "HOME ACCESSORIES",
+      "badge": null,
+      "specs": "Apple TV streaming device; price varies by storage and generation.",
+      "description": "Apple TV streaming device; price varies by storage and generation.",
+      "emoji": "🔌",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://applecenteruganda.com/product-category/apple-accessories-in-uganda/",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 900000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-airtag-finewoven-keyring",
+      "name": "Apple AirTag with FineWoven Key Ring",
+      "brand": "Apple",
+      "model": "Apple AirTag with FineWoven Key Ring",
+      "category": "accessory",
+      "group": "tracking",
+      "storage": null,
+      "ram": null,
+      "tag": "TRACKING",
+      "badge": null,
+      "specs": "AirTag paired with a FineWoven key ring; confirm exact bundle and colour.",
+      "description": "AirTag paired with a FineWoven key ring; confirm exact bundle and colour.",
+      "emoji": "🔌",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://applextremestore.com/?page=shop",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 370000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-anker-737-gan-charger",
+      "name": "Anker 737 GaNPrime 120W Charger",
+      "brand": "Anker",
+      "model": "Anker 737 GaNPrime 120W Charger",
+      "category": "accessory",
+      "group": "charging",
+      "storage": null,
+      "ram": null,
+      "tag": "THIRD-PARTY CHARGING",
+      "badge": null,
+      "specs": "Third-party 120W multi-port charger suitable for compatible USB-C Apple devices.",
+      "description": "Third-party 120W multi-port charger suitable for compatible USB-C Apple devices.",
+      "emoji": "🔌",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://iphoneuganda.com/product-category/accessories/page/4/?orderby=price",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 327500,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-anker-622-magsafe-battery",
+      "name": "Anker 622 Magnetic Battery (MagGo)",
+      "brand": "Anker",
+      "model": "Anker 622 Magnetic Battery (MagGo)",
+      "category": "accessory",
+      "group": "charging",
+      "storage": null,
+      "ram": null,
+      "tag": "THIRD-PARTY CHARGING",
+      "badge": null,
+      "specs": "Third-party magnetic battery for MagSafe-compatible iPhones; check model support.",
+      "description": "Third-party magnetic battery for MagSafe-compatible iPhones; check model support.",
+      "emoji": "🔌",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://iphoneuganda.com/product-category/accessories/page/4/?orderby=price",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 327500,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-anker-100w-charger",
+      "name": "Anker 100W USB-C Charger",
+      "brand": "Anker",
+      "model": "Anker 100W USB-C Charger",
+      "category": "accessory",
+      "group": "charging",
+      "storage": null,
+      "ram": null,
+      "tag": "THIRD-PARTY CHARGING",
+      "badge": null,
+      "specs": "Third-party USB-C charger for compatible MacBook, iPad and iPhone devices.",
+      "description": "Third-party USB-C charger for compatible MacBook, iPad and iPhone devices.",
+      "emoji": "🔌",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://applextremestore.com/gadgets/?cat=Charging&page=shop",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 250000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-pencil-tips",
+      "name": "Apple Pencil Tips (4-Pack)",
+      "brand": "Apple",
+      "model": "Apple Pencil Tips (4-Pack)",
+      "category": "accessory",
+      "group": "ipad-accessories",
+      "storage": null,
+      "ram": null,
+      "tag": "IPAD ACCESSORIES",
+      "badge": null,
+      "specs": "Replacement tips for supported Apple Pencil generations; confirm compatibility.",
+      "description": "Replacement tips for supported Apple Pencil generations; confirm compatibility.",
+      "emoji": "✏️",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://applextremestore.com/?page=shop",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 88000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
+        }
+      ]
+    },
+    {
+      "id": "acc-apple-smart-keyboard-folio",
+      "name": "Apple Smart Keyboard Folio for iPad Pro 11-inch",
+      "brand": "Apple",
+      "model": "Apple Smart Keyboard Folio for iPad Pro 11-inch",
+      "category": "accessory",
+      "group": "ipad-accessories",
+      "storage": null,
+      "ram": null,
+      "tag": "IPAD ACCESSORIES",
+      "badge": null,
+      "specs": "Keyboard folio for compatible iPad Pro 11-inch models; confirm generation.",
+      "description": "Keyboard folio for compatible iPad Pro 11-inch models; confirm generation.",
+      "emoji": "✏️",
+      "images": [],
+      "featured": null,
+      "swap_option": false,
+      "price_source_url": "https://iphoneuganda.com/product-category/accessories/?max_price=3000000&min_price=1000000&orderby=price",
+      "variants": [
+        {
+          "condition": "new",
+          "price": 1250000,
+          "stock": "unknown",
+          "price_confirmed": false,
+          "deal": false,
+          "source": "accessory-guide"
         }
       ]
     }
