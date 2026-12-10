@@ -58,6 +58,14 @@
     return /^(https:\/\/|\/(?!\/))[^\s"'<>]+$/.test(url) ? url : null;
   }
 
+  var IPHONE_ART_FILES = ["iphone-11-pro-max.svg","iphone-11-pro.svg","iphone-11.svg","iphone-12-mini.svg","iphone-12-pro-max.svg","iphone-12-pro.svg","iphone-12.svg","iphone-13-mini.svg","iphone-13-pro-max.svg","iphone-13-pro.svg","iphone-13.svg","iphone-14-plus.svg","iphone-14-pro-max.svg","iphone-14-pro.svg","iphone-14.svg","iphone-15-plus.svg","iphone-15-pro-max.svg","iphone-15-pro.svg","iphone-15.svg","iphone-16-plus.svg","iphone-16-pro-max.svg","iphone-16-pro.svg","iphone-16.svg","iphone-16e.svg","iphone-17-pro-max.svg","iphone-17-pro.svg","iphone-17.svg","iphone-17e.svg","iphone-18-pro-max.svg","iphone-18-pro.svg"];
+  function iphoneArtPath(model) {
+    var slug = String(model || '').toLowerCase().replace(/^iphone\\s*/, 'iphone-')
+      .replace(/[^a-z0-9]+/g, '-').replace(/-+/g, '-').replace(/-$/, '');
+    var file = slug + '.svg';
+    return IPHONE_ART_FILES.indexOf(file) !== -1 ? '/assets/img/iphones/' + file : '/assets/img/smartphone-illustration.svg';
+  }
+
   function waLink(number, message) {
     return 'https://wa.me/' + number + '?text=' + encodeURIComponent(message);
   }
@@ -308,10 +316,8 @@
     if (allVariants.some(function (v) { return v.condition === 'new'; })) conditions.push('Brand New');
     if (allVariants.some(function (v) { return v.condition === 'uk-used'; })) conditions.push('UK Used');
     var sample = group.products.filter(function (p) { return p.specs; })[0] || group.primary;
-    var image = group.products.reduce(function (found, p) { return found || (p.images && safeImage(p.images[0])); }, null);
-    var art = image
-      ? '<img class="iphone-card-photo" src="' + esc(image) + '" alt="Apple ' + esc(group.model) + '" width="320" height="320" loading="lazy" decoding="async">'
-      : '<span class="iphone-card-art-placeholder"><img src="/assets/img/brand/apple-mark.svg" alt="" width="48" height="48" loading="lazy" decoding="async"></span>';
+    var image = group.products.reduce(function (found, p) { return found || (p.images && safeImage(p.images[0])); }, null) || iphoneArtPath(group.model);
+    var art = '<img class="iphone-card-photo" src="' + esc(image) + '" alt="Apple ' + esc(group.model) + ' product illustration" width="320" height="320" loading="lazy" decoding="async">';
     var guide = highest ? 'Market guide up to ' + formatUGX(highest) : 'Price on request';
     var href = '/item.html?id=' + encodeURIComponent(group.primary.id);
     return '<article class="prod-item iphone-model-card" data-cat="' + phoneFilter(group) + '" data-view="' + esc(group.primary.id) + '">' +
