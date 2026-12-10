@@ -5,6 +5,7 @@ var cfg=window.ASU_CONFIG||{};
 var products=window.ASU_PRODUCTS||[];
 var params=new URLSearchParams(window.location.search);
 var id=params.get('id')||(document.body&&document.body.getAttribute('data-product-id'));
+if(id&&document.body&&document.body.getAttribute('data-product-id')&&location.search&&history&&history.replaceState)history.replaceState(null,'',location.pathname);
 function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function money(v){return typeof v==='number'&&isFinite(v)&&v>0?'UGX '+Math.round(v).toLocaleString('en-US'):'Price on request';}
 function stock(v){return ({in_stock:'In stock',out_of_stock:'Currently out of stock',on_request:'Available on request',unknown:'Please confirm availability'})[v]||'Please confirm availability';}
