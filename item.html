@@ -55,7 +55,7 @@
   var p=products.find(function(x){return x.id===id;});
   function meta(selector,attr,value){
     var el=document.querySelector(selector);
-    if(!el){el=document.createElement('meta');var m=selector.match(/\\[(name|property)="([^"]+)"\\]/);if(m)el.setAttribute(m[1],m[2]);document.head.appendChild(el);}
+    if(!el){el=document.createElement('meta');var m=selector.match(/\[(name|property)="([^"]+)"\]/);if(m)el.setAttribute(m[1],m[2]);document.head.appendChild(el);}
     el.setAttribute(attr,value);
   }
   function canonical(url){
