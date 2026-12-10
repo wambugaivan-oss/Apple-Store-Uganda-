@@ -3031,3 +3031,79 @@ body { background: var(--bg); color: var(--dark); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+
+/* ── More discoverable appearance switcher ── */
+.theme-control-desktop {
+  gap: 9px;
+  padding: 7px 10px;
+  border: 1px solid rgba(100,112,130,.28);
+  border-radius: 7px;
+  background: var(--bg2);
+  color: var(--dark);
+}
+.theme-control-desktop .theme-control-label {
+  font-size: .66rem;
+  font-weight: 700;
+  letter-spacing: .5px;
+}
+.theme-control-desktop select {
+  min-width: 94px;
+  max-width: none;
+  min-height: 38px;
+  border-radius: 4px;
+  border-color: rgba(100,112,130,.38);
+  background: var(--bg);
+  color: var(--dark);
+  font-size: .76rem;
+  font-weight: 700;
+}
+.theme-control-mobile-floating { display: none; }
+@media (max-width: 900px) {
+  #mainNav .theme-control-desktop { display: none; }
+  .theme-control-mobile { display: inline-flex; }
+  .theme-control-mobile-floating {
+    position: fixed;
+    display: inline-flex;
+    left: 14px;
+    bottom: 17px;
+    z-index: 850;
+    gap: 8px;
+    padding: 8px 10px;
+    border: 1px solid rgba(100,112,130,.42);
+    border-radius: 8px;
+    background: var(--bg);
+    color: var(--dark);
+    box-shadow: 0 4px 18px rgba(0,0,0,.18);
+  }
+  .theme-control-mobile-floating .theme-control-label {
+    font-size: .68rem;
+    font-weight: 700;
+  }
+  .theme-control-mobile-floating select {
+    min-width: 98px;
+    max-width: none;
+    min-height: 38px;
+    border-radius: 5px;
+    background: var(--bg2);
+    color: var(--dark);
+    font-size: .76rem;
+    font-weight: 700;
+  }
+}
+@media (max-width: 380px) {
+  .theme-control-mobile-floating { left: 9px; bottom: 12px; padding: 6px 8px; }
+  .theme-control-mobile-floating .theme-control-label { display: none; }
+}
+:root[data-theme="dark"] .theme-control,
+:root[data-theme="dark"] .theme-control-desktop,
+:root[data-theme="dark"] .theme-control-mobile-floating {
+  color: #f2f1ed;
+  border-color: #454b56;
+  background: #202329;
+}
+:root[data-theme="dark"] .theme-control select {
+  color: #f2f1ed;
+  border-color: #454b56;
+  background: #303640;
+}
