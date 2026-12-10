@@ -49,7 +49,7 @@ function render(data){
    var group=data.other.find(function(x){return x.name===model;});
    if(group){kind=model+' repair';var row=group.parts.find(function(x){return x[0].toLowerCase()===part.toLowerCase();});if(row){price=row[1];time=row[2]||'';detail='Replacement or repair of the '+part.toLowerCase()+' for '+model+'. Confirm the exact compatible part after inspection.';info={model:model,part:part,price:price};}}
  }
- if(!info){root.innerHTML='<h1>Repair details unavailable</h1><p>We could not match this repair item to the current price list. Contact us for a quote.</p><a href="/iphone-repair-kampala.html">Back to repair prices</a>';return;}
+ if(!info){var robots=document.querySelector('meta[name="robots"]');if(!robots){robots=document.createElement('meta');robots.name='robots';document.head.appendChild(robots);}robots.content='noindex,follow';root.innerHTML='<h1>Repair details unavailable</h1><p>We could not match this repair item to the current price list. Contact us for a quote.</p><a href="/iphone-repair-kampala.html">Back to repair prices</a>';return;}
  var amount=money(price);
  var message='Hello Apple Store Uganda, I need a repair for '+model+': '+part+'. Listed guide price: '+amount+'. Please confirm the part, fitting/labour fee, final fitted price, availability and warranty.';
  var wa=waLink(message);
