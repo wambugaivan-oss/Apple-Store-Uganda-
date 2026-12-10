@@ -3167,3 +3167,74 @@ body { background: var(--bg); color: var(--dark); }
   .theme-control-mobile-floating,
   .theme-control-floating { display: none !important; }
 }
+
+
+/* Focused global search layer: results sit above the hero and all homepage content. */
+body.site-search-active::before {
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:9998;
+  background:rgba(7,12,22,.62);
+  -webkit-backdrop-filter:blur(5px);
+  backdrop-filter:blur(5px);
+}
+.hero-search-enabled.search-active { isolation:auto; }
+.hero-search.is-active {
+  position:fixed;
+  z-index:10000;
+  top:calc(env(safe-area-inset-top, 0px) + 88px);
+  left:50%;
+  transform:translateX(-50%);
+  width:min( min(92vw, 760px), calc(100vw - 32px));
+  margin:0;
+  background:#fff;
+  border-color:rgba(30,50,85,.2);
+  box-shadow:0 18px 55px rgba(0,0,0,.28);
+}
+.hero-search.is-active input { color:#111827; }
+.hero-search.is-active input::placeholder { color:#687386; }
+.hero-search.is-active > svg { stroke:#526078; }
+.hero-search-results:not([hidden]) {
+  position:absolute;
+  top:calc(100% + 10px);
+  left:0;
+  right:0;
+  z-index:10001;
+  max-height:min(62vh,560px);
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  border:1px solid rgba(128,145,175,.32);
+  border-radius:18px;
+  background:#fff;
+  color:#111827;
+  box-shadow:0 24px 65px rgba(0,0,0,.28);
+  padding:8px;
+}
+.hero-search-results:not([hidden]) .hero-search-result {
+  min-height:58px;
+  padding:13px 15px;
+  border-bottom:1px solid rgba(15,23,42,.07);
+}
+.hero-search-results:not([hidden]) .hero-search-result:last-child { border-bottom:0; }
+.hero-search-results:not([hidden]) .hero-search-result strong { color:#111827; }
+.hero-search-results:not([hidden]) .hero-search-result small { color:#657187; }
+.hero-search-results:not([hidden]) .hero-search-result:hover,
+.hero-search-results:not([hidden]) .hero-search-result:focus-visible {
+  background:#f0f4fa;
+  outline:2px solid rgba(45,105,220,.28);
+  outline-offset:-2px;
+}
+.hero-search-results:not([hidden]) .hero-search-empty { color:#536078; }
+@media(max-width:600px) {
+  .hero-search.is-active {
+    top:calc(env(safe-area-inset-top, 0px) + 72px);
+    width:calc(100vw - 24px);
+    min-height:56px;
+  }
+  .hero-search-results:not([hidden]) {
+    max-height:calc(100dvh - 150px);
+    border-radius:15px;
+  }
+  body.site-search-active { overflow:hidden; }
+}
