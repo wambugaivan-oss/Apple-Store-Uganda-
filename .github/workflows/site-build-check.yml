@@ -1,0 +1,50 @@
+name: Site build check
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check JavaScript syntax
+        run: |
+          find assets/js scripts -type f -name '*.js' -print0 | xargs -0 -n1 node --check
+      - name: Build the static website
+        run: node scripts/build.js
+      - name: Verify generated product pages and sitemap
+        run: |
+          node <<'NODE'
+          const fs = require('fs');
+          const path = require('path');
+          const products = JSON.parse(fs.readFileSync('data/products.json', 'utf8')).products;
+          const groups = new Set(products.filter(p => p.category !== 'iphone').map(p => p.id));
+          const htmlFiles = fs.readdirSync('products').filter(f => f.endsWith('.html'));
+          if (!htmlFiles.length) throw new Error('No static product pages were generated');
+          const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
+          for (const file of htmlFiles) {
+            const html = fs.readFileSync(path.join('products', file), 'utf8');
+            if (!/<title>[^<]+<\/title>/.test(html)) throw new Error(file + ': missing product title');
+            if (!/<link rel="canonical" href="https:\/\/appleuganda\.store\/products\//.test(html)) throw new Error(file + ': missing static canonical');
+            if (!/<h1 class="detail-title">[^<]+<\/h1>/.test(html)) throw new Error(file + ': missing visible product heading');
+            if (!/<script type="application\/ld\+json">/.test(html)) throw new Error(file + ': missing structured data');
+            if (html.includes('Loading product details')) throw new Error(file + ': generic loading content was not replaced');
+            if (!sitemap.includes('/products/' + file)) throw new Error(file + ': not listed in sitemap');
+          }
+          console.log('Verified ' + htmlFiles.length + ' static product pages.');
+          NODE
+      - name: Check patch whitespace
+        run: git diff --check
