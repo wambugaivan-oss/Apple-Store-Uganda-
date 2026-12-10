@@ -63,7 +63,14 @@ var metaDescription=title+'. '+amount+' guide price. '+(detail||'Inspection and 
 setMeta('meta[property="og:title"]','content',title+' | Apple Store Uganda');setMeta('meta[property="og:description"]','content',metaDescription);setMeta('meta[property="og:url"]','content',can.href);setMeta('meta[name="twitter:title"]','content',title+' | Apple Store Uganda');setMeta('meta[name="twitter:description"]','content',metaDescription);
 var serviceSchema={'@context':'https://schema.org','@type':'Service','name':title,'serviceType':part,'description':metaDescription,'url':can.href,'provider':{'@type':'LocalBusiness','name':'Apple Store Uganda','telephone':'+256756922058','address':{'@type':'PostalAddress','streetAddress':'Kisa Maria, William Street','addressLocality':'Kampala','addressCountry':'UG'}},'areaServed':{'@type':'City','name':'Kampala'}};
 if(typeof price==='number'&&price>0&&model!=='iPhone'){serviceSchema.offers={'@type':'Offer','price':price,'priceCurrency':'UGX','url':can.href,'seller':{'@type':'Organization','name':'Apple Store Uganda'}};}
-var ld=document.createElement('script');ld.type='application/ld+json';ld.textContent=JSON.stringify(serviceSchema);document.head.appendChild(ld);
+serviceSchema['@id']=can.href+'#service';serviceSchema.mainEntityOfPage=can.href;
+var repairGraph=[{'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[
+ {'@type':'ListItem','position':1,'name':'Home','item':'https://appleuganda.store/'},
+ {'@type':'ListItem','position':2,'name':'iPhone repair in Kampala','item':'https://appleuganda.store/iphone-repair-kampala.html'},
+ {'@type':'ListItem','position':3,'name':title,'item':can.href}
+]},serviceSchema];
+var ld=document.getElementById('repair-detail-jsonld');if(!ld){ld=document.createElement('script');ld.type='application/ld+json';ld.id='repair-detail-jsonld';}
+ld.textContent=JSON.stringify(repairGraph);document.head.appendChild(ld);
 }
 if(window.ASU_REPAIR_FULL){render(window.ASU_REPAIR_FULL);}else{root.innerHTML='<h1>Repair details unavailable</h1><p>Repair information could not be loaded. Please contact the store for the current part price.</p><a href="tel:+256756922058">Call 0756 922 058</a>';}
 })();
