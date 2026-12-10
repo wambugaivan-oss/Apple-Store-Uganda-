@@ -28,8 +28,7 @@
         }
       ],
       "destination": "/products/iphone-18-pro-max.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -41,8 +40,7 @@
         }
       ],
       "destination": "/products/iphone-18-pro-max.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -54,8 +52,7 @@
         }
       ],
       "destination": "/products/iphone-18-pro-max.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -67,8 +64,7 @@
         }
       ],
       "destination": "/products/iphone-18-pro-max.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -80,8 +76,7 @@
         }
       ],
       "destination": "/products/iphone-18-pro.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -93,8 +88,7 @@
         }
       ],
       "destination": "/products/iphone-18-pro.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -106,8 +100,7 @@
         }
       ],
       "destination": "/products/iphone-18-pro.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -119,8 +112,7 @@
         }
       ],
       "destination": "/products/iphone-duo.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -132,8 +124,7 @@
         }
       ],
       "destination": "/products/iphone-duo.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -145,8 +136,7 @@
         }
       ],
       "destination": "/products/iphone-17-pro-max.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -158,8 +148,7 @@
         }
       ],
       "destination": "/products/iphone-17-pro-max.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -171,8 +160,7 @@
         }
       ],
       "destination": "/products/iphone-17-pro-max.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -184,8 +172,7 @@
         }
       ],
       "destination": "/products/iphone-17-pro.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -197,8 +184,7 @@
         }
       ],
       "destination": "/products/iphone-17-pro.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -210,8 +196,7 @@
         }
       ],
       "destination": "/products/iphone-17-pro.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -223,8 +208,7 @@
         }
       ],
       "destination": "/products/iphone-air.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -236,8 +220,7 @@
         }
       ],
       "destination": "/products/iphone-air.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -249,8 +232,7 @@
         }
       ],
       "destination": "/products/iphone-17.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -262,8 +244,7 @@
         }
       ],
       "destination": "/products/iphone-17.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -275,8 +256,7 @@
         }
       ],
       "destination": "/products/iphone-17e.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -288,8 +268,7 @@
         }
       ],
       "destination": "/products/iphone-16-pro-max.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -301,8 +280,7 @@
         }
       ],
       "destination": "/products/iphone-16-pro-max.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -314,8 +292,7 @@
         }
       ],
       "destination": "/products/iphone-16-pro-max.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -327,8 +304,7 @@
         }
       ],
       "destination": "/products/iphone-16-pro-max.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -340,8 +316,7 @@
         }
       ],
       "destination": "/products/iphone-16-pro.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -353,8 +328,7 @@
         }
       ],
       "destination": "/products/iphone-16-pro.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -366,8 +340,7 @@
         }
       ],
       "destination": "/products/iphone-16-plus.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -379,8 +352,7 @@
         }
       ],
       "destination": "/products/iphone-16-plus.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -392,8 +364,7 @@
         }
       ],
       "destination": "/products/iphone-16-plus.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -405,8 +376,7 @@
         }
       ],
       "destination": "/products/iphone-16.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -418,8 +388,7 @@
         }
       ],
       "destination": "/products/iphone-16.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -431,8 +400,7 @@
         }
       ],
       "destination": "/products/iphone-16e.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -444,8 +412,7 @@
         }
       ],
       "destination": "/products/iphone-16.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -457,8 +424,7 @@
         }
       ],
       "destination": "/products/iphone-15-pro-max.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -470,8 +436,7 @@
         }
       ],
       "destination": "/products/iphone-15-pro-max.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -483,8 +448,7 @@
         }
       ],
       "destination": "/products/iphone-15-pro-max.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -496,8 +460,7 @@
         }
       ],
       "destination": "/products/iphone-15-pro-max.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -509,8 +472,7 @@
         }
       ],
       "destination": "/products/iphone-15-pro.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -522,8 +484,7 @@
         }
       ],
       "destination": "/products/iphone-15-pro.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -535,8 +496,7 @@
         }
       ],
       "destination": "/products/iphone-15-plus.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -548,8 +508,7 @@
         }
       ],
       "destination": "/products/iphone-15-plus.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -561,8 +520,7 @@
         }
       ],
       "destination": "/products/iphone-15-plus.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -574,8 +532,7 @@
         }
       ],
       "destination": "/products/iphone-15.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -587,8 +544,7 @@
         }
       ],
       "destination": "/products/iphone-15.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -600,8 +556,7 @@
         }
       ],
       "destination": "/products/iphone-15.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -613,8 +568,7 @@
         }
       ],
       "destination": "/products/iphone-14-pro-max.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -626,8 +580,7 @@
         }
       ],
       "destination": "/products/iphone-14-pro.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -639,8 +592,7 @@
         }
       ],
       "destination": "/products/iphone-14.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -652,8 +604,7 @@
         }
       ],
       "destination": "/products/iphone-14-plus.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -665,8 +616,7 @@
         }
       ],
       "destination": "/products/iphone-13-pro-max.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -678,8 +628,7 @@
         }
       ],
       "destination": "/products/iphone-13-pro.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -691,8 +640,7 @@
         }
       ],
       "destination": "/products/iphone-13.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -704,8 +652,7 @@
         }
       ],
       "destination": "/products/iphone-13-mini.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -717,8 +664,7 @@
         }
       ],
       "destination": "/products/iphone-12-pro-max.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -730,8 +676,7 @@
         }
       ],
       "destination": "/products/iphone-12-pro.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -743,8 +688,7 @@
         }
       ],
       "destination": "/products/iphone-12.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -756,8 +700,7 @@
         }
       ],
       "destination": "/products/iphone-12-mini.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -769,8 +712,7 @@
         }
       ],
       "destination": "/products/iphone-11-pro-max.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -782,8 +724,7 @@
         }
       ],
       "destination": "/products/iphone-11-pro.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -795,8 +736,7 @@
         }
       ],
       "destination": "/products/iphone-11.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -808,8 +748,7 @@
         }
       ],
       "destination": "/products/iphone-xs-max.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -821,8 +760,7 @@
         }
       ],
       "destination": "/products/iphone-xs.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -834,8 +772,7 @@
         }
       ],
       "destination": "/products/iphone-xr.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -847,8 +784,7 @@
         }
       ],
       "destination": "/products/iphone-x.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -860,8 +796,7 @@
         }
       ],
       "destination": "/products/iphone-8-plus.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -873,8 +808,7 @@
         }
       ],
       "destination": "/products/iphone-8.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -886,8 +820,7 @@
         }
       ],
       "destination": "/products/iphone-7-plus.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -899,8 +832,7 @@
         }
       ],
       "destination": "/products/iphone-7.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -911,8 +843,7 @@
           "value": "ip6s"
         }
       ],
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -924,8 +855,7 @@
         }
       ],
       "destination": "/products/iphone-se-3rd-gen.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -937,8 +867,7 @@
         }
       ],
       "destination": "/products/iphone-se-2nd-gen.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -950,8 +879,7 @@
         }
       ],
       "destination": "/products/macbook-pro-14-m6.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -963,8 +891,7 @@
         }
       ],
       "destination": "/products/macbook-pro-14-oled-m5-pro-m5-max.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -976,8 +903,7 @@
         }
       ],
       "destination": "/products/macbook-pro-16-oled-m5-pro-m5-max.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -989,8 +915,7 @@
         }
       ],
       "destination": "/products/macbook-pro-m5-max-2tb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1002,8 +927,7 @@
         }
       ],
       "destination": "/products/macbook-pro-16-m5-pro-2tb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1015,8 +939,7 @@
         }
       ],
       "destination": "/products/macbook-pro-14-m5-pro-1tb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1028,8 +951,7 @@
         }
       ],
       "destination": "/products/macbook-pro-14-m5-1tb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1041,8 +963,7 @@
         }
       ],
       "destination": "/products/macbook-pro-14-m5-512gb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1054,8 +975,7 @@
         }
       ],
       "destination": "/products/macbook-pro-14-m4-pro-512gb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1067,8 +987,7 @@
         }
       ],
       "destination": "/products/macbook-air-15-m5.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1080,8 +999,7 @@
         }
       ],
       "destination": "/products/macbook-air-13-m5-1tb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1093,8 +1011,7 @@
         }
       ],
       "destination": "/products/macbook-air-13-m5-512gb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1106,8 +1023,7 @@
         }
       ],
       "destination": "/products/macbook-neo-512gb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1119,8 +1035,7 @@
         }
       ],
       "destination": "/products/macbook-neo-256gb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1132,8 +1047,7 @@
         }
       ],
       "destination": "/products/macbook-pro-16-m4-max-1tb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1145,8 +1059,7 @@
         }
       ],
       "destination": "/products/macbook-pro-16-m4-pro-512gb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1158,8 +1071,7 @@
         }
       ],
       "destination": "/products/macbook-pro-14-m4-512gb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1171,8 +1083,7 @@
         }
       ],
       "destination": "/products/macbook-pro-14-m3-pro-512gb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1184,8 +1095,7 @@
         }
       ],
       "destination": "/products/macbook-air-15-m3-256gb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1197,8 +1107,7 @@
         }
       ],
       "destination": "/products/macbook-air-13-m3-256gb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1210,8 +1119,7 @@
         }
       ],
       "destination": "/products/macbook-air-13-m2-256gb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1223,8 +1131,7 @@
         }
       ],
       "destination": "/products/macbook-air-13-m1-256gb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1236,8 +1143,7 @@
         }
       ],
       "destination": "/products/imac-24-m6.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1249,8 +1155,7 @@
         }
       ],
       "destination": "/products/mac-mini-m6.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1262,8 +1167,7 @@
         }
       ],
       "destination": "/products/mac-mini-m5-pro.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1275,8 +1179,7 @@
         }
       ],
       "destination": "/products/mac-studio-m5-max-m5-ultra.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1288,8 +1191,7 @@
         }
       ],
       "destination": "/products/imac-24-m4-256gb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1301,8 +1203,7 @@
         }
       ],
       "destination": "/products/mac-mini-m4-256gb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1314,8 +1215,7 @@
         }
       ],
       "destination": "/products/mac-mini-m4-pro-512gb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1327,8 +1227,7 @@
         }
       ],
       "destination": "/products/ipad-pro-13-m5-512gb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1340,8 +1239,7 @@
         }
       ],
       "destination": "/products/ipad-pro-13-m5-wi-fi-cellular-256gb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1353,8 +1251,7 @@
         }
       ],
       "destination": "/products/ipad-pro-11-m5-wi-fi-cellular-256gb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1366,8 +1263,7 @@
         }
       ],
       "destination": "/products/ipad-pro-11-m5-wi-fi-256gb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1379,8 +1275,7 @@
         }
       ],
       "destination": "/products/ipad-pro-13-m4.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1392,8 +1287,7 @@
         }
       ],
       "destination": "/products/ipad-pro-11-m4.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1405,8 +1299,7 @@
         }
       ],
       "destination": "/products/ipad-air-13-m4.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1418,8 +1311,7 @@
         }
       ],
       "destination": "/products/ipad-air-11-m4-128gb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1431,8 +1323,7 @@
         }
       ],
       "destination": "/products/ipad-air-13-m3.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1444,8 +1335,7 @@
         }
       ],
       "destination": "/products/ipad-air-11-m3.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1457,8 +1347,7 @@
         }
       ],
       "destination": "/products/ipad-mini-a20-pro.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1470,8 +1359,7 @@
         }
       ],
       "destination": "/products/ipad-mini-a17-pro.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1483,8 +1371,7 @@
         }
       ],
       "destination": "/products/ipad-11th-gen-a16-128gb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1496,8 +1383,7 @@
         }
       ],
       "destination": "/products/ipad-11th-gen-a16-256gb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1509,8 +1395,7 @@
         }
       ],
       "destination": "/products/ipad-10th-gen.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1522,8 +1407,7 @@
         }
       ],
       "destination": "/products/ipad-9th-gen-64gb.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1535,8 +1419,7 @@
         }
       ],
       "destination": "/products/ipad-mini-6th-gen.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1548,8 +1431,7 @@
         }
       ],
       "destination": "/products/ipad-air-5th-gen-m1.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1561,8 +1443,7 @@
         }
       ],
       "destination": "/products/airpods-pro-3.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1574,8 +1455,7 @@
         }
       ],
       "destination": "/products/airpods-5.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1587,8 +1467,7 @@
         }
       ],
       "destination": "/products/airpods-5-with-wireless-charging-case.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1600,8 +1479,7 @@
         }
       ],
       "destination": "/products/airpods-pro-2-usb-c.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1613,8 +1491,7 @@
         }
       ],
       "destination": "/products/airpods-4-anc.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1626,8 +1503,7 @@
         }
       ],
       "destination": "/products/airpods-4.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1639,8 +1515,7 @@
         }
       ],
       "destination": "/products/airpods-max-2024.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1652,8 +1527,7 @@
         }
       ],
       "destination": "/products/airpods-3rd-gen.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1665,8 +1539,7 @@
         }
       ],
       "destination": "/products/apple-watch-series-12-42mm.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1678,8 +1551,7 @@
         }
       ],
       "destination": "/products/apple-watch-ultra-4.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1691,8 +1563,7 @@
         }
       ],
       "destination": "/products/apple-watch-ultra-3.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1704,8 +1575,7 @@
         }
       ],
       "destination": "/products/apple-watch-ultra-2.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1717,8 +1587,7 @@
         }
       ],
       "destination": "/products/apple-watch-series-11-42mm.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1730,8 +1599,7 @@
         }
       ],
       "destination": "/products/apple-watch-series-10.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1743,8 +1611,7 @@
         }
       ],
       "destination": "/products/apple-watch-se-3-44mm.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1756,8 +1623,7 @@
         }
       ],
       "destination": "/products/apple-watch-se-2.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1769,8 +1635,7 @@
         }
       ],
       "destination": "/products/apple-watch-series-9.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1782,8 +1647,7 @@
         }
       ],
       "destination": "/products/apple-earpods-usb-c.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1795,8 +1659,7 @@
         }
       ],
       "destination": "/products/apple-earpods-lightning.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1808,8 +1671,7 @@
         }
       ],
       "destination": "/products/apple-magic-mouse-usb-c.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1821,8 +1683,7 @@
         }
       ],
       "destination": "/products/apple-magsafe-charger-1m.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1834,8 +1695,7 @@
         }
       ],
       "destination": "/products/apple-magsafe-duo-charger.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1847,8 +1707,7 @@
         }
       ],
       "destination": "/products/apple-30w-usb-c-power-adapter.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1860,8 +1719,7 @@
         }
       ],
       "destination": "/products/apple-70w-usb-c-power-adapter.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1873,8 +1731,7 @@
         }
       ],
       "destination": "/products/apple-140w-usb-c-power-adapter.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1886,8 +1743,7 @@
         }
       ],
       "destination": "/products/apple-usb-c-cable-2m.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1899,8 +1755,7 @@
         }
       ],
       "destination": "/products/apple-lightning-to-usb-c-cable.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1912,8 +1767,7 @@
         }
       ],
       "destination": "/products/apple-clear-case-iphone-16-pro-max.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1925,8 +1779,7 @@
         }
       ],
       "destination": "/products/apple-silicone-case-iphone-16-pro-max.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1938,8 +1791,7 @@
         }
       ],
       "destination": "/products/apple-magsafe-leather-wallet.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1951,8 +1803,7 @@
         }
       ],
       "destination": "/products/iphone-tempered-glass-screen-guard.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1964,8 +1815,7 @@
         }
       ],
       "destination": "/products/apple-pencil-pro.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1977,8 +1827,7 @@
         }
       ],
       "destination": "/products/apple-pencil-usb-c.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -1990,8 +1839,7 @@
         }
       ],
       "destination": "/products/magic-keyboard-for-ipad-pro-13.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/item.html",
@@ -2003,8 +1851,7 @@
         }
       ],
       "destination": "/products/apple-smart-folio-ipad-pro-13.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2021,8 +1868,7 @@
         }
       ],
       "destination": "/repair-details/iphone-17-pro-max-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2039,8 +1885,7 @@
         }
       ],
       "destination": "/repair-details/iphone-17-pro-max-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2057,8 +1902,7 @@
         }
       ],
       "destination": "/repair-details/iphone-17-pro-max-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2075,8 +1919,7 @@
         }
       ],
       "destination": "/repair-details/iphone-17-pro-max-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2093,8 +1936,7 @@
         }
       ],
       "destination": "/repair-details/iphone-17-pro-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2111,8 +1953,7 @@
         }
       ],
       "destination": "/repair-details/iphone-17-pro-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2129,8 +1970,7 @@
         }
       ],
       "destination": "/repair-details/iphone-17-pro-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2147,8 +1987,7 @@
         }
       ],
       "destination": "/repair-details/iphone-17-pro-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2165,8 +2004,7 @@
         }
       ],
       "destination": "/repair-details/iphone-17-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2183,8 +2021,7 @@
         }
       ],
       "destination": "/repair-details/iphone-17-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2201,8 +2038,7 @@
         }
       ],
       "destination": "/repair-details/iphone-17-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2219,8 +2055,7 @@
         }
       ],
       "destination": "/repair-details/iphone-17-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2237,8 +2072,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-pro-max-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2255,8 +2089,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-pro-max-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2273,8 +2106,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-pro-max-charging-port-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2291,8 +2123,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-pro-max-back-glass-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2309,8 +2140,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-pro-max-rear-camera-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2327,8 +2157,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-pro-max-front-camera-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2345,8 +2174,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-pro-max-earpiece-speaker-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2363,8 +2191,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-pro-max-loudspeaker-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2381,8 +2208,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-pro-max-face-id-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2399,8 +2225,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-pro-max-power-button-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2417,8 +2242,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-pro-max-volume-button-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2435,8 +2259,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-pro-max-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2453,8 +2276,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-pro-max-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2471,8 +2293,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-pro-max-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2489,8 +2310,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-pro-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2507,8 +2327,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-pro-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2525,8 +2344,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-pro-back-glass-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2543,8 +2361,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-pro-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2561,8 +2378,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-pro-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2579,8 +2395,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-pro-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2597,8 +2412,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-plus-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2615,8 +2429,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-plus-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2633,8 +2446,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-plus-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2651,8 +2463,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-plus-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2669,8 +2480,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-plus-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2687,8 +2497,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2705,8 +2514,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2723,8 +2531,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2741,8 +2548,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2759,8 +2565,7 @@
         }
       ],
       "destination": "/repair-details/iphone-16-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2777,8 +2582,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-pro-max-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2795,8 +2599,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-pro-max-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2813,8 +2616,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-pro-max-charging-port-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2831,8 +2633,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-pro-max-back-glass-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2849,8 +2650,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-pro-max-rear-camera-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2867,8 +2667,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-pro-max-front-camera-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2885,8 +2684,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-pro-max-earpiece-speaker-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2903,8 +2701,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-pro-max-loudspeaker-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2921,8 +2718,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-pro-max-face-id-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2939,8 +2735,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-pro-max-power-button-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2957,8 +2752,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-pro-max-volume-button-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2975,8 +2769,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-pro-max-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -2993,8 +2786,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-pro-max-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3011,8 +2803,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-pro-max-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3029,8 +2820,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-pro-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3047,8 +2837,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-pro-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3065,8 +2854,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-pro-back-glass-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3083,8 +2871,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-pro-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3101,8 +2888,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-pro-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3119,8 +2905,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-pro-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3137,8 +2922,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-plus-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3155,8 +2939,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-plus-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3173,8 +2956,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-plus-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3191,8 +2973,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-plus-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3209,8 +2990,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-plus-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3227,8 +3007,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3245,8 +3024,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3263,8 +3041,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3281,8 +3058,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3299,8 +3075,7 @@
         }
       ],
       "destination": "/repair-details/iphone-15-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3317,8 +3092,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-pro-max-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3335,8 +3109,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-pro-max-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3353,8 +3126,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-pro-max-charging-port-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3371,8 +3143,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-pro-max-back-glass-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3389,8 +3160,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-pro-max-rear-camera-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3407,8 +3177,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-pro-max-front-camera-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3425,8 +3194,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-pro-max-earpiece-speaker-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3443,8 +3211,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-pro-max-loudspeaker-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3461,8 +3228,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-pro-max-face-id-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3479,8 +3245,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-pro-max-power-button-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3497,8 +3262,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-pro-max-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3515,8 +3279,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-pro-max-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3533,8 +3296,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-pro-max-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3551,8 +3313,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-pro-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3569,8 +3330,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-pro-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3587,8 +3347,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-pro-back-glass-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3605,8 +3364,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-pro-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3623,8 +3381,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-pro-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3641,8 +3398,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-pro-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3659,8 +3415,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-plus-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3677,8 +3432,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-plus-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3695,8 +3449,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-plus-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3713,8 +3466,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-plus-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3731,8 +3483,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-plus-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3749,8 +3500,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3767,8 +3517,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3785,8 +3534,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3803,8 +3551,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3821,8 +3568,7 @@
         }
       ],
       "destination": "/repair-details/iphone-14-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3839,8 +3585,7 @@
         }
       ],
       "destination": "/repair-details/iphone-se-2022-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3857,8 +3602,7 @@
         }
       ],
       "destination": "/repair-details/iphone-se-2022-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3875,8 +3619,7 @@
         }
       ],
       "destination": "/repair-details/iphone-se-2022-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3893,8 +3636,7 @@
         }
       ],
       "destination": "/repair-details/iphone-se-2022-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3911,8 +3653,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-pro-max-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3929,8 +3670,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-pro-max-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3947,8 +3687,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-pro-max-charging-port-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3965,8 +3704,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-pro-max-back-glass-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -3983,8 +3721,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-pro-max-rear-camera-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4001,8 +3738,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-pro-max-front-camera-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4019,8 +3755,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-pro-max-earpiece-speaker-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4037,8 +3772,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-pro-max-loudspeaker-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4055,8 +3789,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-pro-max-face-id-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4073,8 +3806,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-pro-max-power-button-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4091,8 +3823,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-pro-max-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4109,8 +3840,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-pro-max-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4127,8 +3857,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-pro-max-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4145,8 +3874,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-pro-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4163,8 +3891,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-pro-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4181,8 +3908,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-pro-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4199,8 +3925,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-pro-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4217,8 +3942,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-pro-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4235,8 +3959,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4253,8 +3976,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4271,8 +3993,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-back-glass-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4289,8 +4010,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4307,8 +4027,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4325,8 +4044,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4343,8 +4061,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-mini-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4361,8 +4078,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-mini-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4379,8 +4095,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-mini-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4397,8 +4112,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-mini-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4415,8 +4129,7 @@
         }
       ],
       "destination": "/repair-details/iphone-13-mini-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4433,8 +4146,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-pro-max-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4451,8 +4163,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-pro-max-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4469,8 +4180,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-pro-max-charging-port-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4487,8 +4197,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-pro-max-back-glass-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4505,8 +4214,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-pro-max-rear-camera-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4523,8 +4231,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-pro-max-front-camera-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4541,8 +4248,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-pro-max-earpiece-speaker-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4559,8 +4265,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-pro-max-loudspeaker-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4577,8 +4282,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-pro-max-face-id-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4595,8 +4299,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-pro-max-power-button-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4613,8 +4316,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-pro-max-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4631,8 +4333,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-pro-max-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4649,8 +4350,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-pro-max-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4667,8 +4367,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-pro-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4685,8 +4384,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-pro-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4703,8 +4401,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-pro-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4721,8 +4418,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-pro-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4739,8 +4435,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-pro-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4757,8 +4452,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4775,8 +4469,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4793,8 +4486,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-back-glass-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4811,8 +4503,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4829,8 +4520,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4847,8 +4537,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4865,8 +4554,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-mini-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4883,8 +4571,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-mini-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4901,8 +4588,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-mini-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4919,8 +4605,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-mini-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4937,8 +4622,7 @@
         }
       ],
       "destination": "/repair-details/iphone-12-mini-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4955,8 +4639,7 @@
         }
       ],
       "destination": "/repair-details/iphone-se-2020-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4973,8 +4656,7 @@
         }
       ],
       "destination": "/repair-details/iphone-se-2020-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -4991,8 +4673,7 @@
         }
       ],
       "destination": "/repair-details/iphone-se-2020-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5009,8 +4690,7 @@
         }
       ],
       "destination": "/repair-details/iphone-se-2020-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5027,8 +4707,7 @@
         }
       ],
       "destination": "/repair-details/iphone-11-pro-max-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5045,8 +4724,7 @@
         }
       ],
       "destination": "/repair-details/iphone-11-pro-max-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5063,8 +4741,7 @@
         }
       ],
       "destination": "/repair-details/iphone-11-pro-max-charging-port-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5081,8 +4758,7 @@
         }
       ],
       "destination": "/repair-details/iphone-11-pro-max-back-glass-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5099,8 +4775,7 @@
         }
       ],
       "destination": "/repair-details/iphone-11-pro-max-rear-camera-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5117,8 +4792,7 @@
         }
       ],
       "destination": "/repair-details/iphone-11-pro-max-front-camera-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5135,8 +4809,7 @@
         }
       ],
       "destination": "/repair-details/iphone-11-pro-max-earpiece-speaker-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5153,8 +4826,7 @@
         }
       ],
       "destination": "/repair-details/iphone-11-pro-max-loudspeaker-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5171,8 +4843,7 @@
         }
       ],
       "destination": "/repair-details/iphone-11-pro-max-face-id-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5189,8 +4860,7 @@
         }
       ],
       "destination": "/repair-details/iphone-11-pro-max-power-button-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5207,8 +4877,7 @@
         }
       ],
       "destination": "/repair-details/iphone-11-pro-max-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5225,8 +4894,7 @@
         }
       ],
       "destination": "/repair-details/iphone-11-pro-max-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5243,8 +4911,7 @@
         }
       ],
       "destination": "/repair-details/iphone-11-pro-max-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5261,8 +4928,7 @@
         }
       ],
       "destination": "/repair-details/iphone-11-pro-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5279,8 +4945,7 @@
         }
       ],
       "destination": "/repair-details/iphone-11-pro-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5297,8 +4962,7 @@
         }
       ],
       "destination": "/repair-details/iphone-11-pro-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5315,8 +4979,7 @@
         }
       ],
       "destination": "/repair-details/iphone-11-pro-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5333,8 +4996,7 @@
         }
       ],
       "destination": "/repair-details/iphone-11-pro-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5351,8 +5013,7 @@
         }
       ],
       "destination": "/repair-details/iphone-11-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5369,8 +5030,7 @@
         }
       ],
       "destination": "/repair-details/iphone-11-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5387,8 +5047,7 @@
         }
       ],
       "destination": "/repair-details/iphone-11-back-glass-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5405,8 +5064,7 @@
         }
       ],
       "destination": "/repair-details/iphone-11-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5423,8 +5081,7 @@
         }
       ],
       "destination": "/repair-details/iphone-11-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5441,8 +5098,7 @@
         }
       ],
       "destination": "/repair-details/iphone-11-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5459,8 +5115,7 @@
         }
       ],
       "destination": "/repair-details/iphone-xs-max-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5477,8 +5132,7 @@
         }
       ],
       "destination": "/repair-details/iphone-xs-max-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5495,8 +5149,7 @@
         }
       ],
       "destination": "/repair-details/iphone-xs-max-charging-port-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5513,8 +5166,7 @@
         }
       ],
       "destination": "/repair-details/iphone-xs-max-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5531,8 +5183,7 @@
         }
       ],
       "destination": "/repair-details/iphone-xs-max-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5549,8 +5200,7 @@
         }
       ],
       "destination": "/repair-details/iphone-xs-max-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5567,8 +5217,7 @@
         }
       ],
       "destination": "/repair-details/iphone-xs-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5585,8 +5234,7 @@
         }
       ],
       "destination": "/repair-details/iphone-xs-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5603,8 +5251,7 @@
         }
       ],
       "destination": "/repair-details/iphone-xs-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5621,8 +5268,7 @@
         }
       ],
       "destination": "/repair-details/iphone-xs-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5639,8 +5285,7 @@
         }
       ],
       "destination": "/repair-details/iphone-xs-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5657,8 +5302,7 @@
         }
       ],
       "destination": "/repair-details/iphone-xr-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5675,8 +5319,7 @@
         }
       ],
       "destination": "/repair-details/iphone-xr-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5693,8 +5336,7 @@
         }
       ],
       "destination": "/repair-details/iphone-xr-charging-port-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5711,8 +5353,7 @@
         }
       ],
       "destination": "/repair-details/iphone-xr-back-glass-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5729,8 +5370,7 @@
         }
       ],
       "destination": "/repair-details/iphone-xr-rear-camera-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5747,8 +5387,7 @@
         }
       ],
       "destination": "/repair-details/iphone-xr-front-camera-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5765,8 +5404,7 @@
         }
       ],
       "destination": "/repair-details/iphone-xr-loudspeaker-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5783,8 +5421,7 @@
         }
       ],
       "destination": "/repair-details/iphone-xr-power-button-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5801,8 +5438,7 @@
         }
       ],
       "destination": "/repair-details/iphone-xr-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5819,8 +5455,7 @@
         }
       ],
       "destination": "/repair-details/iphone-xr-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5837,8 +5472,7 @@
         }
       ],
       "destination": "/repair-details/iphone-xr-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5855,8 +5489,7 @@
         }
       ],
       "destination": "/repair-details/iphone-x-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5873,8 +5506,7 @@
         }
       ],
       "destination": "/repair-details/iphone-x-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5891,8 +5523,7 @@
         }
       ],
       "destination": "/repair-details/iphone-x-back-glass-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5909,8 +5540,7 @@
         }
       ],
       "destination": "/repair-details/iphone-x-earpiece-speaker-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5927,8 +5557,7 @@
         }
       ],
       "destination": "/repair-details/iphone-x-face-id-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5945,8 +5574,7 @@
         }
       ],
       "destination": "/repair-details/iphone-x-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5963,8 +5591,7 @@
         }
       ],
       "destination": "/repair-details/iphone-x-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5981,8 +5608,7 @@
         }
       ],
       "destination": "/repair-details/iphone-x-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -5999,8 +5625,7 @@
         }
       ],
       "destination": "/repair-details/iphone-8-plus-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6017,8 +5642,7 @@
         }
       ],
       "destination": "/repair-details/iphone-8-plus-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6035,8 +5659,7 @@
         }
       ],
       "destination": "/repair-details/iphone-8-plus-charging-port-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6053,8 +5676,7 @@
         }
       ],
       "destination": "/repair-details/iphone-8-plus-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6071,8 +5693,7 @@
         }
       ],
       "destination": "/repair-details/iphone-8-plus-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6089,8 +5710,7 @@
         }
       ],
       "destination": "/repair-details/iphone-8-plus-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6107,8 +5727,7 @@
         }
       ],
       "destination": "/repair-details/iphone-8-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6125,8 +5744,7 @@
         }
       ],
       "destination": "/repair-details/iphone-8-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6143,8 +5761,7 @@
         }
       ],
       "destination": "/repair-details/iphone-8-loudspeaker-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6161,8 +5778,7 @@
         }
       ],
       "destination": "/repair-details/iphone-8-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6179,8 +5795,7 @@
         }
       ],
       "destination": "/repair-details/iphone-8-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6197,8 +5812,7 @@
         }
       ],
       "destination": "/repair-details/iphone-8-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6215,8 +5829,7 @@
         }
       ],
       "destination": "/repair-details/iphone-7-plus-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6233,8 +5846,7 @@
         }
       ],
       "destination": "/repair-details/iphone-7-plus-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6251,8 +5863,7 @@
         }
       ],
       "destination": "/repair-details/iphone-7-plus-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6269,8 +5880,7 @@
         }
       ],
       "destination": "/repair-details/iphone-7-plus-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6287,8 +5897,7 @@
         }
       ],
       "destination": "/repair-details/iphone-7-plus-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6305,8 +5914,7 @@
         }
       ],
       "destination": "/repair-details/iphone-7-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6323,8 +5931,7 @@
         }
       ],
       "destination": "/repair-details/iphone-7-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6341,8 +5948,7 @@
         }
       ],
       "destination": "/repair-details/iphone-7-charging-port-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6359,8 +5965,7 @@
         }
       ],
       "destination": "/repair-details/iphone-7-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6377,8 +5982,7 @@
         }
       ],
       "destination": "/repair-details/iphone-7-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6395,8 +5999,7 @@
         }
       ],
       "destination": "/repair-details/iphone-7-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6413,8 +6016,7 @@
         }
       ],
       "destination": "/repair-details/iphone-6s-plus-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6431,8 +6033,7 @@
         }
       ],
       "destination": "/repair-details/iphone-6s-plus-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6449,8 +6050,7 @@
         }
       ],
       "destination": "/repair-details/iphone-6s-plus-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6467,8 +6067,7 @@
         }
       ],
       "destination": "/repair-details/iphone-6s-plus-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6485,8 +6084,7 @@
         }
       ],
       "destination": "/repair-details/iphone-6s-plus-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6503,8 +6101,7 @@
         }
       ],
       "destination": "/repair-details/iphone-6s-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6521,8 +6118,7 @@
         }
       ],
       "destination": "/repair-details/iphone-6s-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6539,8 +6135,7 @@
         }
       ],
       "destination": "/repair-details/iphone-6s-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6557,8 +6152,7 @@
         }
       ],
       "destination": "/repair-details/iphone-6s-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6575,8 +6169,7 @@
         }
       ],
       "destination": "/repair-details/iphone-6s-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6593,8 +6186,7 @@
         }
       ],
       "destination": "/repair-details/iphone-6-plus-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6611,8 +6203,7 @@
         }
       ],
       "destination": "/repair-details/iphone-6-plus-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6629,8 +6220,7 @@
         }
       ],
       "destination": "/repair-details/iphone-6-plus-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6647,8 +6237,7 @@
         }
       ],
       "destination": "/repair-details/iphone-6-plus-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6665,8 +6254,7 @@
         }
       ],
       "destination": "/repair-details/iphone-6-plus-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6683,8 +6271,7 @@
         }
       ],
       "destination": "/repair-details/iphone-6-screen-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6701,8 +6288,7 @@
         }
       ],
       "destination": "/repair-details/iphone-6-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6719,8 +6305,7 @@
         }
       ],
       "destination": "/repair-details/iphone-6-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6737,8 +6322,7 @@
         }
       ],
       "destination": "/repair-details/iphone-6-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6755,8 +6339,7 @@
         }
       ],
       "destination": "/repair-details/iphone-6-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6773,8 +6356,7 @@
         }
       ],
       "destination": "/repair-details/iphone-5s-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6791,8 +6373,7 @@
         }
       ],
       "destination": "/repair-details/iphone-5s-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6809,8 +6390,7 @@
         }
       ],
       "destination": "/repair-details/iphone-5s-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6827,8 +6407,7 @@
         }
       ],
       "destination": "/repair-details/iphone-5s-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6845,8 +6424,7 @@
         }
       ],
       "destination": "/repair-details/iphone-5-battery-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6863,8 +6441,7 @@
         }
       ],
       "destination": "/repair-details/iphone-5-sim-card-tray.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6881,8 +6458,7 @@
         }
       ],
       "destination": "/repair-details/iphone-5-vibration-motor-replacement.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6899,8 +6475,7 @@
         }
       ],
       "destination": "/repair-details/iphone-5-logic-board-motherboard-repair.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6917,8 +6492,7 @@
         }
       ],
       "destination": "/repair-details/macbook-air-m-series-screen-full-assembly.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6935,8 +6509,7 @@
         }
       ],
       "destination": "/repair-details/macbook-air-m-series-battery.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6953,8 +6526,7 @@
         }
       ],
       "destination": "/repair-details/macbook-air-m-series-charger-usb-c-magsafe.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6971,8 +6543,7 @@
         }
       ],
       "destination": "/repair-details/macbook-air-m-series-charging-port-board-usb-c-magsafe.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -6989,8 +6560,7 @@
         }
       ],
       "destination": "/repair-details/macbook-air-m-series-top-case-keyboard-battery-housing.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7007,8 +6577,7 @@
         }
       ],
       "destination": "/repair-details/macbook-air-m-series-trackpad.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7025,8 +6594,7 @@
         }
       ],
       "destination": "/repair-details/macbook-air-m-series-motherboard-logic-board.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7043,8 +6611,7 @@
         }
       ],
       "destination": "/repair-details/macbook-pro-13-screen-full-assembly.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7061,8 +6628,7 @@
         }
       ],
       "destination": "/repair-details/macbook-pro-13-battery.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7079,8 +6645,7 @@
         }
       ],
       "destination": "/repair-details/macbook-pro-13-charger-usb-c-magsafe.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7097,8 +6662,7 @@
         }
       ],
       "destination": "/repair-details/macbook-pro-13-charging-port-board-usb-c-magsafe.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7115,8 +6679,7 @@
         }
       ],
       "destination": "/repair-details/macbook-pro-13-top-case-keyboard-battery-housing.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7133,8 +6696,7 @@
         }
       ],
       "destination": "/repair-details/macbook-pro-13-trackpad.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7151,8 +6713,7 @@
         }
       ],
       "destination": "/repair-details/macbook-pro-13-motherboard-logic-board.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7169,8 +6730,7 @@
         }
       ],
       "destination": "/repair-details/macbook-pro-14-16-screen-full-assembly.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7187,8 +6747,7 @@
         }
       ],
       "destination": "/repair-details/macbook-pro-14-16-battery.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7205,8 +6764,7 @@
         }
       ],
       "destination": "/repair-details/macbook-pro-14-16-charger-usb-c-magsafe.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7223,8 +6781,7 @@
         }
       ],
       "destination": "/repair-details/macbook-pro-14-16-charging-port-board-usb-c-magsafe.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7241,8 +6798,7 @@
         }
       ],
       "destination": "/repair-details/macbook-pro-14-16-top-case-keyboard-battery-housing.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7259,8 +6815,7 @@
         }
       ],
       "destination": "/repair-details/macbook-pro-14-16-trackpad.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7277,8 +6832,7 @@
         }
       ],
       "destination": "/repair-details/macbook-pro-14-16-motherboard-logic-board.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7295,8 +6849,7 @@
         }
       ],
       "destination": "/repair-details/ipad-9th-10th-gen-screen-digitizer.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7313,8 +6866,7 @@
         }
       ],
       "destination": "/repair-details/ipad-9th-10th-gen-battery.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7331,8 +6883,7 @@
         }
       ],
       "destination": "/repair-details/ipad-9th-10th-gen-charging-port.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7349,8 +6900,7 @@
         }
       ],
       "destination": "/repair-details/ipad-9th-10th-gen-speaker.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7367,8 +6917,7 @@
         }
       ],
       "destination": "/repair-details/ipad-9th-10th-gen-back-cover.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7385,8 +6934,7 @@
         }
       ],
       "destination": "/repair-details/ipad-9th-10th-gen-motherboard.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7403,8 +6951,7 @@
         }
       ],
       "destination": "/repair-details/ipad-air-screen-digitizer.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7421,8 +6968,7 @@
         }
       ],
       "destination": "/repair-details/ipad-air-battery.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7439,8 +6985,7 @@
         }
       ],
       "destination": "/repair-details/ipad-air-charging-port.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7457,8 +7002,7 @@
         }
       ],
       "destination": "/repair-details/ipad-air-speaker.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7475,8 +7019,7 @@
         }
       ],
       "destination": "/repair-details/ipad-air-back-cover.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7493,8 +7036,7 @@
         }
       ],
       "destination": "/repair-details/ipad-air-motherboard.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7511,8 +7053,7 @@
         }
       ],
       "destination": "/repair-details/ipad-pro-screen-digitizer.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7529,8 +7070,7 @@
         }
       ],
       "destination": "/repair-details/ipad-pro-battery.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7547,8 +7087,7 @@
         }
       ],
       "destination": "/repair-details/ipad-pro-charging-port.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7565,8 +7104,7 @@
         }
       ],
       "destination": "/repair-details/ipad-pro-speaker.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7583,8 +7121,7 @@
         }
       ],
       "destination": "/repair-details/ipad-pro-back-cover.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7601,8 +7138,7 @@
         }
       ],
       "destination": "/repair-details/ipad-pro-motherboard.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7619,8 +7155,7 @@
         }
       ],
       "destination": "/repair-details/apple-watch-se-screen-display.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7637,8 +7172,7 @@
         }
       ],
       "destination": "/repair-details/apple-watch-se-battery.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7655,8 +7189,7 @@
         }
       ],
       "destination": "/repair-details/apple-watch-se-back-housing-case.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7673,8 +7206,7 @@
         }
       ],
       "destination": "/repair-details/apple-watch-se-button-crown-flex-cable.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7691,8 +7223,7 @@
         }
       ],
       "destination": "/repair-details/apple-watch-series-standard-screen-display.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7709,8 +7240,7 @@
         }
       ],
       "destination": "/repair-details/apple-watch-series-standard-battery.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7727,8 +7257,7 @@
         }
       ],
       "destination": "/repair-details/apple-watch-series-standard-back-housing-case.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7745,8 +7274,7 @@
         }
       ],
       "destination": "/repair-details/apple-watch-series-standard-button-crown-flex-cable.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7763,8 +7291,7 @@
         }
       ],
       "destination": "/repair-details/apple-watch-ultra-screen-display.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7781,8 +7308,7 @@
         }
       ],
       "destination": "/repair-details/apple-watch-ultra-battery.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7799,8 +7325,7 @@
         }
       ],
       "destination": "/repair-details/apple-watch-ultra-back-housing-case.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7817,8 +7342,7 @@
         }
       ],
       "destination": "/repair-details/apple-watch-ultra-button-crown-flex-cable.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7835,8 +7359,7 @@
         }
       ],
       "destination": "/repair-details/airpods-2nd-3rd-gen-charging-case.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7853,8 +7376,7 @@
         }
       ],
       "destination": "/repair-details/airpods-2nd-3rd-gen-single-earbud-left-or-right.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7871,8 +7393,7 @@
         }
       ],
       "destination": "/repair-details/airpods-pro-charging-case.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     },
     {
       "source": "/repair-detail.html",
@@ -7889,8 +7410,7 @@
         }
       ],
       "destination": "/repair-details/airpods-pro-single-earbud-left-or-right.html",
-      "statusCode": 301,
-      "preserveQueryParams": false
+      "statusCode": 301
     }
   ],
   "headers": [
