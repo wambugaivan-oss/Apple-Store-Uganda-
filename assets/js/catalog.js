@@ -311,7 +311,7 @@
     var image = group.products.reduce(function (found, p) { return found || (p.images && safeImage(p.images[0])); }, null);
     var art = image
       ? '<img class="iphone-card-photo" src="' + esc(image) + '" alt="Apple ' + esc(group.model) + '" width="320" height="320" loading="lazy" decoding="async">'
-      : '<span class="iphone-card-device" aria-hidden="true"><span></span></span>';
+      : '<span class="iphone-card-art-placeholder"><img src="/assets/img/brand/apple-mark.svg" alt="" width="48" height="48" loading="lazy" decoding="async"></span>';
     var guide = highest ? 'Market guide up to ' + formatUGX(highest) : 'Price on request';
     var href = '/item.html?id=' + encodeURIComponent(group.primary.id);
     return '<article class="prod-item iphone-model-card" data-cat="' + phoneFilter(group) + '" data-view="' + esc(group.primary.id) + '">' +
