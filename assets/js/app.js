@@ -801,7 +801,9 @@
     if (detail) detail.remove();
     var part = clone.textContent.trim();
     if (!model || !part) return;
-    window.location.href = '/repair-detail.html?model=' + encodeURIComponent(model) + '&part=' + encodeURIComponent(part);
+    var repairUrls = window.ASU_REPAIR_DETAIL_URLS || {};
+    var repairUrl = repairUrls[model + '|' + part];
+    if (repairUrl) window.location.href = repairUrl;
   });
 
   document.querySelectorAll('.price-table tbody tr').forEach(function (row) {
