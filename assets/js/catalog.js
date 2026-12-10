@@ -202,16 +202,20 @@
   }
 
   function actionsHtml(p, variants, cfg) {
-    var buttons = variants.filter(function (v) { return validPrice(v.price) && v.stock !== 'out_of_stock'; }).map(function (v) {
-      var label = v.condition === 'new' ? 'New' : 'Used';
-      return '<button type="button" class="prod-item-addcart' + (v.condition === 'uk-used' ? ' is-used' : '') +
-        '" data-add="' + esc(p.id) + '" data-condition="' + v.condition +
-        '" aria-label="Add ' + esc(title(p)) + ' (' + CONDITION_LABEL[v.condition] + ') to cart">🛒 ' + label + '</button>';
-    }).join('');
-    var wa = waLink(cfg.whatsapp, enquiryMessage(p, variants.length === 1 ? variants[0] : null));
-    return '<span class="item-actions">' + buttons +
+    var eligible = (variants || []).filter(function (v) { return v.stock !== 'out_of_stock'; });
+    var chosen = eligible.find(function (v) { return v.condition === 'new' && validPrice(v.price); }) ||
+      eligible.find(function (v) { return validPrice(v.price); }) || eligible[0] || null;
+    var buy = chosen && validPrice(chosen.price)
+      ? '<button type="button" class="prod-item-addcart' + (chosen.condition === 'uk-used' ? ' is-used' : '') +
+        '" data-add="' + esc(p.id) + '" data-condition="' + esc(chosen.condition) +
+        '" aria-label="Buy ' + esc(title(p)) + ' (' + esc(CONDITION_LABEL[chosen.condition] || chosen.condition) + ')">Buy</button>'
+      : '<a class="prod-item-addcart" href="/item.html?id=' + encodeURIComponent(p.id) +
+        '" aria-label="View buying options for ' + esc(title(p)) + '">Buy</a>';
+    var wa = waLink(cfg.whatsapp, enquiryMessage(p, chosen));
+    return '<span class="item-actions">' + buy +
       '<a class="btn-enquire" href="' + esc(wa) + '" target="_blank" rel="noopener" data-wa="product" data-product="' + esc(p.id) +
-      '" aria-label="Ask about ' + esc(title(p)) + ' on WhatsApp">WhatsApp</a></span>';
+      '" aria-label="Ask about ' + esc(title(p)) + ' on WhatsApp">WhatsApp</a>' +
+      '<a class="btn-call" href="tel:+256756922058" aria-label="Call Apple Store Uganda about ' + esc(title(p)) + '">Call</a></span>';
   }
 
   function imageHtml(p) {
