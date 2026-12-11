@@ -3,7 +3,7 @@
   "short_name": "Apple Store UG",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#f0ede8",
+  "background_color": "#eaf2ff",
   "theme_color": "#0868e8",
   "icons": [
     {
