@@ -108,6 +108,7 @@ const repairComponentSources = {
   battery: 'https://cart-products.cdn.ifixit.com/cart-products/OT6XUCImr4W4s11E.standard',
   charging: 'https://cart-products.cdn.ifixit.com/cart-products/5pX4gJMqbPJJoAAU.standard',
   rearCamera: 'https://cart-products.cdn.ifixit.com/cart-products/gkiYtwExqyXb4pGI.standard',
+  cameraLens: 'https://cart-products.cdn.ifixit.com/cart-products/FunQyLeTxZEw6x5c.standard',
   frontCamera: 'https://cart-products.cdn.ifixit.com/cart-products/A2oJbfAn4SqxUvbW.standard',
   speaker: 'https://cart-products.cdn.ifixit.com/cart-products/FJ2nY3JKZORwtQKr.standard'
 };
@@ -117,7 +118,8 @@ function repairPartImage(page) {
   if (/screen|display/.test(part)) source = repairComponentSources.screen;
   else if (/battery/.test(part)) source = repairComponentSources.battery;
   else if (/charging port|charge port/.test(part)) source = repairComponentSources.charging;
-  else if (/rear camera|camera lens/.test(part)) source = repairComponentSources.rearCamera;
+  else if (/camera lens/.test(part)) source = repairComponentSources.cameraLens;
+  else if (/rear camera/.test(part)) source = repairComponentSources.rearCamera;
   else if (/front camera|facetime camera/.test(part)) source = repairComponentSources.frontCamera;
   else if (/earpiece|loudspeaker|speaker|microphone/.test(part)) source = repairComponentSources.speaker;
   return source ? 'https://images.weserv.nl/?url=' + encodeURIComponent(source) + '&w=640&h=640&fit=contain&output=webp&q=82' : '';
