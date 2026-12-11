@@ -95,6 +95,8 @@ function servicesFor(f) {
 
 function priceFor(data, model, key) {
   if (model.prices[key]) return { value: model.prices[key], text: ugx(model.prices[key]) };
+  if (key === 'back' && FACTS[model.name] && FACTS[model.name].oldBack) return { value: null, text: 'Ask for a quote' };
+  if (data.market_max && data.market_max[key]) return { value: null, text: 'Up to ' + ugx(data.market_max[key]) + ' · Uganda market ceiling; confirm model quote' };
   if (data.general_from[key]) return { value: null, text: 'From ' + ugx(data.general_from[key]) };
   return { value: null, text: 'Ask for a quote' };
 }
@@ -236,7 +238,7 @@ function modelPage(site, data, products, model, index) {
     const price = priceFor(data, model, key);
     return {
       name: label, detail: detail + (price.value && time ? ' · fitting about ' + time : ''), price: price.text, value: price.value,
-      href: price.value ? detailPath(n, label) : null,
+      href: detailPath(n, label),
       wa: `Hello Apple Store Uganda, I need help with my ${n}: ${label}. Price shown: ${price.text}. Is the part available?`
     };
   });
@@ -258,9 +260,9 @@ function deviceTables(data, device) {
   return data.other.filter((o) => o.device === device).map((o) => ({
     id: 'prices-' + slug(o.name), heading: o.name + ' repair prices', note: priceNote(data), columns: ['Repair', 'Price'],
     rows: o.parts.map(([part, price, time]) => ({
-      name: part, detail: 'Typical fitting time: ' + time, price: ugx(price), value: price,
+      name: part, detail: 'Typical fitting time: ' + time, price: C.validPrice(price) ? ugx(price) : 'Ask for a quote', value: C.validPrice(price) ? price : null,
       href: detailPath(o.name, part),
-      wa: `Hello Apple Store Uganda, I need a repair: ${o.name}, ${part}. Price shown: ${ugx(price)}. Is the part available?`
+      wa: `Hello Apple Store Uganda, I need a repair: ${o.name}, ${part}. Price shown: ${C.validPrice(price) ? ugx(price) : 'Ask for a quote'}. Is the part available?`
     }))
   }));
 }
@@ -314,12 +316,11 @@ function detailPages(data) {
   data.iphones.forEach((model) => {
     servicesFor(FACTS[model.name]).forEach(([key, label, detail, time]) => {
       const price = priceFor(data, model, key);
-      if (!price.value) return;
-      pages.push({ model: model.name, part: label, detail, time, price: price.value, path: detailPath(model.name, label) });
+      pages.push({ model: model.name, part: label, detail, time, price: price.value, priceText: price.text, path: detailPath(model.name, label) });
     });
   });
   data.other.forEach((group) => group.parts.forEach(([part, price, time]) => {
-    pages.push({ model: group.name, part, detail: 'Replacement or repair of the ' + part.toLowerCase() + ' for ' + group.name + '. Confirm the exact compatible part after inspection.', time, price, path: detailPath(group.name, part) });
+    pages.push({ model: group.name, part, detail: 'Replacement or repair of the ' + part.toLowerCase() + ' for ' + group.name + '. Confirm the exact compatible part after inspection.', time, price: C.validPrice(price) ? price : null, priceText: C.validPrice(price) ? ugx(price) : 'Ask for a quote', path: detailPath(group.name, part) });
   }));
   const paths = new Set();
   pages.forEach((page) => {

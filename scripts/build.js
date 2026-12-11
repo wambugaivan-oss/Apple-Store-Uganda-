@@ -82,7 +82,28 @@ write('assets/js/config.js', banner + 'window.ASU_CONFIG = ' + JSON.stringify(cl
 write('assets/js/catalog-data.js', banner + 'window.ASU_PRODUCTS = ' + JSON.stringify(products).replace(/</g, '\\u003c') + ';');
 const accessories = JSON.parse(read('data/accessories.json'));
 write('assets/js/accessories-data.js', banner + 'window.ASU_ACCESSORIES = ' + JSON.stringify(accessories).replace(/</g, '\\u003c') + ';');
-const repairDetailPages = R.detailPages(repairs);
+function repairDeviceImage(model) {
+  const aliases = { 'iPhone SE 2022': 'iPhone SE (3rd Gen)', 'iPhone SE 2020': 'iPhone SE (2nd Gen)', 'iPhone SE (2016)': 'iPhone SE' };
+  const wanted = aliases[model] || model;
+  let found = products.find((p) => p.name === wanted && p.images && p.images.length);
+  if (!found && model.startsWith('MacBook Air')) found = products.find((p) => p.category === 'mac' && /MacBook Air/i.test(p.name) && p.images && p.images.length);
+  if (!found && model.startsWith('MacBook Pro 13')) found = products.find((p) => p.category === 'mac' && /MacBook Pro 13/i.test(p.name) && p.images && p.images.length);
+  if (!found && model.startsWith('MacBook Pro')) found = products.find((p) => p.category === 'mac' && /MacBook Pro/i.test(p.name) && p.images && p.images.length);
+  if (!found && model.startsWith('iPad Pro')) found = products.find((p) => p.category === 'ipad' && /iPad Pro/i.test(p.name) && p.images && p.images.length);
+  if (!found && model.startsWith('iPad Air')) found = products.find((p) => p.category === 'ipad' && /iPad Air/i.test(p.name) && p.images && p.images.length);
+  if (!found && model.startsWith('iPad')) found = products.find((p) => p.category === 'ipad' && p.images && p.images.length);
+  if (!found && model.startsWith('Apple Watch Ultra')) found = products.find((p) => p.category === 'watch' && /Ultra/i.test(p.name) && p.images && p.images.length);
+  if (!found && model.startsWith('Apple Watch SE')) found = products.find((p) => p.category === 'watch' && /SE/i.test(p.name) && p.images && p.images.length);
+  if (!found && model.startsWith('Apple Watch')) found = products.find((p) => p.category === 'watch' && p.images && p.images.length);
+  if (!found && model.startsWith('AirPods Pro')) found = products.find((p) => p.category === 'airpods' && /Pro/i.test(p.name) && p.images && p.images.length);
+  if (!found && model.startsWith('AirPods')) found = products.find((p) => p.category === 'airpods' && p.images && p.images.length);
+  if (!found && model.startsWith('iPhone')) found = products.find((p) => p.category === 'iphone' && p.images && p.images.length);
+  return found && found.images[0] ? found.images[0] : '/assets/img/phone-repair-illustration.svg';
+}
+const repairDetailPages = R.detailPages(repairs).map((page) => ({
+  ...page, image: repairDeviceImage(page.model),
+  imageAlt: page.model + ' device reference for ' + page.part.toLowerCase()
+}));
 const repairDetailUrls = Object.fromEntries(repairDetailPages.map((page) => [page.model + '|' + page.part, page.path]));
 /* Permanent server-side redirects keep old shared/search URLs working while
  * consolidating them onto the clean static pages. */
@@ -94,7 +115,7 @@ const productRedirects = products.filter((p) => p.seoUrl).map((p) => ({
   destination: p.seoUrl,
   statusCode: 301
 }));
-const repairRedirects = repairDetailPages.map((page) => ({
+const repairRedirects = repairDetailPages.filter((page) => Number.isInteger(page.price) && page.price > 0).map((page) => ({
   source: '/repair-detail.html',
   has: [
     { type: 'query', key: 'model', value: page.model },
@@ -278,7 +299,8 @@ productPages.forEach(renderProductPage);
 function renderRepairDetailPage(page) {
   const url = site.url + page.path;
   const title = page.model + ' ' + page.part + ' Repair Price Uganda';
-  const description = page.model + ' ' + page.part + ' repair in Kampala. Guide price ' + C.formatUGX(page.price) + '. Confirm part availability, fitting and final price before booking.';
+  const priceText = page.price ? C.formatUGX(page.price) : (page.priceText || 'Ask for a quote');
+  const description = page.model + ' ' + page.part + ' repair in Kampala. ' + (page.price ? 'Guide price ' + priceText + '.' : 'Price: ' + priceText + '.') + ' Confirm part availability, fitting and final price before booking.';
   const graph = [
     { '@type': 'BreadcrumbList', '@id': url + '#breadcrumb', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: site.url + '/' },
@@ -289,10 +311,14 @@ function renderRepairDetailPage(page) {
       serviceType: page.part, description, url, mainEntityOfPage: url,
       provider: { '@type': 'LocalBusiness', name: site.name, telephone: site.phoneE164,
         address: { '@type': 'PostalAddress', streetAddress: [site.location, site.street].filter(Boolean).join(', '), addressLocality: 'Kampala', addressCountry: 'UG' }},
-      areaServed: { '@type': 'City', name: 'Kampala' } }
+      areaServed: { '@type': 'City', name: 'Kampala' },
+      image: page.image && page.image.startsWith('/') ? site.url + page.image : page.image,
+      ...(page.price ? { offers: { '@type': 'Offer', price: page.price, priceCurrency: 'UGX', url } } : {}) }
   ];
-  const message = 'Hello Apple Store Uganda, I need a repair for ' + page.model + ': ' + page.part + '. Guide price shown: ' + C.formatUGX(page.price) + '. Please confirm the part, fitting/labour fee, final fitted price, availability and warranty.';
-  const intro = '<div class="repair-layout"><div class="repair-blank" aria-hidden="true"></div><div><p class="detail-kicker">Repair service · Kampala, Uganda</p><h1 class="detail-title">' + esc(page.model + ' ' + page.part) + '</h1><p>' + esc(page.detail || ('Repair assessment and replacement options for ' + page.part.toLowerCase() + ' on ' + page.model + '.')) + '</p><div class="repair-price">' + esc(C.formatUGX(page.price)) + '</div><p class="repair-muted">Guide price only. Confirm the exact part, availability, fitting fee, final fitted price and warranty before approving the repair.</p><div class="repair-actions"><a class="btn-dark" href="' + esc(C.waLink(site.whatsapp, message)) + '" target="_blank" rel="noopener" data-wa="repair">Ask on WhatsApp</a><a class="btn-ghost" href="tel:' + esc(site.phoneE164) + '">Call ' + esc(site.phoneDisplay) + '</a></div><p class="repair-muted">Typical fitting time: ' + esc(page.time || 'To be confirmed after inspection') + '</p></div></div>' +
+  const message = 'Hello Apple Store Uganda, I need a repair for ' + page.model + ': ' + page.part + '. Price shown: ' + priceText + '. Please confirm the part, fitting/labour fee, final fitted price, availability and warranty.';
+  const imageUrl = page.image && page.image.startsWith('/') ? site.url + page.image : page.image;
+  const imageHtml = '<figure class="repair-hero-image"><img src="' + esc(imageUrl) + '" alt="' + esc(page.imageAlt || (page.model + ' repair reference image')) + '" width="640" height="640" loading="eager" decoding="async"><figcaption>Device reference image · confirm the exact replacement part for your model.</figcaption></figure>';
+  const intro = '<div class="repair-layout">' + imageHtml + '<div><p class="detail-kicker">Repair service · Kampala, Uganda</p><h1 class="detail-title">' + esc(page.model + ' ' + page.part) + '</h1><p>' + esc(page.detail || ('Repair assessment and replacement options for ' + page.part.toLowerCase() + ' on ' + page.model + '.')) + '</p><div class="repair-price">' + esc(priceText) + '</div><p class="repair-muted">Guide price only. For market-ceiling entries, this is the highest public Uganda listing we found, not a fixed quote. Confirm the exact compatible part, availability, fitting fee, final fitted price and warranty before approving the repair.</p><p class="repair-muted">Guide price only. Confirm the exact part, availability, fitting fee, final fitted price and warranty before approving the repair.</p><div class="repair-actions"><a class="btn-dark" href="' + esc(C.waLink(site.whatsapp, message)) + '" target="_blank" rel="noopener" data-wa="repair">Ask on WhatsApp</a><a class="btn-ghost" href="tel:' + esc(site.phoneE164) + '">Call ' + esc(site.phoneDisplay) + '</a></div><p class="repair-muted">Typical fitting time: ' + esc(page.time || 'To be confirmed after inspection') + '</p></div></div>' +
     '<section class="repair-grid" aria-label="Repair information">' +
     '<article class="repair-panel"><h2>When to request this repair</h2><p>' + esc(page.detail || ('If your ' + page.model + ' has a fault involving the ' + page.part.toLowerCase() + ', contact us for an assessment.')) + '</p><p>Describe what happened, when the issue started and whether the device has suffered impact, liquid exposure or a previous repair. These details help us understand the fault before inspection.</p></article>' +
     '<article class="repair-panel"><h2>Diagnosis and compatibility</h2><p>We first confirm the exact device model and assess the reported fault. Similar symptoms can have different causes, so the required part and repair method must be checked against the actual device.</p><p>Part availability and compatibility are confirmed before a repair is booked.</p></article>' +
@@ -310,7 +336,7 @@ function renderRepairDetailPage(page) {
     if (end < 0) fail('repair detail metadata script is not closed');
     html = html.slice(0, start) + html.slice(end + 9);
   }
-  html = html.replace('</head>', '<link rel="canonical" href="' + esc(url) + '"><meta property="og:title" content="' + esc(title) + '"><meta property="og:description" content="' + esc(description) + '"><meta property="og:url" content="' + esc(url) + '"><script id="repair-detail-jsonld" type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c') + '</script></head>');
+  html = html.replace('</head>', '<link rel="canonical" href="' + esc(url) + '"><meta property="og:title" content="' + esc(title) + '"><meta property="og:description" content="' + esc(description) + '"><meta property="og:url" content="' + esc(url) + '"><meta property="og:image" content="' + esc(imageUrl) + '"><script id="repair-detail-jsonld" type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c') + '</script></head>');
   html = html.replace('<body class="landing">', '<body class="landing" data-repair-model="' + esc(page.model) + '" data-repair-part="' + esc(page.part) + '" data-repair-url="' + esc(page.path) + '">');
   html = html.replace(/<main class="detail-wrap" id="repairDetail">[\s\S]*?<\/main>/, '<main class="detail-wrap" id="repairDetail"><nav class="breadcrumbs"><ol><li><a href="/">Home</a></li><li><a href="/repair-service.html">Repairs</a></li><li aria-current="page">' + esc(page.model + ' ' + page.part) + '</li></ol></nav>' + intro + '</main>');
   write('repair-details/' + page.path.split('/').pop(), html);
