@@ -1848,6 +1848,40 @@
         {
           "type": "query",
           "key": "model",
+          "value": "iPhone 18 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-18-pro-max-battery-replacement.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 18 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-18-pro-battery-replacement.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
           "value": "iPhone 17 Pro Max"
         },
         {
@@ -1857,6 +1891,23 @@
         }
       ],
       "destination": "/repair-details/iphone-17-pro-max-screen-replacement.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 17 Pro Max"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-17-pro-max-battery-replacement.html",
       "statusCode": 301
     },
     {
@@ -1938,6 +1989,23 @@
         {
           "type": "query",
           "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-17-pro-battery-replacement.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 17 Pro"
+        },
+        {
+          "type": "query",
+          "key": "part",
           "value": "SIM card tray"
         }
       ],
@@ -1984,6 +2052,23 @@
         {
           "type": "query",
           "key": "model",
+          "value": "iPhone Air"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-air-battery-replacement.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
           "value": "iPhone 17"
         },
         {
@@ -1993,6 +2078,23 @@
         }
       ],
       "destination": "/repair-details/iphone-17-screen-replacement.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 17"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-17-battery-replacement.html",
       "statusCode": 301
     },
     {
@@ -2044,6 +2146,23 @@
         }
       ],
       "destination": "/repair-details/iphone-17-logic-board-motherboard-repair.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 17e"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-17e-battery-replacement.html",
       "statusCode": 301
     },
     {
@@ -2554,6 +2673,23 @@
         }
       ],
       "destination": "/repair-details/iphone-16-logic-board-motherboard-repair.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone 16e"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-16e-battery-replacement.html",
       "statusCode": 301
     },
     {
@@ -5988,6 +6124,23 @@
         }
       ],
       "destination": "/repair-details/iphone-7-logic-board-motherboard-repair.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/repair-detail.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "model",
+          "value": "iPhone SE (2016)"
+        },
+        {
+          "type": "query",
+          "key": "part",
+          "value": "Battery replacement"
+        }
+      ],
+      "destination": "/repair-details/iphone-se-2016-battery-replacement.html",
       "statusCode": 301
     },
     {
