@@ -125,6 +125,12 @@ write('assets/js/repair-data.js', banner + 'window.ASU_REPAIRS = ' + JSON.string
 function productText(p) {
   return [p.description, p.specs, p.tag].filter(Boolean).join(' · ');
 }
+function productVariantUrl(url, item, variant) {
+  const variantUrl = new URL(url);
+  if (item.storage) variantUrl.searchParams.set('storage', item.storage);
+  if (variant.condition) variantUrl.searchParams.set('condition', variant.condition);
+  return variantUrl.toString();
+}
 function productOffer(p, v, url) {
   if (v.price_confirmed !== true || !C.validPrice(v.price)) return null;
   const offer = { '@type': 'Offer', url, price: v.price, priceCurrency: 'UGX',
@@ -224,10 +230,12 @@ function renderProductPage(page) {
     // Only include variants with an owner-confirmed selling price. Guide prices
     // remain visible on the page but must not create invalid Product rich results.
     const hasVariant = page.products.flatMap((item) => item.variants.flatMap((v) => {
-      const offer = productOffer(item, v, url);
+      const variantUrl = productVariantUrl(url, item, v);
+      const offer = productOffer(item, v, variantUrl);
       if (!offer) return [];
-      const node = { '@type': 'Product', name: item.name + (item.storage ? ' ' + item.storage : ''),
-        sku: item.id + '-' + v.condition, brand: { '@type': 'Brand', name: item.brand || 'Apple' },
+      const conditionName = C.CONDITION_LABEL[v.condition] || v.condition;
+      const node = { '@type': 'Product', name: item.name + (item.storage ? ' ' + item.storage : '') + ' ' + conditionName,
+        url: variantUrl, sku: item.id + '-' + v.condition, brand: { '@type': 'Brand', name: item.brand || 'Apple' },
         description: productText(item) || description,
         additionalProperty: [{ '@type': 'PropertyValue', name: 'Condition', value: C.CONDITION_LABEL[v.condition] || v.condition }],
         offers: offer };
@@ -238,7 +246,7 @@ function renderProductPage(page) {
     if (hasVariant.length) {
       productNode = { '@type': 'ProductGroup', '@id': url + '#product-group', url, name: page.name,
         description, productGroupID: slugify(page.name), brand: { '@type': 'Brand', name: 'Apple' },
-        variesBy: ['https://schema.org/size', 'https://schema.org/itemCondition'], hasVariant };
+        variesBy: hasVariant.some((variant) => variant.size) ? ['https://schema.org/size'] : undefined, hasVariant };
       if (image) productNode.image = [image.startsWith('/') ? site.url + image : image];
     }
   } else {

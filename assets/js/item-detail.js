@@ -5,7 +5,7 @@ var cfg=window.ASU_CONFIG||{};
 var products=window.ASU_PRODUCTS||[];
 var params=new URLSearchParams(window.location.search);
 var id=params.get('id')||(document.body&&document.body.getAttribute('data-product-id'));
-if(id&&document.body&&document.body.getAttribute('data-product-id')&&location.search&&history&&history.replaceState)history.replaceState(null,'',location.pathname);
+if(id&&document.body&&document.body.getAttribute('data-product-id')&&location.search&&history&&history.replaceState){params.delete('id');var retainedParams=params.toString();history.replaceState(null,'',location.pathname+(retainedParams?'?'+retainedParams:'')+location.hash);}
 function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function money(v){return typeof v==='number'&&isFinite(v)&&v>0?'UGX '+Math.round(v).toLocaleString('en-US'):'Price on request';}
 function stock(v){return ({in_stock:'In stock',out_of_stock:'Currently out of stock',on_request:'Available on request',unknown:'Please confirm availability'})[v]||'Please confirm availability';}
@@ -168,9 +168,13 @@ function renderIphone(current){
  var hasUnknownStorage=group.some(function(x){return !x.storage;});
  if(hasUnknownStorage)storageOptions.push('Confirm storage');
  if(!storageOptions.length)storageOptions=['Confirm storage'];
- var selectedStorage=current.storage|| (hasUnknownStorage?'Confirm storage':storageOptions[0]);
+ var requestedStorage=params.get('storage');
+ var selectedStorage=requestedStorage&&storageOptions.indexOf(requestedStorage)!==-1?requestedStorage:(current.storage|| (hasUnknownStorage?'Confirm storage':storageOptions[0]));
  if(storageOptions.indexOf(selectedStorage)===-1)selectedStorage=storageOptions[0];
- var selectedCondition=(current.variants||[]).some(function(v){return v.condition==='new';})?'new':'uk-used';
+ var selectedProducts=group.filter(function(x){return selectedStorage==='Confirm storage'?!x.storage:x.storage===selectedStorage;});
+ var availableConditions=selectedProducts.reduce(function(all,x){(x.variants||[]).forEach(function(v){if(all.indexOf(v.condition)===-1)all.push(v.condition);});return all;},[]);
+ var requestedCondition=params.get('condition');
+ var selectedCondition=requestedCondition&&availableConditions.indexOf(requestedCondition)!==-1?requestedCondition:(availableConditions.indexOf('new')!==-1?'new':(availableConditions[0]||'uk-used'));
  var colours=colourMap[model]||['Black','White','Silver'];
  var selectedColour=colours[0];
  var specs=current.specs||group.map(function(x){return x.specs;}).filter(Boolean)[0]||'Apple iPhone';
@@ -228,7 +232,16 @@ function renderIphone(current){
  var storageSelect=document.getElementById('iphoneStorage');
  conditionSelect.value=selectedCondition;
  storageSelect.value=selectedStorage;
+ function syncVariantUrl(){
+  var nextParams=new URLSearchParams(window.location.search);
+  nextParams.delete('id');
+  if(selectedStorage!=='Confirm storage')nextParams.set('storage',selectedStorage);else nextParams.delete('storage');
+  nextParams.set('condition',selectedCondition);
+  var nextUrl=location.pathname+'?'+nextParams.toString()+location.hash;
+  if(location.pathname+location.search+location.hash!==nextUrl&&history&&history.replaceState)history.replaceState(null,'',nextUrl);
+ }
  function update(){
+  syncVariantUrl();
   var selection=findSelection();
   var price=selection.variant&&typeof selection.variant.price==='number'&&selection.variant.price>0?money(selection.variant.price):'Price on request';
   var status=selection.variant?stock(selection.variant.stock):'Confirm this configuration with the store';
@@ -240,7 +253,7 @@ function renderIphone(current){
   buy.setAttribute('aria-label','Place an order enquiry for '+model+' '+selectedStorage+' '+label(selectedCondition));
  }
  conditionSelect.addEventListener('change',function(){selectedCondition=conditionSelect.value;update();});
- storageSelect.addEventListener('change',function(){selectedStorage=storageSelect.value;update();});
+ storageSelect.addEventListener('change',function(){selectedStorage=storageSelect.value;var available=group.filter(function(x){return selectedStorage==='Confirm storage'?!x.storage:x.storage===selectedStorage;}).reduce(function(all,x){(x.variants||[]).forEach(function(v){if(all.indexOf(v.condition)===-1)all.push(v.condition);});return all;},[]);if(available.indexOf(selectedCondition)===-1)selectedCondition=available.indexOf('new')!==-1?'new':(available[0]||'uk-used');conditionSelect.value=selectedCondition;update();});
  root.querySelectorAll('.iphone-colour-choice').forEach(function(btn){btn.addEventListener('click',function(){selectedColour=btn.getAttribute('data-colour');root.querySelectorAll('.iphone-colour-choice').forEach(function(other){other.setAttribute('aria-pressed',other===btn?'true':'false');});update();});});
  loadAccessoryOptions('iphoneAccessoryOptions','iphone',update);
  update();
