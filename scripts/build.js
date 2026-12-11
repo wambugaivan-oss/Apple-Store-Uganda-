@@ -109,6 +109,7 @@ const repairComponentSources = {
   charging: 'https://cart-products.cdn.ifixit.com/cart-products/5pX4gJMqbPJJoAAU.standard',
   rearCamera: 'https://cart-products.cdn.ifixit.com/cart-products/gkiYtwExqyXb4pGI.standard',
   cameraLens: 'https://cart-products.cdn.ifixit.com/cart-products/FunQyLeTxZEw6x5c.standard',
+  backGlass: 'https://cart-products.cdn.ifixit.com/cart-products/FWIJcmkimWlD5bUo.standard',
   frontCamera: 'https://cart-products.cdn.ifixit.com/cart-products/A2oJbfAn4SqxUvbW.standard',
   speaker: 'https://cart-products.cdn.ifixit.com/cart-products/FJ2nY3JKZORwtQKr.standard'
 };
@@ -118,6 +119,7 @@ function repairPartImage(page) {
   if (/screen|display/.test(part)) source = repairComponentSources.screen;
   else if (/battery/.test(part)) source = repairComponentSources.battery;
   else if (/charging port|charge port/.test(part)) source = repairComponentSources.charging;
+  else if (/back glass/.test(part)) source = repairComponentSources.backGlass;
   else if (/camera lens/.test(part)) source = repairComponentSources.cameraLens;
   else if (/rear camera/.test(part)) source = repairComponentSources.rearCamera;
   else if (/front camera|facetime camera/.test(part)) source = repairComponentSources.frontCamera;
