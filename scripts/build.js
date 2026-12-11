@@ -381,7 +381,7 @@ function business() {
     image: site.url + '/assets/img/brand/og-dark.jpg',
     telephone: site.phoneE164,
     description: 'Independent shop in Kampala selling brand new and UK used Apple products, with buying, selling, swapping and repair services.',
-    address: { '@type': 'PostalAddress', streetAddress: ['Kisa Maria', site.street].filter(Boolean).join(', '), addressLocality: 'Kampala', addressCountry: 'UG' },
+    address: { '@type': 'PostalAddress', streetAddress: ['Shop B118, Kisa Maria', site.street].filter(Boolean).join(', '), addressLocality: 'Kampala', addressCountry: 'UG' },
     areaServed: { '@type': 'Country', name: 'Uganda' },
     contactPoint: { '@type': 'ContactPoint', telephone: site.phoneE164, contactType: 'sales and repairs', areaServed: 'UG' }
   };

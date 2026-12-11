@@ -82,7 +82,7 @@ function head(site, page) {
 function top(site, isHome) {
   const h = isHome ? '' : '/';
   const wa = esc(C.waLink(site.whatsapp, 'Hello Apple Store Uganda, I want to buy an Apple product.'));
-  const ticker = ['We Sell', 'We Buy', 'We Fix', site.name, 'Kisa Maria · Kampala', 'Call ' + site.phoneDisplay]
+  const ticker = ['We Sell', 'We Fix', 'We Swap', 'We Buy', site.name, site.location, 'Call ' + site.phoneDisplay]
     .map((t) => `<span>${esc(t)}</span><span class="dot">·</span>`).join('');
   const open = (id) => (isHome ? ` data-open="${id}"` : '');
   return `<svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol id="i-wa" viewBox="0 0 24 24"><path d="${WA_PATH}"/></symbol></svg>
@@ -163,9 +163,9 @@ function bottom(site, opts) {
   const email = site.email ? `<br><a href="mailto:${esc(site.email)}">${esc(site.email)}</a>` : '';
   return `<footer>
   <nav class="footer-links" aria-label="Shop and repair pages"><ul>${pages}</ul></nav>
-  <div class="footer-brand"><img src="/assets/img/brand/logo-primary-white.svg" alt="Apple Store Uganda. Premium, innovative, trusted" width="300" height="69" loading="lazy"><span>${esc(site.location)}</span></div>
+  <div class="footer-brand"><img src="/assets/img/brand/logo-primary-white.svg" alt="Apple Store Uganda. We Sell, We Fix, We Swap, We Buy" width="300" height="69" loading="lazy"><span>${esc(site.location)}</span></div>
   <address class="footer-contact">Call or WhatsApp <a href="tel:${esc(site.phoneE164)}">${esc(site.phoneDisplay).replace(/ /g, '&nbsp;')}</a>${email}</address>
-  <div class="footer-slogan">WE SELL <strong>·</strong> WE BUY <strong>·</strong> WE FIX</div>
+  <div class="footer-slogan">WE SELL <strong>·</strong> WE FIX <strong>·</strong> WE SWAP <strong>·</strong> WE BUY</div>
   <div class="store-links">${related}</div>
   <p class="footer-legal">Apple Store Uganda is an independent business. It is not Apple Inc. or an official Apple retail store. Apple, iPhone, iPad, MacBook, AirPods and Apple Watch are trademarks of Apple Inc.</p>
   <div class="footer-copy">© ${site.lastUpdated.slice(0, 4)} ${esc(site.name)} · Brand new and UK used Apple products</div>
