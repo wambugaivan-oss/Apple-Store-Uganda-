@@ -273,8 +273,8 @@ productPages.forEach(renderProductPage);
 /* ───── Pre-render priced repair detail pages ───── */
 function renderRepairDetailPage(page) {
   const url = site.url + page.path;
-  const title = page.model + ' ' + page.part + ' in Kampala | Repair Price & Fitting | Apple Store Uganda';
-  const description = 'Repair ' + page.model + ' in Kampala: ' + page.part + '. Guide price ' + C.formatUGX(page.price) + '. Confirm part availability, fitting fee and final fitted price with Apple Store Uganda.';
+  const title = page.model + ' ' + page.part + ' Repair Price Uganda';
+  const description = page.model + ' ' + page.part + ' repair in Kampala. Guide price ' + C.formatUGX(page.price) + '. Confirm part availability, fitting and final price before booking.';
   const graph = [
     { '@type': 'BreadcrumbList', '@id': url + '#breadcrumb', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: site.url + '/' },
