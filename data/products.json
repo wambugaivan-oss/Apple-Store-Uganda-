@@ -1264,9 +1264,9 @@
       "variants": [
         {
           "condition": "new",
-          "price": null,
+          "price": 2550000,
           "stock": "unknown",
-          "price_confirmed": false,
+          "price_confirmed": true,
           "deal": false
         },
         {
@@ -2196,9 +2196,9 @@
       "variants": [
         {
           "condition": "new",
-          "price": null,
+          "price": 8700000,
           "stock": "unknown",
-          "price_confirmed": false,
+          "price_confirmed": true,
           "deal": false
         }
       ]
@@ -2403,9 +2403,9 @@
       "variants": [
         {
           "condition": "new",
-          "price": null,
+          "price": 7300000,
           "stock": "unknown",
-          "price_confirmed": false,
+          "price_confirmed": true,
           "deal": false
         },
         {
@@ -2620,9 +2620,9 @@
       "variants": [
         {
           "condition": "new",
-          "price": null,
+          "price": 6710000,
           "stock": "unknown",
-          "price_confirmed": false,
+          "price_confirmed": true,
           "deal": false
         }
       ]
@@ -2674,9 +2674,9 @@
       "variants": [
         {
           "condition": "new",
-          "price": null,
+          "price": 21030000,
           "stock": "unknown",
-          "price_confirmed": false,
+          "price_confirmed": true,
           "deal": false
         }
       ]
@@ -2984,9 +2984,9 @@
       "variants": [
         {
           "condition": "new",
-          "price": null,
+          "price": 5960000,
           "stock": "unknown",
-          "price_confirmed": false,
+          "price_confirmed": true,
           "deal": false
         }
       ]
@@ -3107,9 +3107,9 @@
       "variants": [
         {
           "condition": "new",
-          "price": null,
+          "price": 4500000,
           "stock": "unknown",
-          "price_confirmed": false,
+          "price_confirmed": true,
           "deal": false
         }
       ]
