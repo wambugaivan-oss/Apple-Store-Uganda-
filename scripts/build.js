@@ -103,7 +103,14 @@ const repairRedirects = repairDetailPages.map((page) => ({
   destination: page.path,
   statusCode: 301
 }));
-vercelConfig.redirects = retainedRedirects.concat(productRedirects, repairRedirects);
+// Legacy product URLs and query-decorated product URLs must converge on clean static URLs.
+const cleanProductQueryRedirect = {
+  source: '/products/:path*',
+  has: [{ type: 'query', key: 'id' }],
+  destination: '/products/:path*',
+  statusCode: 301
+};
+vercelConfig.redirects = retainedRedirects.concat(cleanProductQueryRedirect, productRedirects, repairRedirects);
 if (vercelConfig.redirects.length > 1024) fail('Vercel redirect count exceeds the platform limit');
 write('vercel.json', JSON.stringify(vercelConfig, null, 2));
 
@@ -154,35 +161,41 @@ function renderProductPage(page) {
     { '@type': 'ListItem', position: 2, name: isIphone ? 'iPhones in Uganda' : 'Apple products', item: site.url + (isIphone ? '/iphones-uganda.html' : '/#catalog') },
     { '@type': 'ListItem', position: 3, name: page.name, item: url }
   ];
-  let productNode;
+  let productNode = null;
   if (isIphone) {
-    const hasVariant = page.products.flatMap((item) => item.variants.map((v) => {
+    // Only include variants with an owner-confirmed selling price. Guide prices
+    // remain visible on the page but must not create invalid Product rich results.
+    const hasVariant = page.products.flatMap((item) => item.variants.flatMap((v) => {
+      const offer = productOffer(item, v, url);
+      if (!offer) return [];
       const node = { '@type': 'Product', name: item.name + (item.storage ? ' ' + item.storage : ''),
         sku: item.id + '-' + v.condition, brand: { '@type': 'Brand', name: item.brand || 'Apple' },
         description: productText(item) || description,
-        additionalProperty: [{ '@type': 'PropertyValue', name: 'Condition', value: C.CONDITION_LABEL[v.condition] || v.condition }] };
+        additionalProperty: [{ '@type': 'PropertyValue', name: 'Condition', value: C.CONDITION_LABEL[v.condition] || v.condition }],
+        offers: offer };
       if (item.storage) node.size = item.storage;
       if (item.images && item.images.length) node.image = item.images.map((src) => src.startsWith('/') ? site.url + src : src);
-      const offer = productOffer(item, v, url);
-      if (offer) node.offers = offer;
-      return node;
+      return [node];
     }));
-    productNode = { '@type': 'ProductGroup', '@id': url + '#product-group', url, name: page.name,
-      description, productGroupID: slugify(page.name), brand: { '@type': 'Brand', name: 'Apple' },
-      variesBy: ['https://schema.org/size', 'https://schema.org/itemCondition'], hasVariant };
-    if (image) productNode.image = [image.startsWith('/') ? site.url + image : image];
+    if (hasVariant.length) {
+      productNode = { '@type': 'ProductGroup', '@id': url + '#product-group', url, name: page.name,
+        description, productGroupID: slugify(page.name), brand: { '@type': 'Brand', name: 'Apple' },
+        variesBy: ['https://schema.org/size', 'https://schema.org/itemCondition'], hasVariant };
+      if (image) productNode.image = [image.startsWith('/') ? site.url + image : image];
+    }
   } else {
-    productNode = { '@type': 'Product', '@id': url + '#product', url, name: page.name,
-      sku: p.id, brand: { '@type': 'Brand', name: p.brand || 'Apple' },
-      description: facts || description, category: p.category };
-    if (image) productNode.image = [image.startsWith('/') ? site.url + image : image];
     const offers = p.variants.map((v) => productOffer(p, v, url)).filter(Boolean);
-    if (offers.length) productNode.offers = offers;
+    if (offers.length) {
+      productNode = { '@type': 'Product', '@id': url + '#product', url, name: page.name,
+        sku: p.id, brand: { '@type': 'Brand', name: p.brand || 'Apple' },
+        description: facts || description, category: p.category, offers };
+      if (image) productNode.image = [image.startsWith('/') ? site.url + image : image];
+    }
   }
   const graph = [
-    { '@type': 'BreadcrumbList', '@id': url + '#breadcrumb', itemListElement: crumbs },
-    productNode
+    { '@type': 'BreadcrumbList', '@id': url + '#breadcrumb', itemListElement: crumbs }
   ];
+  if (productNode) graph.push(productNode);
   let html = read('item.html');
   html = html.replace(/<title>[\s\S]*?<\/title>/, '<title>' + esc(title) + '</title>');
   html = html.replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + esc(description) + '">');
