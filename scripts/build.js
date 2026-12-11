@@ -100,45 +100,16 @@ function repairDeviceImage(model) {
   if (!found && model.startsWith('iPhone')) found = products.find((p) => p.category === 'iphone' && p.images && p.images.length);
   return found && found.images[0] ? found.images[0] : '/assets/img/phone-repair-illustration.svg';
 }
-/* Representative component photography, served through the same Weserv WebP
- * optimisation pipeline as catalogue images. These are reference examples, not
- * a claim that every model uses an identical part. */
-const repairComponentSources = {
-  screen: 'https://cart-products.cdn.ifixit.com/cart-products/qtriaFEAKQBII4E5.standard',
-  battery: 'https://cart-products.cdn.ifixit.com/cart-products/OT6XUCImr4W4s11E.standard',
-  charging: 'https://cart-products.cdn.ifixit.com/cart-products/5pX4gJMqbPJJoAAU.standard',
-  rearCamera: 'https://cart-products.cdn.ifixit.com/cart-products/gkiYtwExqyXb4pGI.standard',
-  cameraLens: 'https://cart-products.cdn.ifixit.com/cart-products/FunQyLeTxZEw6x5c.standard',
-  backGlass: 'https://cart-products.cdn.ifixit.com/cart-products/FWIJcmkimWlD5bUo.standard',
-  frontCamera: 'https://cart-products.cdn.ifixit.com/cart-products/A2oJbfAn4SqxUvbW.standard',
-  speaker: 'https://cart-products.cdn.ifixit.com/cart-products/FJ2nY3JKZORwtQKr.standard'
-};
-function repairPartImage(page) {
-  const part = String(page.part || '').toLowerCase();
-  let source = '';
-  if (/screen|display/.test(part)) source = repairComponentSources.screen;
-  else if (/battery/.test(part)) source = repairComponentSources.battery;
-  else if (/charging port|charge port/.test(part)) source = repairComponentSources.charging;
-  else if (/back glass/.test(part)) source = repairComponentSources.backGlass;
-  else if (/camera lens/.test(part)) source = repairComponentSources.cameraLens;
-  else if (/rear camera/.test(part)) source = repairComponentSources.rearCamera;
-  else if (/front camera|facetime camera/.test(part)) source = repairComponentSources.frontCamera;
-  else if (/earpiece|loudspeaker|speaker|microphone/.test(part)) source = repairComponentSources.speaker;
-  return source ? 'https://images.weserv.nl/?url=' + encodeURIComponent(source) + '&w=640&h=640&fit=contain&output=webp&q=82' : '';
-}
 const repairDetailPages = R.detailPages(repairs).map((page) => {
   const deviceImage = repairDeviceImage(page.model);
-  const partImage = repairPartImage(page);
   return {
     ...page,
     deviceImage,
-    image: partImage || deviceImage,
-    imageAlt: partImage
-      ? page.part + ' component reference for ' + page.model
-      : page.model + ' device reference for ' + page.part.toLowerCase(),
-    imageCaption: partImage
-      ? 'Illustrative component image · exact compatible part is confirmed for your model before repair.'
-      : 'Device reference image · confirm the exact replacement part for your model.'
+    /* Until an exact model-and-part photograph is verified, show the actual
+       device reference rather than a generic or potentially misleading part. */
+    image: deviceImage,
+    imageAlt: page.model + ' device reference for ' + page.part.toLowerCase(),
+    imageCaption: 'Device reference image · exact compatible replacement part is confirmed before repair.'
   };
 });
 const repairDetailUrls = Object.fromEntries(repairDetailPages.map((page) => [page.model + '|' + page.part, page.path]));
