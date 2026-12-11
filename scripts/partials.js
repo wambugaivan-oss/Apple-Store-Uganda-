@@ -20,6 +20,8 @@ const PAGE_LINKS = [
   ['/macbook-repair-uganda.html', 'MacBook repair'],
   ['/ipad-repair-uganda.html', 'iPad repair'],
   ['/apple-watch-repair-uganda.html', 'Apple Watch repair'],
+  ['/delivery-and-e-repairs-uganda.html', 'Delivery & e-repairs'],
+  ['/apple-products-uganda-blog.html', 'Apple products blog'],
   ['/terms.html', 'Terms & Conditions']
 ];
 
