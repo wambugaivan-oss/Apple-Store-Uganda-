@@ -576,7 +576,7 @@ ${P.bottom(site)}
 </html>`);
 
 const itemDetailUrls = productPages.map((page) => page.path);
-const detailUrls = ['/apple-device-services-uganda.html','/apple-accessories-uganda.html','/repair-service.html?service=screen','/repair-service.html?service=battery','/repair-service.html?service=charging','/repair-service.html?service=camera','/repair-service.html?service=back','/repair-service.html?service=macbook','/repair-service.html?service=software','/repair-service.html?service=unlock','/repair-service.html?service=water','/repair-service.html?service=data','/terms.html'].concat(itemDetailUrls,
+const detailUrls = ['/apple-device-services-uganda.html','/apple-accessories-uganda.html','/repair-service.html','/terms.html'].concat(itemDetailUrls,
   allPages.flatMap((p) => (p.tables || []).flatMap((t) => t.rows.map((r) => r.href).filter(Boolean)))
 );
 const urls = [...new Set(['/', ...allPages.map((p) => p.path), ...detailUrls])];
