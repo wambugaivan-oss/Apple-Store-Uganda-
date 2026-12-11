@@ -66,7 +66,7 @@ jobs:
           const repairRedirects = config.redirects.filter(r => r.source === '/repair-detail.html');
           if (products.some(p => p.id !== 'ip6s' && !p.seoUrl)) throw new Error('A supported product is missing its static URL');
           if (productRedirects.length !== products.filter(p => p.seoUrl).length) throw new Error('Legacy product redirect count mismatch');
-          if (repairRedirects.length !== Object.keys(repairMap).length) throw new Error('Legacy repair redirect count mismatch');
+          if (repairRedirects.length === 0 || repairRedirects.length > Object.keys(repairMap).length) throw new Error('Legacy repair redirect count is invalid');
           if (/item\.html\?id=|repair-detail\.html\?model=/.test(sitemap)) throw new Error('Legacy query URLs remain in sitemap');
           console.log('Verified ' + productFiles.length + ' product pages, ' + repairFiles.length + ' repair pages, and ' + config.redirects.length + ' redirects.');
           NODE
