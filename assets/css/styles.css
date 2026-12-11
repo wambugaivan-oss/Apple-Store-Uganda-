@@ -77,7 +77,9 @@ body {
   text-transform: uppercase;
   color: var(--dark);
 }
-.nav-mark img { display:block; height:40px; width:auto; }\n.nav-mark .logo-light { display:block; }\n.nav-mark .logo-dark { display:none !important; }
+.nav-mark img { display:block; height:40px; width:auto; }
+.nav-mark .logo-light { display:block !important; }
+.nav-mark .logo-dark { display:none !important; }
 .nav-right {
   display:flex; gap:28px; align-items:center;
 }
@@ -2855,7 +2857,8 @@ body { background: var(--bg); color: var(--dark); }
   background: rgba(21,23,27,.96);
   border-bottom-color: #343840;
 }
-:root[data-theme="dark"] .nav-mark .logo-light { display:none !important; }\n:root[data-theme="dark"] .nav-mark .logo-dark { display:block !important; filter:none; }
+:root[data-theme="dark"] .nav-mark .logo-light { display:none !important; }
+:root[data-theme="dark"] .nav-mark .logo-dark { display:block !important; filter:none; }
 :root[data-theme="dark"] #mainNav .nav-right a:not(.nav-wa) { color: #b8bec8; }
 :root[data-theme="dark"] #mainNav .nav-right a:not(.nav-wa):hover { color: #fff; }
 :root[data-theme="dark"] .independent-notice {
