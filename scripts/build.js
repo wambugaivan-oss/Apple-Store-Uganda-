@@ -134,13 +134,71 @@ function productOffer(p, v, url) {
   if (availability) offer.availability = 'https://schema.org/' + availability;
   return offer;
 }
+function productBuyingSections(page) {
+  const p = page.primary;
+  const name = esc(page.name);
+  const facts = productText(p);
+  const checks = {
+    iphone: [
+      'Confirm the exact storage, colour and condition of the handset before payment.',
+      'For a UK-used phone, check Battery Health, Activation Lock, network lock and any replaced parts.',
+      'Test the display and touch, cameras, speakers, microphones, buttons, charging and Face ID where fitted.'
+    ],
+    mac: [
+      'Confirm the exact chip, memory, storage and screen size against About This Mac.',
+      'For a used Mac, check battery health and cycle count, and make sure the previous owner has signed out and disabled Find My.',
+      'Do not accept a Mac that displays an organisation’s Remote Management screen during setup; test the keyboard, trackpad, ports, display, camera and Wi-Fi.'
+    ],
+    ipad: [
+      'Confirm storage and whether the exact unit is Wi-Fi only or Wi-Fi + Cellular.',
+      'Check Activation Lock is removed, then test the touchscreen edge to edge, cameras, speakers, buttons and charging.',
+      'Confirm Apple Pencil and keyboard compatibility for the exact iPad generation before adding accessories.'
+    ],
+    airpods: [
+      'Confirm the exact AirPods generation and what is included in the box.',
+      'Pair the earbuds and test both sides, microphones, charging case and noise control features where fitted.',
+      'For used AirPods, confirm the previous owner has removed them from Find My.'
+    ],
+    watch: [
+      'Confirm the exact generation, case size and GPS or Cellular version.',
+      'Pair the watch with a compatible iPhone and make sure Activation Lock has been removed.',
+      'Check battery health, screen, Digital Crown, buttons, speaker, microphone, sensors and charger.'
+    ],
+    accessory: [
+      'Confirm the accessory fits your exact iPhone, iPad, Mac or Apple Watch model.',
+      'Check the connector, power rating, included items and physical condition before paying.',
+      'Ask whether the item is original or third-party, and confirm the applicable warranty.'
+    ]
+  };
+  const related = {
+    iphone: [['iPhone prices','/iphones-uganda.html'],['Brand new iPhones','/brand-new-iphones-uganda.html'],['UK used iPhones','/uk-used-iphones-uganda.html']],
+    mac: [['MacBook prices','/macbooks-uganda.html'],['MacBook repairs','/macbook-repair-uganda.html']],
+    ipad: [['iPad prices','/ipads-uganda.html'],['iPad repairs','/ipad-repair-uganda.html']],
+    airpods: [['AirPods in Uganda','/airpods-uganda.html'],['Apple accessories','/apple-accessories-uganda.html']],
+    watch: [['Apple Watches','/apple-watch-uganda.html'],['Apple Watch repairs','/apple-watch-repair-uganda.html']],
+    accessory: [['Apple accessories','/apple-accessories-uganda.html'],['Browse Apple devices','/']]
+  };
+  const list = (checks[p.category] || checks.accessory).map((item) => '<li>' + esc(item) + '</li>').join('');
+  const links = (related[p.category] || related.accessory).map(([label, href]) => '<a href="' + href + '">' + esc(label) + '</a>').join(' · ');
+  return '<section class="detail-sections">' +
+    '<div class="detail-panel"><h2>Buying ' + name + ' in Uganda</h2>' +
+    '<p>' + esc(facts || ('Compare the available ' + page.name + ' configurations and condition options.')) + '</p>' +
+    '<p>Product listings show guide information. The exact unit, current stock, included items and final selling price are confirmed directly with Apple Store Uganda before payment.</p></div>' +
+    '<div class="detail-panel"><h2>What to check before buying</h2><ul>' + list + '</ul></div>' +
+    '<div class="detail-panel"><h2>Price, warranty and delivery</h2>' +
+    '<p>Ask us to confirm the final price, what is included, warranty coverage and any exclusions. Keep the agreed details and proof of purchase.</p>' +
+    '<p>Kampala collection and nationwide delivery can be discussed when availability is confirmed. Do not pay until the exact product and payment arrangement have been confirmed.</p></div>' +
+    '<div class="detail-panel"><h2>Related Apple products and services</h2><p>' + links + '</p>' +
+    '<p>Call <a href="tel:' + esc(site.phoneE164) + '">' + esc(site.phoneDisplay) + '</a> or <a href="' + esc(C.waLink(site.whatsapp, 'Hello Apple Store Uganda, please confirm the exact product, stock and final price for ' + page.name + '.')) + '" target="_blank" rel="noopener">ask on WhatsApp</a>.</p></div>' +
+    '</section>';
+}
 function renderProductPage(page) {
   const p = page.primary;
   const url = site.url + page.path;
   const isIphone = p.category === 'iphone';
-  const title = (isIphone ? page.name + ' price in Uganda' : page.name + ' price & specifications in Uganda') + ' | Apple Store Uganda';
-  const description = (isIphone ? 'Compare ' + page.name + ' storage and condition options in Uganda.' : 'Explore ' + page.name + ' specifications and buying options in Uganda.') +
-    ' Check current availability and final price with Apple Store Uganda in Kampala.';
+  // Keep titles concise; the page heading and visible business identity carry the full detail.
+  const title = page.name + (isIphone ? ' Price in Uganda' : ' in Uganda');
+  const description = 'Compare ' + page.name + ' options in Uganda. Confirm configuration, stock and final price with Apple Store Uganda in Kampala.';
   const allVariants = page.products.flatMap((item) => (item.variants || []).map((v) => ({ product: item, variant: v })));
   const variantsHtml = allVariants.map(({ product, variant }) => {
     const condition = C.CONDITION_LABEL[variant.condition] || variant.condition;
@@ -204,7 +262,7 @@ function renderProductPage(page) {
     (image ? '<meta property="og:image" content="' + esc(image.startsWith('/') ? site.url + image : image) + '">' : '') +
     '<script id="product-detail-jsonld" type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c') + '</script></head>');
   html = html.replace('<body class="landing">', '<body class="landing" data-product-id="' + esc(p.id) + '" data-product-url="' + esc(url) + '">');
-  html = html.replace('<div id="itemDetail" aria-live="polite"><div class="detail-error"><p>Loading product details…</p></div></div>', '<div id="itemDetail" aria-live="polite">' + intro + '</div>');
+  html = html.replace('<div id="itemDetail" aria-live="polite"><div class="detail-error"><p>Loading product details…</p></div></div>', '<div id="itemDetail" aria-live="polite">' + intro + productBuyingSections(page) + '</div>');
   html = html.replace('<script src="/assets/js/item-detail.js" defer></script>', '<script src="/assets/js/catalog-data.js" defer></script>\n<script src="/assets/js/item-detail.js" defer></script>');
   write('products/' + page.path.split('/').pop(), html);
 }
