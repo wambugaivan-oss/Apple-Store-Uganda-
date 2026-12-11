@@ -908,6 +908,11 @@
           "Single Earbud (Left or Right)",
           130000,
           "10–15 mins"
+        ],
+        [
+          "Battery service (earbud or charging case)",
+          null,
+          "Quote after inspection"
         ]
       ]
     },
@@ -924,6 +929,11 @@
           "Single Earbud (Left or Right)",
           160000,
           "10–15 mins"
+        ],
+        [
+          "Battery service (earbud or charging case)",
+          null,
+          "Quote after inspection"
         ]
       ]
     }
