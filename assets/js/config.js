@@ -4,6 +4,6 @@ window.ASU_CONFIG = {
   "phoneDisplay": "0756 922 058",
   "email": "",
   "gaMeasurementId": "",
-  "supabaseUrl": "",
-  "supabaseAnonKey": ""
+  "supabaseUrl": "https://pltwyknlzupxrkvftude.supabase.co",
+  "supabaseAnonKey": "sb_publishable_3nN3hmhE7lgYaQFQPv7INw_xyBG6T1z"
 };
