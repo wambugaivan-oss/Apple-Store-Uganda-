@@ -115,7 +115,7 @@ const productRedirects = products.filter((p) => p.seoUrl).map((p) => ({
   destination: p.seoUrl,
   statusCode: 301
 }));
-const repairRedirects = repairDetailPages.map((page) => ({
+const repairRedirects = repairDetailPages.filter((page) => Number.isInteger(page.price) && page.price > 0).map((page) => ({
   source: '/repair-detail.html',
   has: [
     { type: 'query', key: 'model', value: page.model },
