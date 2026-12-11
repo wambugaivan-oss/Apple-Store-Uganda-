@@ -87,7 +87,7 @@ const repairDetailUrls = Object.fromEntries(repairDetailPages.map((page) => [pag
 /* Permanent server-side redirects keep old shared/search URLs working while
  * consolidating them onto the clean static pages. */
 const vercelConfig = JSON.parse(read('vercel.json'));
-const retainedRedirects = (vercelConfig.redirects || []).filter((rule) => rule.source !== '/item.html' && rule.source !== '/repair-detail.html');
+const retainedRedirects = (vercelConfig.redirects || []).filter((rule) => !['/item.html', '/repair-detail.html', '/products/:path*'].includes(rule.source));
 const productRedirects = products.filter((p) => p.seoUrl).map((p) => ({
   source: '/item.html',
   has: [{ type: 'query', key: 'id', value: p.id }],
@@ -103,14 +103,10 @@ const repairRedirects = repairDetailPages.map((page) => ({
   destination: page.path,
   statusCode: 301
 }));
-// Legacy product URLs and query-decorated product URLs must converge on clean static URLs.
-const cleanProductQueryRedirect = {
-  source: '/products/:path*',
-  has: [{ type: 'query', key: 'id' }],
-  destination: '/products/:path*',
-  statusCode: 301
-};
-vercelConfig.redirects = retainedRedirects.concat(cleanProductQueryRedirect, productRedirects, repairRedirects);
+// Legacy product URLs redirect once to their clean static page. The product detail
+// script removes any retained legacy id query with history.replaceState; never add
+// a same-source/same-destination redirect here, as it creates an infinite 301 loop.
+vercelConfig.redirects = retainedRedirects.concat(productRedirects, repairRedirects);
 if (vercelConfig.redirects.length > 1024) fail('Vercel redirect count exceeds the platform limit');
 write('vercel.json', JSON.stringify(vercelConfig, null, 2));
 
