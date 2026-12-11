@@ -90,7 +90,7 @@ function top(site, isHome) {
 <div class="slogan-bar" aria-hidden="true"><div class="slogan-bar-inner">${ticker}${ticker}</div></div>
 <header>
 <nav id="mainNav" aria-label="Main">
-  <a class="nav-mark" href="/"><img src="/assets/img/brand/logo-horizontal.svg" alt="Apple Store Uganda" width="176" height="40"></a>
+  <a class="nav-mark" href="/" aria-label="Apple Store Uganda home"><img class="logo-light" src="/assets/img/brand/logo-horizontal.svg" alt="Apple Store Uganda" width="176" height="44"><img class="logo-dark" src="/assets/img/brand/logo-horizontal-white.svg" alt="" aria-hidden="true" width="176" height="44"></a>
   <div class="nav-right">
     <a href="/apple-device-services-uganda.html">Find device</a>
     <a href="/iphones-uganda.html"${open('page-iphone')}>iPhone</a>
