@@ -10,8 +10,8 @@
   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kisa+Maria+William+Street+Kampala+Uganda",
   "googleSiteVerification": "MMtgqjg8LyjQGnbiL6awXiJKh3kJniG1yC9AWoKxS-w",
   "gaMeasurementId": "",
-  "supabaseUrl": "",
-  "supabaseAnonKey": "",
+  "supabaseUrl": "https://pltwyknlzupxrkvftude.supabase.co",
+  "supabaseAnonKey": "sb_publishable_3nN3hmhE7lgYaQFQPv7INw_xyBG6T1z",
   "relatedStores": [
     {
       "label": "Samsung Store",
