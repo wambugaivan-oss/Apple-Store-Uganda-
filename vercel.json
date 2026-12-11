@@ -206,6 +206,17 @@
       "statusCode": 301
     },
     {
+      "source": "/products/:path*",
+      "has": [
+        {
+          "type": "query",
+          "key": "id"
+        }
+      ],
+      "destination": "/products/:path*",
+      "statusCode": 301
+    },
+    {
       "source": "/item.html",
       "has": [
         {
