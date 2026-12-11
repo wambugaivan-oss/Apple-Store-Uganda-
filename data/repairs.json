@@ -12,11 +12,15 @@
   "iphones": [
     {
       "name": "iPhone 18 Pro Max",
-      "prices": {}
+      "prices": {
+        "battery": 350000
+      }
     },
     {
       "name": "iPhone 18 Pro",
-      "prices": {}
+      "prices": {
+        "battery": 320000
+      }
     },
     {
       "name": "iPhone Duo",
@@ -28,7 +32,8 @@
         "screen": 870000,
         "sim": 28000,
         "vibration": 88000,
-        "board": 1430000
+        "board": 1430000,
+        "battery": 300000
       }
     },
     {
@@ -37,12 +42,15 @@
         "screen": 770000,
         "sim": 28000,
         "vibration": 88000,
-        "board": 1270000
+        "board": 1270000,
+        "battery": 280000
       }
     },
     {
       "name": "iPhone Air",
-      "prices": {}
+      "prices": {
+        "battery": 170000
+      }
     },
     {
       "name": "iPhone 17",
@@ -50,12 +58,15 @@
         "screen": 570000,
         "sim": 28000,
         "vibration": 68000,
-        "board": 1170000
+        "board": 1170000,
+        "battery": 250000
       }
     },
     {
       "name": "iPhone 17e",
-      "prices": {}
+      "prices": {
+        "battery": 150000
+      }
     },
     {
       "name": "iPhone 16 Pro Max",
@@ -109,7 +120,9 @@
     },
     {
       "name": "iPhone 16e",
-      "prices": {}
+      "prices": {
+        "battery": 130000
+      }
     },
     {
       "name": "iPhone 15 Pro Max",
@@ -460,7 +473,9 @@
     },
     {
       "name": "iPhone SE (2016)",
-      "prices": {}
+      "prices": {
+        "battery": 35000
+      }
     },
     {
       "name": "iPhone 6s Plus",
@@ -919,5 +934,11 @@
     "back": 450000
   },
   "market_max_source": "Apple Center Uganda published iPhone repair catalogue, checked 11 December 2026; generic upper-end listed prices, not model-specific quotations.",
-  "market_max_note": "Market ceilings only. Confirm exact compatible part, availability and fitted price for the individual device before repair."
+  "market_max_note": "Market ceilings only. Confirm exact compatible part, availability and fitted price for the individual device before repair.",
+  "battery_price_source": {
+    "source": "iPhone Doctor UG, Genuine iPhone Batteries in Kampala",
+    "url": "https://iphonedoctorug.com/genuine-iphone-batteries-kampala",
+    "checked": "2026-12-11",
+    "note": "Published fitted starting prices for the listed models. Existing Apple Store Uganda model prices were retained. iPhone Duo and iPhone 5c remain quote-only because no reliable model-specific Uganda listing was found."
+  }
 }
