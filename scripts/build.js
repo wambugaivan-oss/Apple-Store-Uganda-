@@ -699,4 +699,7 @@ values
 ${rows.join(',\n')}
 on conflict do nothing;`);
 
+
+require('./extra-pages').build({ root, site, products, repairs, partials: P, catalog: C });
+
 console.log(`Built homepage, ${pages.length} landing pages, ${modelPages.length} iPhone repair pages, sitemap (${urls.length} URLs) and ${rows.length} seed rows from ${products.length} products.`);
