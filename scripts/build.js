@@ -100,16 +100,26 @@ function repairDeviceImage(model) {
   if (!found && model.startsWith('iPhone')) found = products.find((p) => p.category === 'iphone' && p.images && p.images.length);
   return found && found.images[0] ? found.images[0] : '/assets/img/phone-repair-illustration.svg';
 }
+const repairPartImages = {
+  /* Verified model-specific part listing: iFixit iPhone 17 aftermarket hard OLED display assembly. */
+  'iPhone 17|Screen replacement': {
+    source: 'https://cdn.shopify.com/s/files/1/0045/4092/4007/files/OvuVWBE6kBhwKVRb.jpg?v=1791357256&width=3840',
+    alt: 'iPhone 17 aftermarket hard OLED screen replacement assembly',
+    caption: 'iPhone 17 replacement display assembly · aftermarket hard OLED part.'
+  }
+};
 const repairDetailPages = R.detailPages(repairs).map((page) => {
   const deviceImage = repairDeviceImage(page.model);
+  const partImage = repairPartImages[page.model + '|' + page.part];
+  const image = partImage
+    ? 'https://images.weserv.nl/?url=' + encodeURIComponent(partImage.source) + '&w=640&h=640&fit=contain&output=webp&q=82'
+    : deviceImage;
   return {
     ...page,
     deviceImage,
-    /* Until an exact model-and-part photograph is verified, show the actual
-       device reference rather than a generic or potentially misleading part. */
-    image: deviceImage,
-    imageAlt: page.model + ' device reference for ' + page.part.toLowerCase(),
-    imageCaption: 'Device reference image · exact compatible replacement part is confirmed before repair.'
+    image,
+    imageAlt: partImage ? partImage.alt : page.model + ' device reference for ' + page.part.toLowerCase(),
+    imageCaption: partImage ? partImage.caption : 'Device reference image · exact compatible replacement part is confirmed before repair.'
   };
 });
 const repairDetailUrls = Object.fromEntries(repairDetailPages.map((page) => [page.model + '|' + page.part, page.path]));
