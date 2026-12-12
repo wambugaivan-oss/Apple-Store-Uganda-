@@ -100,7 +100,6 @@ function top(site, isHome) {
     <a href="${h}#sell">Sell</a>
     <a href="${h}#swaps">Swaps</a>
     <a href="${h}#contact">Contact</a>
-  <a class="menu-admin" href="https://supabase.com/dashboard/project/pltwyknlzupxrkvftude/editor" target="_blank" rel="noopener">⚙ Inventory Admin</a>
     <a class="nav-admin" href="https://supabase.com/dashboard/project/pltwyknlzupxrkvftude/editor" target="_blank" rel="noopener">⚙ Admin</a>
     <button type="button" class="cart-icon-btn" data-cart-open>🛒 Cart <span class="cart-badge" style="display:none">0</span></button>
     <a href="${wa}" class="nav-wa" target="_blank" rel="noopener" data-wa="nav">WhatsApp →</a>
@@ -124,7 +123,8 @@ function top(site, isHome) {
   <a href="/airpods-uganda.html"${open('page-accessories')}>AirPods</a>
   <a href="${h}#swaps">Swaps</a>
   <a href="${h}#contact">Contact</a>
-  <a href="${wa}" class="menu-wa" target="_blank" rel="noopener" data-wa="menu">WhatsApp →</a>
+    <a class="menu-admin" href="https://supabase.com/dashboard/project/pltwyknlzupxrkvftude/editor" target="_blank" rel="noopener">⚙ Inventory Admin</a>
+<a href="${wa}" class="menu-wa" target="_blank" rel="noopener" data-wa="menu">WhatsApp →</a>
 </div>`;
 }
 
