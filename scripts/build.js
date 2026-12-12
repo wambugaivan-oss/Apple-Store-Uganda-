@@ -170,7 +170,9 @@ function productOffer(p, v, url) {
   if (v.price_confirmed !== true || !C.validPrice(v.price)) return null;
   const offer = { '@type': 'Offer', url, price: v.price, priceCurrency: 'UGX',
     itemCondition: 'https://schema.org/' + (v.condition === 'new' ? 'NewCondition' : 'UsedCondition'),
-    seller: { '@type': 'Organization', name: site.name } };
+    seller: { '@type': 'Organization', name: site.name },
+    hasMerchantReturnPolicy: { '@type': 'MerchantReturnPolicy', applicableCountry: 'UG',
+      merchantReturnLink: site.url + '/terms.html' } };
   const availability = { in_stock: 'InStock', out_of_stock: 'OutOfStock', on_request: 'BackOrder' }[v.stock];
   if (availability) offer.availability = 'https://schema.org/' + availability;
   return offer;
