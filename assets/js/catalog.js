@@ -134,11 +134,14 @@
       if (p.variants.some(function (v) { return v.condition === r.condition; })) return;
       var price = r.price_ugx == null ? null : Number(r.price_ugx);
       var stock = STOCK_LABEL[r.stock_status] ? r.stock_status : 'unknown';
-      if (r.stock_quantity === 0) stock = 'out_of_stock';
+      var quantity = r.stock_quantity === null || r.stock_quantity === undefined ? null : Number(r.stock_quantity);
+      if (Number.isFinite(quantity) && quantity > 0) stock = 'in_stock';
+      else if (quantity === 0) stock = 'out_of_stock';
       p.variants.push({
         condition: r.condition,
         price: validPrice(price) ? price : null,
         stock: stock,
+        stock_quantity: Number.isFinite(quantity) ? quantity : null,
         price_confirmed: r.price_confirmed === true,
         deal: r.is_deal === true
       });
@@ -194,6 +197,7 @@
   function stockHtml(variants) {
     return variants.map(function (v) {
       var label = STOCK_LABEL[v.stock] || STOCK_LABEL.unknown;
+      if (v.stock === 'in_stock' && Number.isInteger(v.stock_quantity) && v.stock_quantity > 0) label += ' · ' + v.stock_quantity + ' pieces';
       if (variants.length > 1 && v.stock !== 'unknown') label = CONDITION_LABEL[v.condition] + ': ' + label;
       return { label: label, stock: v.stock };
     }).filter(function (item, i, all) {
