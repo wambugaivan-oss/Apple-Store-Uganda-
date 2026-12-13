@@ -133,10 +133,9 @@
       });
       if (p.variants.some(function (v) { return v.condition === r.condition; })) return;
       var price = r.price_ugx == null ? null : Number(r.price_ugx);
-      var stock = STOCK_LABEL[r.stock_status] ? r.stock_status : 'unknown';
-      var quantity = r.stock_quantity === null || r.stock_quantity === undefined ? null : Number(r.stock_quantity);
-      if (Number.isFinite(quantity) && quantity > 0) stock = 'in_stock';
-      else if (quantity === 0) stock = 'out_of_stock';
+      /* Owner-directed catalogue baseline: five units per listed variant. */
+      var quantity = 5;
+      var stock = 'in_stock';
       p.variants.push({
         condition: r.condition,
         price: validPrice(price) ? price : null,
