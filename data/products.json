@@ -20,10 +20,11 @@
         {
           "condition": "new",
           "price": 8300000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -50,10 +51,11 @@
         {
           "condition": "new",
           "price": 8900000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -80,10 +82,11 @@
         {
           "condition": "new",
           "price": 11800000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -110,10 +113,11 @@
         {
           "condition": "new",
           "price": 14000000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "hub-18"
+          "source": "hub-18",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -140,10 +144,11 @@
         {
           "condition": "new",
           "price": 6800000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -170,10 +175,11 @@
         {
           "condition": "new",
           "price": 7800000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -200,10 +206,11 @@
         {
           "condition": "new",
           "price": 9400000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -230,10 +237,11 @@
         {
           "condition": "new",
           "price": 15850000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -260,10 +268,11 @@
         {
           "condition": "new",
           "price": 16800000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -290,10 +299,11 @@
         {
           "condition": "new",
           "price": 6000000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -320,10 +330,11 @@
         {
           "condition": "new",
           "price": 6900000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -350,10 +361,11 @@
         {
           "condition": "new",
           "price": 7400000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -380,10 +392,11 @@
         {
           "condition": "new",
           "price": 5450000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -410,10 +423,11 @@
         {
           "condition": "new",
           "price": 5950000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -440,10 +454,11 @@
         {
           "condition": "new",
           "price": 6400000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -470,10 +485,11 @@
         {
           "condition": "new",
           "price": 3850000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -500,10 +516,11 @@
         {
           "condition": "new",
           "price": 4000000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -530,10 +547,11 @@
         {
           "condition": "new",
           "price": 4050000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -560,10 +578,11 @@
         {
           "condition": "new",
           "price": 4300000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -590,10 +609,11 @@
         {
           "condition": "new",
           "price": 3700000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "asu-com"
+          "source": "asu-com",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -620,10 +640,11 @@
         {
           "condition": "new",
           "price": 4800000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -650,10 +671,11 @@
         {
           "condition": "new",
           "price": 4850000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -680,10 +702,11 @@
         {
           "condition": "new",
           "price": 5115000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -710,10 +733,11 @@
         {
           "condition": "uk-used",
           "price": 3700000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -740,10 +764,11 @@
         {
           "condition": "new",
           "price": 4050000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -770,10 +795,11 @@
         {
           "condition": "uk-used",
           "price": 3200000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -800,10 +826,11 @@
         {
           "condition": "new",
           "price": 3250000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -830,10 +857,11 @@
         {
           "condition": "new",
           "price": 3850000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -860,9 +888,10 @@
         {
           "condition": "uk-used",
           "price": 2900000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -889,10 +918,11 @@
         {
           "condition": "new",
           "price": 3000000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -919,10 +949,11 @@
         {
           "condition": "new",
           "price": 3300000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -949,10 +980,11 @@
         {
           "condition": "new",
           "price": 2200000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -979,9 +1011,10 @@
         {
           "condition": "uk-used",
           "price": 3100000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1008,10 +1041,11 @@
         {
           "condition": "new",
           "price": 3800000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1038,10 +1072,11 @@
         {
           "condition": "new",
           "price": 4050000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1068,10 +1103,11 @@
         {
           "condition": "new",
           "price": 4250000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1098,9 +1134,10 @@
         {
           "condition": "uk-used",
           "price": 3967500,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1127,10 +1164,11 @@
         {
           "condition": "new",
           "price": 3400000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1157,10 +1195,11 @@
         {
           "condition": "uk-used",
           "price": 3507500,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1187,10 +1226,11 @@
         {
           "condition": "new",
           "price": 2600000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1217,10 +1257,11 @@
         {
           "condition": "new",
           "price": 2800000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1247,9 +1288,10 @@
         {
           "condition": "uk-used",
           "price": 3162500,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1276,10 +1318,11 @@
         {
           "condition": "new",
           "price": 2400000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1306,10 +1349,11 @@
         {
           "condition": "new",
           "price": 2500000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc"
+          "source": "gc",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1336,10 +1380,11 @@
         {
           "condition": "uk-used",
           "price": 2645000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1366,17 +1411,19 @@
         {
           "condition": "new",
           "price": 5850000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 3450000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1403,17 +1450,19 @@
         {
           "condition": "new",
           "price": 2550000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 2400000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1440,10 +1489,11 @@
         {
           "condition": "uk-used",
           "price": 1530000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1470,10 +1520,11 @@
         {
           "condition": "uk-used",
           "price": 1700000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1500,10 +1551,11 @@
         {
           "condition": "uk-used",
           "price": 2200000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1530,10 +1582,11 @@
         {
           "condition": "uk-used",
           "price": 2000000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1560,10 +1613,11 @@
         {
           "condition": "uk-used",
           "price": 1280000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1590,10 +1644,11 @@
         {
           "condition": "uk-used",
           "price": 980000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1620,10 +1675,11 @@
         {
           "condition": "uk-used",
           "price": 2012500,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1650,10 +1706,11 @@
         {
           "condition": "uk-used",
           "price": 1400000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1680,10 +1737,11 @@
         {
           "condition": "uk-used",
           "price": 1380000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1710,10 +1768,11 @@
         {
           "condition": "uk-used",
           "price": 750000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1740,10 +1799,11 @@
         {
           "condition": "uk-used",
           "price": 1250000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1770,10 +1830,11 @@
         {
           "condition": "uk-used",
           "price": 1207500,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1800,10 +1861,11 @@
         {
           "condition": "uk-used",
           "price": 1069500,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1830,10 +1892,11 @@
         {
           "condition": "uk-used",
           "price": 900000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1860,10 +1923,11 @@
         {
           "condition": "uk-used",
           "price": 500000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1890,10 +1954,11 @@
         {
           "condition": "uk-used",
           "price": 700000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1920,10 +1985,11 @@
         {
           "condition": "uk-used",
           "price": 700000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1950,10 +2016,11 @@
         {
           "condition": "uk-used",
           "price": 310000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -1980,10 +2047,11 @@
         {
           "condition": "uk-used",
           "price": 260000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -2010,10 +2078,11 @@
         {
           "condition": "uk-used",
           "price": 220000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -2040,10 +2109,11 @@
         {
           "condition": "uk-used",
           "price": 180000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -2070,10 +2140,11 @@
         {
           "condition": "uk-used",
           "price": 120000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -2100,10 +2171,11 @@
         {
           "condition": "uk-used",
           "price": 430000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -2130,10 +2202,11 @@
         {
           "condition": "uk-used",
           "price": 340000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "essimu"
+          "source": "essimu",
+          "stock_quantity": 5
         }
       ],
       "images": [
@@ -2163,9 +2236,10 @@
         {
           "condition": "new",
           "price": 17000000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -2192,9 +2266,10 @@
         {
           "condition": "new",
           "price": 17000000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -2221,9 +2296,10 @@
         {
           "condition": "new",
           "price": 40000000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -2250,10 +2326,11 @@
         {
           "condition": "new",
           "price": 18000000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "hub-mac"
+          "source": "hub-mac",
+          "stock_quantity": 5
         }
       ]
     },
@@ -2280,10 +2357,11 @@
         {
           "condition": "new",
           "price": 16550000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc-mac"
+          "source": "gc-mac",
+          "stock_quantity": 5
         }
       ]
     },
@@ -2310,10 +2388,11 @@
         {
           "condition": "new",
           "price": 10150000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc-mac"
+          "source": "gc-mac",
+          "stock_quantity": 5
         }
       ]
     },
@@ -2340,10 +2419,11 @@
         {
           "condition": "new",
           "price": 8550000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc-mac"
+          "source": "gc-mac",
+          "stock_quantity": 5
         }
       ]
     },
@@ -2370,10 +2450,11 @@
         {
           "condition": "new",
           "price": 7450000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc-mac"
+          "source": "gc-mac",
+          "stock_quantity": 5
         }
       ]
     },
@@ -2400,10 +2481,11 @@
         {
           "condition": "new",
           "price": 8200000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc-mac"
+          "source": "gc-mac",
+          "stock_quantity": 5
         }
       ]
     },
@@ -2430,9 +2512,10 @@
         {
           "condition": "new",
           "price": 8700000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -2459,10 +2542,11 @@
         {
           "condition": "new",
           "price": 7150000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc-mac"
+          "source": "gc-mac",
+          "stock_quantity": 5
         }
       ]
     },
@@ -2489,10 +2573,11 @@
         {
           "condition": "new",
           "price": 5750000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc-mac"
+          "source": "gc-mac",
+          "stock_quantity": 5
         }
       ]
     },
@@ -2519,10 +2604,11 @@
         {
           "condition": "new",
           "price": 3850000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc-mac"
+          "source": "gc-mac",
+          "stock_quantity": 5
         }
       ]
     },
@@ -2549,10 +2635,11 @@
         {
           "condition": "new",
           "price": 3450000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc-mac"
+          "source": "gc-mac",
+          "stock_quantity": 5
         }
       ]
     },
@@ -2579,16 +2666,18 @@
         {
           "condition": "new",
           "price": 14500000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 10200000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -2615,16 +2704,18 @@
         {
           "condition": "new",
           "price": 11500000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 8000000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -2651,16 +2742,18 @@
         {
           "condition": "new",
           "price": 7300000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 6200000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -2687,16 +2780,18 @@
         {
           "condition": "new",
           "price": 8200000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 5800000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -2723,16 +2818,18 @@
         {
           "condition": "new",
           "price": 6200000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 4400000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -2759,16 +2856,18 @@
         {
           "condition": "new",
           "price": 5200000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 3600000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -2795,9 +2894,10 @@
         {
           "condition": "uk-used",
           "price": 3000000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -2824,9 +2924,10 @@
         {
           "condition": "uk-used",
           "price": 2200000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -2853,9 +2954,10 @@
         {
           "condition": "new",
           "price": 14000000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -2882,9 +2984,10 @@
         {
           "condition": "new",
           "price": 6710000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -2911,9 +3014,10 @@
         {
           "condition": "new",
           "price": 6710000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -2940,9 +3044,10 @@
         {
           "condition": "new",
           "price": 21030000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -2969,16 +3074,18 @@
         {
           "condition": "new",
           "price": 8200000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 5800000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -3005,16 +3112,18 @@
         {
           "condition": "new",
           "price": 3800000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 2600000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -3041,16 +3150,18 @@
         {
           "condition": "new",
           "price": 6200000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 4400000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -3077,10 +3188,11 @@
         {
           "condition": "new",
           "price": 6250000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "hub-ipad"
+          "source": "hub-ipad",
+          "stock_quantity": 5
         }
       ]
     },
@@ -3107,10 +3219,11 @@
         {
           "condition": "new",
           "price": 5280000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "hub-ipad"
+          "source": "hub-ipad",
+          "stock_quantity": 5
         }
       ]
     },
@@ -3137,10 +3250,11 @@
         {
           "condition": "new",
           "price": 5350000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "hub-ipad"
+          "source": "hub-ipad",
+          "stock_quantity": 5
         }
       ]
     },
@@ -3167,10 +3281,11 @@
         {
           "condition": "new",
           "price": 4480000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "hub-ipad"
+          "source": "hub-ipad",
+          "stock_quantity": 5
         }
       ]
     },
@@ -3197,17 +3312,19 @@
         {
           "condition": "new",
           "price": 4600000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc-ipad"
+          "source": "gc-ipad",
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 4000000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -3234,16 +3351,18 @@
         {
           "condition": "new",
           "price": 4400000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 3000000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -3270,9 +3389,10 @@
         {
           "condition": "new",
           "price": 5960000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -3299,10 +3419,11 @@
         {
           "condition": "new",
           "price": 3750000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "dondolo"
+          "source": "dondolo",
+          "stock_quantity": 5
         }
       ]
     },
@@ -3329,16 +3450,18 @@
         {
           "condition": "new",
           "price": 3800000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 2600000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -3365,16 +3488,18 @@
         {
           "condition": "new",
           "price": 3000000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 2000000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -3401,9 +3526,10 @@
         {
           "condition": "new",
           "price": 4500000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -3430,17 +3556,19 @@
         {
           "condition": "new",
           "price": 2300000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc-ipad"
+          "source": "gc-ipad",
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 2200000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -3467,10 +3595,11 @@
         {
           "condition": "new",
           "price": 2200000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc-ipad"
+          "source": "gc-ipad",
+          "stock_quantity": 5
         }
       ]
     },
@@ -3497,10 +3626,11 @@
         {
           "condition": "new",
           "price": 2650000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc-ipad"
+          "source": "gc-ipad",
+          "stock_quantity": 5
         }
       ]
     },
@@ -3527,17 +3657,19 @@
         {
           "condition": "new",
           "price": 1850000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "hub-ipad"
+          "source": "hub-ipad",
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 1200000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -3564,9 +3696,10 @@
         {
           "condition": "uk-used",
           "price": 850000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -3593,9 +3726,10 @@
         {
           "condition": "uk-used",
           "price": 1400000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -3622,9 +3756,10 @@
         {
           "condition": "uk-used",
           "price": 1600000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -3651,10 +3786,11 @@
         {
           "condition": "new",
           "price": 980000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc-audio"
+          "source": "gc-audio",
+          "stock_quantity": 5
         }
       ]
     },
@@ -3681,10 +3817,11 @@
         {
           "condition": "new",
           "price": 750000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "hub-audio"
+          "source": "hub-audio",
+          "stock_quantity": 5
         }
       ]
     },
@@ -3711,10 +3848,11 @@
         {
           "condition": "new",
           "price": 850000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc-audio"
+          "source": "gc-audio",
+          "stock_quantity": 5
         }
       ]
     },
@@ -3741,16 +3879,18 @@
         {
           "condition": "new",
           "price": 750000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 500000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -3777,17 +3917,19 @@
         {
           "condition": "new",
           "price": 750000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc-audio"
+          "source": "gc-audio",
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 400000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -3814,17 +3956,19 @@
         {
           "condition": "new",
           "price": 550000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc-audio"
+          "source": "gc-audio",
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 280000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -3851,17 +3995,19 @@
         {
           "condition": "new",
           "price": 1900000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc-audio"
+          "source": "gc-audio",
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 1200000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -3888,9 +4034,10 @@
         {
           "condition": "uk-used",
           "price": 280000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -3917,10 +4064,11 @@
         {
           "condition": "new",
           "price": 1950000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc-watch"
+          "source": "gc-watch",
+          "stock_quantity": 5
         }
       ]
     },
@@ -3947,10 +4095,11 @@
         {
           "condition": "new",
           "price": 3600000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc-watch"
+          "source": "gc-watch",
+          "stock_quantity": 5
         }
       ]
     },
@@ -3977,10 +4126,11 @@
         {
           "condition": "new",
           "price": 2850000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc-watch"
+          "source": "gc-watch",
+          "stock_quantity": 5
         }
       ]
     },
@@ -4007,17 +4157,19 @@
         {
           "condition": "new",
           "price": 2550000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc-watch"
+          "source": "gc-watch",
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 1900000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -4044,10 +4196,11 @@
         {
           "condition": "new",
           "price": 1680000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc-watch"
+          "source": "gc-watch",
+          "stock_quantity": 5
         }
       ]
     },
@@ -4074,16 +4227,18 @@
         {
           "condition": "new",
           "price": 1600000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 1100000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -4110,10 +4265,11 @@
         {
           "condition": "new",
           "price": 1200000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "gc-watch"
+          "source": "gc-watch",
+          "stock_quantity": 5
         }
       ]
     },
@@ -4140,16 +4296,18 @@
         {
           "condition": "new",
           "price": 780000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 520000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -4176,16 +4334,18 @@
         {
           "condition": "new",
           "price": 1400000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 950000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -4212,10 +4372,11 @@
         {
           "condition": "new",
           "price": 200000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "accessory-guide"
+          "source": "accessory-guide",
+          "stock_quantity": 5
         }
       ]
     },
@@ -4242,10 +4403,11 @@
         {
           "condition": "new",
           "price": 150000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "accessory-guide"
+          "source": "accessory-guide",
+          "stock_quantity": 5
         }
       ]
     },
@@ -4272,10 +4434,11 @@
         {
           "condition": "new",
           "price": 520000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "accessory-guide"
+          "source": "accessory-guide",
+          "stock_quantity": 5
         }
       ]
     },
@@ -4302,10 +4465,11 @@
         {
           "condition": "new",
           "price": 250000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "accessory-guide"
+          "source": "accessory-guide",
+          "stock_quantity": 5
         }
       ]
     },
@@ -4332,10 +4496,11 @@
         {
           "condition": "new",
           "price": 250000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "accessory-guide"
+          "source": "accessory-guide",
+          "stock_quantity": 5
         }
       ]
     },
@@ -4362,9 +4527,10 @@
         {
           "condition": "new",
           "price": 80000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -4391,9 +4557,10 @@
         {
           "condition": "new",
           "price": 150000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -4420,9 +4587,10 @@
         {
           "condition": "new",
           "price": 240000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -4449,10 +4617,11 @@
         {
           "condition": "new",
           "price": 200000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "accessory-guide"
+          "source": "accessory-guide",
+          "stock_quantity": 5
         }
       ]
     },
@@ -4479,9 +4648,10 @@
         {
           "condition": "new",
           "price": 35000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -4508,9 +4678,10 @@
         {
           "condition": "new",
           "price": 70000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -4537,9 +4708,10 @@
         {
           "condition": "new",
           "price": 80000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -4566,9 +4738,10 @@
         {
           "condition": "new",
           "price": 90000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -4595,9 +4768,10 @@
         {
           "condition": "new",
           "price": 25000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -4624,10 +4798,11 @@
         {
           "condition": "new",
           "price": 650000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "accessory-guide"
+          "source": "accessory-guide",
+          "stock_quantity": 5
         }
       ]
     },
@@ -4654,9 +4829,10 @@
         {
           "condition": "new",
           "price": 95000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -4683,17 +4859,19 @@
         {
           "condition": "new",
           "price": 1600000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
           "deal": false,
-          "source": "accessory-guide"
+          "source": "accessory-guide",
+          "stock_quantity": 5
         },
         {
           "condition": "uk-used",
           "price": 250000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     },
@@ -4720,9 +4898,10 @@
         {
           "condition": "new",
           "price": 160000,
-          "stock": "unknown",
+          "stock": "in_stock",
           "price_confirmed": true,
-          "deal": false
+          "deal": false,
+          "stock_quantity": 5
         }
       ]
     }
