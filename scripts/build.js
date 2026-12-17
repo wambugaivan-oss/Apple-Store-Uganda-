@@ -359,6 +359,7 @@ function renderRepairDetailPage(page) {
   let html = read('repair-detail.html');
   html = html.replace(/<title>[\s\S]*?<\/title>/, '<title>' + esc(title) + '</title>');
   html = html.replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + esc(description) + '">');
+  html = html.replace('<meta name="robots" content="noindex,follow">', '<meta name="robots" content="index,follow,max-image-preview:large">');
   const start = html.indexOf('<script>\n(function(){');
   if (start >= 0) {
     const end = html.indexOf('</script>', start);
