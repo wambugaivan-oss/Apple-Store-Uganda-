@@ -93,7 +93,7 @@ jobs:
           const blogFiles = fs.readdirSync('blog').filter(file => file.endsWith('.html'));
           for (const file of ['apple-products-uganda-blog.html', ...blogFiles.map(file => 'blog/' + file)]) {
             if (!fs.existsSync(file)) throw new Error('Missing blog page: ' + file);
-            if (!sitemap.includes('/' + file.replace(/^blog\\//, 'blog/'))) throw new Error('Blog page missing from sitemap: ' + file);
+            if (!sitemap.includes('/' + file)) throw new Error('Blog page missing from sitemap: ' + file);
             const html = fs.readFileSync(file, 'utf8');
             if (!/<link rel="canonical" href="https:\/\/appleuganda\.store\//.test(html)) throw new Error(file + ': missing canonical URL');
             if (!/<meta name="robots" content="index,follow,max-image-preview:large">/.test(html)) throw new Error(file + ': missing indexable directive');
