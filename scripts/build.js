@@ -19,6 +19,8 @@ const write = (f, s) => fs.writeFileSync(path.join(root, f), s.replace(/\n*$/, '
 const site = JSON.parse(read('data/site.json'));
 const products = JSON.parse(read('data/products.json')).products;
 const repairs = JSON.parse(read('data/repairs.json'));
+const BUSINESS = site.url + '/#business';
+const WEBSITE = site.url + '/#website';
 
 function fail(msg) { console.error('Build stopped: ' + msg); process.exit(1); }
 
@@ -379,8 +381,6 @@ fs.mkdirSync(path.join(root, 'repair-details'), { recursive: true });
 repairDetailPages.forEach(renderRepairDetailPage);
 
 /* ───── Structured data ───── */
-const BUSINESS = site.url + '/#business';
-const WEBSITE = site.url + '/#website';
 
 function business() {
   const node = {
