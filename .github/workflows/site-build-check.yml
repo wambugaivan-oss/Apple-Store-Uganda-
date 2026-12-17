@@ -49,7 +49,12 @@ jobs:
             if (!/<h1 class="detail-title">[^<]+<\/h1>/.test(html)) throw new Error(file + ': missing visible product heading');
             const schemas = html.match(/<script[^>]*type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/g) || [];
             if (schemas.length !== 1) throw new Error(file + ': expected exactly one structured data block');
-            JSON.parse(schemas[0].replace(/^<script[^>]*>/, '').replace(/<\/script>$/, ''));
+            const productSchema = JSON.parse(schemas[0].replace(/^<script[^>]*>/, '').replace(/<\/script>$/, ''));
+            const productGraph = productSchema['@graph'] || [];
+            if (!productGraph.some(node => node['@id'] === 'https://appleuganda.store/#business')) throw new Error(file + ': missing shared business entity');
+            if (!productGraph.some(node => node['@type'] === 'Product' || node['@type'] === 'ProductGroup')) throw new Error(file + ': missing Product/ProductGroup structured data');
+            if (/inventoryLevel/.test(schemas[0])) throw new Error(file + ': must not publish unverified stock counts');
+            if (!/<meta name="description" content=".{40,}"/.test(html)) throw new Error(file + ': missing useful product meta description');
             if (html.includes('Loading product details')) throw new Error(file + ': generic loading content was not replaced');
             if (!sitemap.includes('/products/' + file)) throw new Error(file + ': not listed in sitemap');
           }
@@ -63,7 +68,10 @@ jobs:
             if (!html.includes('data-repair-model=') || !html.includes('data-repair-part=')) throw new Error(file + ': missing repair identity');
             const schemas = html.match(/<script[^>]*type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/g) || [];
             if (schemas.length !== 1) throw new Error(file + ': expected exactly one structured data block');
-            JSON.parse(schemas[0].replace(/^<script[^>]*>/, '').replace(/<\/script>$/, ''));
+            const repairSchema = JSON.parse(schemas[0].replace(/^<script[^>]*>/, '').replace(/<\/script>$/, ''));
+            const repairGraph = repairSchema['@graph'] || [];
+            if (!repairGraph.some(node => node['@id'] === 'https://appleuganda.store/#business')) throw new Error(file + ': missing shared business entity');
+            if (!repairGraph.some(node => node['@type'] === 'Service')) throw new Error(file + ': missing Service structured data');
             if (!sitemap.includes(url)) throw new Error(file + ': not listed in sitemap');
           }
           const productRedirects = config.redirects.filter(r => r.source === '/item.html');
@@ -82,7 +90,13 @@ jobs:
             const html = fs.readFileSync(file, 'utf8');
             if (!/<meta name="robots" content="noindex,follow">/.test(html)) throw new Error(file + ': generic legacy endpoint must be noindex');
           }
-          console.log('Verified ' + productFiles.length + ' product pages, ' + repairFiles.length + ' repair pages, and ' + config.redirects.length + ' redirects.');
+          const analytics = fs.readFileSync('assets/js/app.js', 'utf8');
+          for (const eventName of ['view_item','add_to_cart','begin_checkout','whatsapp_click','generate_lead','phone_click']) {
+            if (!analytics.includes("'" + eventName + "'")) throw new Error('Missing GA4 event hook: ' + eventName);
+          }
+          const site = JSON.parse(fs.readFileSync('data/site.json', 'utf8'));
+          if (!site.url || site.url !== 'https://appleuganda.store') throw new Error('Unexpected canonical site URL');
+          console.log('Verified ' + productFiles.length + ' product pages, ' + repairFiles.length + ' repair pages, ' + config.redirects.length + ' redirects and GA4 event hooks.');
           NODE
       - name: Check patch whitespace
         run: git diff --check
