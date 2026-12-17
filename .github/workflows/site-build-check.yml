@@ -43,6 +43,8 @@ jobs:
           for (const file of productFiles) {
             const html = fs.readFileSync(path.join('products', file), 'utf8');
             if (!/<title>[^<]+<\/title>/.test(html)) throw new Error(file + ': missing product title');
+            if (!/<meta name="robots" content="index,follow,max-image-preview:large">/.test(html)) throw new Error(file + ': missing indexable image-preview directive');
+            if (!/<html lang="en-UG">/.test(html)) throw new Error(file + ': missing Uganda English document language');
             if (!/<link rel="canonical" href="https:\/\/appleuganda\.store\/products\//.test(html)) throw new Error(file + ': missing static canonical');
             if (!/<h1 class="detail-title">[^<]+<\/h1>/.test(html)) throw new Error(file + ': missing visible product heading');
             const schemas = html.match(/<script[^>]*type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/g) || [];
@@ -55,6 +57,8 @@ jobs:
             const file = path.basename(url);
             const html = fs.readFileSync(path.join('repair-details', file), 'utf8');
             if (!/<title>[^<]+<\/title>/.test(html)) throw new Error(file + ': missing repair title');
+            if (!/<meta name="robots" content="index,follow,max-image-preview:large">/.test(html)) throw new Error(file + ': missing indexable image-preview directive');
+            if (!/<html lang="en-UG">/.test(html)) throw new Error(file + ': missing Uganda English document language');
             if (!html.includes('<link rel="canonical" href="https://appleuganda.store' + url + '">')) throw new Error(file + ': wrong repair canonical');
             if (!html.includes('data-repair-model=') || !html.includes('data-repair-part=')) throw new Error(file + ': missing repair identity');
             const schemas = html.match(/<script[^>]*type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/g) || [];
@@ -68,6 +72,16 @@ jobs:
           if (productRedirects.length !== products.filter(p => p.seoUrl).length) throw new Error('Legacy product redirect count mismatch');
           if (repairRedirects.length === 0 || repairRedirects.length > Object.keys(repairMap).length) throw new Error('Legacy repair redirect count is invalid');
           if (/item\.html\?id=|repair-detail\.html\?model=/.test(sitemap)) throw new Error('Legacy query URLs remain in sitemap');
+          const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\\/loc>/g)].map(m => m[1].replace(/&amp;/g, '&'));
+          if (new Set(sitemapUrls).size !== sitemapUrls.length) throw new Error('Sitemap contains duplicate URLs');
+          for (const value of sitemapUrls) {
+            const url = new URL(value);
+            if (url.origin !== 'https://appleuganda.store' || url.search || url.hash) throw new Error('Sitemap contains a non-canonical URL: ' + value);
+          }
+          for (const file of ['item.html','repair-detail.html']) {
+            const html = fs.readFileSync(file, 'utf8');
+            if (!/<meta name="robots" content="noindex,follow">/.test(html)) throw new Error(file + ': generic legacy endpoint must be noindex');
+          }
           console.log('Verified ' + productFiles.length + ' product pages, ' + repairFiles.length + ' repair pages, and ' + config.redirects.length + ' redirects.');
           NODE
       - name: Check patch whitespace
