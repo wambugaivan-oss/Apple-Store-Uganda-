@@ -158,7 +158,9 @@ write('assets/js/repair-data.js', banner + 'window.ASU_REPAIRS = ' + JSON.string
  * visible product copy and structured data before JavaScript runs.
  */
 function productText(p) {
-  return [p.description, p.specs, p.tag].filter(Boolean).join(' · ');
+  const storage = p.storage ? ' ' + p.storage : '';
+  const base = p.description || (p.name + storage + ' product listing from Apple Store Uganda in Kampala, Uganda. Confirm the exact configuration, condition, current availability and final price before purchase.');
+  return [base, p.specs, p.tag].filter(Boolean).join(' · ');
 }
 function productVariantUrl(url, item, variant) {
   const variantUrl = new URL(url);
@@ -175,9 +177,7 @@ function productOffer(p, v, url) {
       merchantReturnLink: site.url + '/terms.html' } };
   const availability = { in_stock: 'InStock', out_of_stock: 'OutOfStock', on_request: 'BackOrder' }[v.stock];
   if (availability) offer.availability = 'https://schema.org/' + availability;
-  if (Number.isInteger(v.stock_quantity) && v.stock_quantity >= 0) {
-    offer.inventoryLevel = { '@type': 'QuantitativeValue', value: v.stock_quantity };
-  }
+      // Exact stock counts are omitted until quantities can be verified live.
   return offer;
 }
 function productBuyingSections(page) {
@@ -299,6 +299,8 @@ function renderProductPage(page) {
     }
   }
   const graph = [
+    business(), websiteNode(),
+    { '@type': 'WebPage', '@id': url + '#webpage', url, name: title, description, isPartOf: { '@id': WEBSITE }, about: { '@id': BUSINESS } },
     { '@type': 'BreadcrumbList', '@id': url + '#breadcrumb', itemListElement: crumbs }
   ];
   if (productNode) graph.push(productNode);
@@ -326,6 +328,8 @@ function renderRepairDetailPage(page) {
   const priceText = page.price ? C.formatUGX(page.price) : (page.priceText || 'Ask for a quote');
   const description = page.model + ' ' + page.part + ' repair in Kampala. ' + (page.price ? 'Guide price ' + priceText + '.' : 'Price: ' + priceText + '.') + ' Confirm part availability, fitting and final price before booking.';
   const graph = [
+    business(), websiteNode(),
+    { '@type': 'WebPage', '@id': url + '#webpage', url, name: title, description, isPartOf: { '@id': WEBSITE }, about: { '@id': BUSINESS } },
     { '@type': 'BreadcrumbList', '@id': url + '#breadcrumb', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: site.url + '/' },
       { '@type': 'ListItem', position: 2, name: 'Repairs', item: site.url + '/repair-service.html' },
@@ -408,9 +412,7 @@ function productNodes(list, pageUrl) {
       };
       const availability = { in_stock: 'InStock', out_of_stock: 'OutOfStock', on_request: 'BackOrder' }[v.stock];
       if (availability) offer.availability = 'https://schema.org/' + availability;
-      if (Number.isInteger(v.stock_quantity) && v.stock_quantity >= 0) {
-        offer.inventoryLevel = { '@type': 'QuantitativeValue', value: v.stock_quantity };
-      }
+      // Exact stock counts are omitted until quantities can be verified live.
       return offer;
     });
     if (!offers.length || !p.images.length) return null;
