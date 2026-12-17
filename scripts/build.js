@@ -644,7 +644,10 @@ const itemDetailUrls = productPages.map((page) => page.path);
 const detailUrls = ['/apple-device-services-uganda.html','/apple-accessories-uganda.html','/repair-service.html','/terms.html'].concat(itemDetailUrls,
   allPages.flatMap((p) => (p.tables || []).flatMap((t) => t.rows.map((r) => r.href).filter(Boolean)))
 );
-const urls = [...new Set(['/', ...allPages.map((p) => p.path), ...detailUrls])];
+const blogUrls = ['/apple-products-uganda-blog.html', ...fs.readdirSync(path.join(root, 'blog'))
+  .filter((file) => file.endsWith('.html'))
+  .map((file) => '/blog/' + file)];
+const urls = [...new Set(['/', ...allPages.map((p) => p.path), ...detailUrls, ...blogUrls])];
 
 // XML text must be escaped separately from HTML. Repair-detail URLs contain query
 // parameters joined with "&", which must be encoded as "&amp;" in XML.
