@@ -217,11 +217,11 @@ function productBuyingSections(page) {
     ]
   };
   const related = {
-    iphone: [['iPhone prices','/iphones-uganda.html'],['Brand new iPhones','/brand-new-iphones-uganda.html'],['UK used iPhones','/uk-used-iphones-uganda.html']],
-    mac: [['MacBook prices','/macbooks-uganda.html'],['MacBook repairs','/macbook-repair-uganda.html']],
-    ipad: [['iPad prices','/ipads-uganda.html'],['iPad repairs','/ipad-repair-uganda.html']],
-    airpods: [['AirPods in Uganda','/airpods-uganda.html'],['Apple accessories','/apple-accessories-uganda.html']],
-    watch: [['Apple Watches','/apple-watch-uganda.html'],['Apple Watch repairs','/apple-watch-repair-uganda.html']],
+    iphone: [['iPhone prices','/iphones-uganda.html'],['Brand new iPhones','/brand-new-iphones-uganda.html'],['UK used iPhones','/uk-used-iphones-uganda.html'],['iPhone buying guide','/blog/buying-an-iphone-in-uganda-new-or-uk-used.html'],['Battery health buying guide','/blog/how-to-check-iphone-battery-health-before-buying.html']],
+    mac: [['MacBook prices','/macbooks-uganda.html'],['MacBook repairs','/macbook-repair-uganda.html'],['MacBook buying guide','/blog/macbook-buying-guide-for-ugandan-students-and-businesses.html']],
+    ipad: [['iPad prices','/ipads-uganda.html'],['iPad repairs','/ipad-repair-uganda.html'],['iPad buying guide','/blog/ipad-for-school-work-and-business-in-uganda.html']],
+    airpods: [['AirPods in Uganda','/airpods-uganda.html'],['Apple accessories','/apple-accessories-uganda.html'],['AirPods buying checks','/blog/how-to-check-airpods-before-buying.html']],
+    watch: [['Apple Watches','/apple-watch-uganda.html'],['Apple Watch repairs','/apple-watch-repair-uganda.html'],['Apple Watch buying guide','/blog/apple-watch-buying-guide-uganda.html']],
     accessory: [['Apple accessories','/apple-accessories-uganda.html'],['Browse Apple devices','/']]
   };
   const list = (checks[p.category] || checks.accessory).map((item) => '<li>' + esc(item) + '</li>').join('');
