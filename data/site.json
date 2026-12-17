@@ -9,7 +9,7 @@
   "street": "William Street",
   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kisa+Maria+William+Street+Kampala+Uganda",
   "googleSiteVerification": "MMtgqjg8LyjQGnbiL6awXiJKh3kJniG1yC9AWoKxS-w",
-  "gaMeasurementId": "",
+  "gaMeasurementId": "G-24MCHM210R",
   "supabaseUrl": "https://pltwyknlzupxrkvftude.supabase.co",
   "supabaseAnonKey": "sb_publishable_3nN3hmhE7lgYaQFQPv7INw_xyBG6T1z",
   "relatedStores": [
@@ -22,5 +22,5 @@
       "url": "https://tech-store-uganda.vercel.app/"
     }
   ],
-  "lastUpdated": "2026-12-12"
+  "lastUpdated": "2026-12-17"
 }
