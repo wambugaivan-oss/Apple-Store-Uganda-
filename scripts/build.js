@@ -244,7 +244,7 @@ function renderProductPage(page) {
   const isIphone = p.category === 'iphone';
   // Keep titles concise; the page heading and visible business identity carry the full detail.
   const title = page.name + (isIphone ? ' Price in Uganda' : ' in Uganda');
-  const description = 'Compare ' + page.name + ' options in Uganda. Confirm configuration, stock and final price with Apple Store Uganda in Kampala.';
+  const description = 'Check ' + page.name + ' price in Uganda, available storage and condition options. View listed UGX prices and confirm current stock and the final price with Apple Store Uganda in Kampala.';
   const allVariants = page.products.flatMap((item) => (item.variants || []).map((v) => ({ product: item, variant: v })));
   const variantsHtml = allVariants.map(({ product, variant }) => {
     const condition = C.CONDITION_LABEL[variant.condition] || variant.condition;
@@ -418,7 +418,7 @@ function productNodes(list, pageUrl) {
     if (!offers.length || !p.images.length) return null;
     const node = {
       '@type': 'Product', '@id': pageUrl + '#product-' + p.id, name: p.name + (p.storage ? ' ' + p.storage : ''),
-      brand: { '@type': 'Brand', name: p.brand }, description: p.description || p.specs, offers
+      brand: { '@type': 'Brand', name: p.brand }, description: productText(p), offers
     };
     if (p.images.length) node.image = p.images.map((u) => (u.startsWith('/') ? site.url + u : u));
     return node;
