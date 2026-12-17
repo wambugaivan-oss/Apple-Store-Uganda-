@@ -43,12 +43,26 @@
     if (gaId && window.gtag) window.gtag('event', name, params || {});
   }
 
+  /* Product detail views are measured only when GA4 is configured and a known product ID is present. */
+  var detailProductId = document.body.getAttribute('data-product-id');
+  if (detailProductId) {
+    var detailProduct = findProduct(detailProductId);
+    if (detailProduct) {
+      track('view_item', { currency: 'UGX', items: [{ item_id: detailProduct.id, item_name: detailProduct.name, item_category: detailProduct.category }] });
+    }
+  }
+
   document.addEventListener('click', function (e) {
     var link = e.target.closest ? e.target.closest('a[href^="https://wa.me/"]') : null;
     if (!link) return;
     var context = link.getAttribute('data-wa') || 'general';
     track('whatsapp_click', { context: context, item_id: link.getAttribute('data-product') || undefined });
-    if (context === 'repair') track('generate_lead', { lead_type: 'repair_enquiry' });
+    track('generate_lead', { lead_type: context });
+  });
+
+  document.addEventListener('click', function (e) {
+    var phoneLink = e.target.closest ? e.target.closest('a[href^="tel:"]') : null;
+    if (phoneLink) track('phone_click', { context: phoneLink.getAttribute('data-phone-context') || 'general' });
   });
 
   function openWhatsApp(message) {
