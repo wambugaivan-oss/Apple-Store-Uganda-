@@ -72,7 +72,7 @@ jobs:
           if (productRedirects.length !== products.filter(p => p.seoUrl).length) throw new Error('Legacy product redirect count mismatch');
           if (repairRedirects.length === 0 || repairRedirects.length > Object.keys(repairMap).length) throw new Error('Legacy repair redirect count is invalid');
           if (/item\.html\?id=|repair-detail\.html\?model=/.test(sitemap)) throw new Error('Legacy query URLs remain in sitemap');
-          const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].replace(/&amp;/g, '&'));
+          const sitemapUrls = sitemap.split('<loc>').slice(1).map(entry => entry.split('</loc>')[0].replace(/&amp;/g, '&'));
           if (new Set(sitemapUrls).size !== sitemapUrls.length) throw new Error('Sitemap contains duplicate URLs');
           for (const value of sitemapUrls) {
             const url = new URL(value);
