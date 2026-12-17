@@ -19,6 +19,9 @@ const write = (f, s) => fs.writeFileSync(path.join(root, f), s.replace(/\n*$/, '
 const site = JSON.parse(read('data/site.json'));
 const products = JSON.parse(read('data/products.json')).products;
 const repairs = JSON.parse(read('data/repairs.json'));
+const BUSINESS = site.url + '/#business';
+const WEBSITE = site.url + '/#website';
+const websiteNode = () => ({ '@type': 'WebSite', '@id': WEBSITE, name: site.name, url: site.url + '/', publisher: { '@id': BUSINESS }, inLanguage: 'en-UG' });
 
 function fail(msg) { console.error('Build stopped: ' + msg); process.exit(1); }
 
@@ -158,7 +161,9 @@ write('assets/js/repair-data.js', banner + 'window.ASU_REPAIRS = ' + JSON.string
  * visible product copy and structured data before JavaScript runs.
  */
 function productText(p) {
-  return [p.description, p.specs, p.tag].filter(Boolean).join(' · ');
+  const storage = p.storage ? ' ' + p.storage : '';
+  const base = p.description || (p.name + storage + ' product listing from Apple Store Uganda in Kampala, Uganda. Confirm the exact configuration, condition, current availability and final price before purchase.');
+  return [base, p.specs, p.tag].filter(Boolean).join(' · ');
 }
 function productVariantUrl(url, item, variant) {
   const variantUrl = new URL(url);
@@ -175,9 +180,7 @@ function productOffer(p, v, url) {
       merchantReturnLink: site.url + '/terms.html' } };
   const availability = { in_stock: 'InStock', out_of_stock: 'OutOfStock', on_request: 'BackOrder' }[v.stock];
   if (availability) offer.availability = 'https://schema.org/' + availability;
-  if (Number.isInteger(v.stock_quantity) && v.stock_quantity >= 0) {
-    offer.inventoryLevel = { '@type': 'QuantitativeValue', value: v.stock_quantity };
-  }
+      // Exact stock counts are omitted until quantities can be verified live.
   return offer;
 }
 function productBuyingSections(page) {
@@ -217,11 +220,11 @@ function productBuyingSections(page) {
     ]
   };
   const related = {
-    iphone: [['iPhone prices','/iphones-uganda.html'],['Brand new iPhones','/brand-new-iphones-uganda.html'],['UK used iPhones','/uk-used-iphones-uganda.html']],
-    mac: [['MacBook prices','/macbooks-uganda.html'],['MacBook repairs','/macbook-repair-uganda.html']],
-    ipad: [['iPad prices','/ipads-uganda.html'],['iPad repairs','/ipad-repair-uganda.html']],
-    airpods: [['AirPods in Uganda','/airpods-uganda.html'],['Apple accessories','/apple-accessories-uganda.html']],
-    watch: [['Apple Watches','/apple-watch-uganda.html'],['Apple Watch repairs','/apple-watch-repair-uganda.html']],
+    iphone: [['iPhone prices','/iphones-uganda.html'],['Brand new iPhones','/brand-new-iphones-uganda.html'],['UK used iPhones','/uk-used-iphones-uganda.html'],['iPhone buying guide','/blog/buying-an-iphone-in-uganda-new-or-uk-used.html'],['Battery health buying guide','/blog/how-to-check-iphone-battery-health-before-buying.html']],
+    mac: [['MacBook prices','/macbooks-uganda.html'],['MacBook repairs','/macbook-repair-uganda.html'],['MacBook buying guide','/blog/macbook-buying-guide-for-ugandan-students-and-businesses.html']],
+    ipad: [['iPad prices','/ipads-uganda.html'],['iPad repairs','/ipad-repair-uganda.html'],['iPad buying guide','/blog/ipad-for-school-work-and-business-in-uganda.html']],
+    airpods: [['AirPods in Uganda','/airpods-uganda.html'],['Apple accessories','/apple-accessories-uganda.html'],['AirPods buying checks','/blog/how-to-check-airpods-before-buying.html']],
+    watch: [['Apple Watches','/apple-watch-uganda.html'],['Apple Watch repairs','/apple-watch-repair-uganda.html'],['Apple Watch buying guide','/blog/apple-watch-buying-guide-uganda.html']],
     accessory: [['Apple accessories','/apple-accessories-uganda.html'],['Browse Apple devices','/']]
   };
   const list = (checks[p.category] || checks.accessory).map((item) => '<li>' + esc(item) + '</li>').join('');
@@ -244,7 +247,7 @@ function renderProductPage(page) {
   const isIphone = p.category === 'iphone';
   // Keep titles concise; the page heading and visible business identity carry the full detail.
   const title = page.name + (isIphone ? ' Price in Uganda' : ' in Uganda');
-  const description = 'Compare ' + page.name + ' options in Uganda. Confirm configuration, stock and final price with Apple Store Uganda in Kampala.';
+  const description = 'Check ' + page.name + ' price in Uganda, available storage and condition options. View listed UGX prices and confirm current stock and the final price with Apple Store Uganda in Kampala.';
   const allVariants = page.products.flatMap((item) => (item.variants || []).map((v) => ({ product: item, variant: v })));
   const variantsHtml = allVariants.map(({ product, variant }) => {
     const condition = C.CONDITION_LABEL[variant.condition] || variant.condition;
@@ -299,12 +302,15 @@ function renderProductPage(page) {
     }
   }
   const graph = [
+    business(), websiteNode(),
+    { '@type': 'WebPage', '@id': url + '#webpage', url, name: title, description, isPartOf: { '@id': WEBSITE }, about: { '@id': BUSINESS } },
     { '@type': 'BreadcrumbList', '@id': url + '#breadcrumb', itemListElement: crumbs }
   ];
   if (productNode) graph.push(productNode);
   let html = read('item.html');
   html = html.replace(/<title>[\s\S]*?<\/title>/, '<title>' + esc(title) + '</title>');
   html = html.replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + esc(description) + '">');
+  html = html.replace('<meta name="robots" content="noindex,follow">', '<meta name="robots" content="index,follow,max-image-preview:large">');
   html = html.replace(/<script src="\/assets\/js\/catalog-data\.js"><\/script>\s*<script>[\s\S]*?<\/script>/, '');
   html = html.replace('</head>', '<link rel="canonical" href="' + esc(url) + '"><meta property="og:title" content="' + esc(title) + '"><meta property="og:description" content="' + esc(description) + '"><meta property="og:url" content="' + esc(url) + '">' +
     (image ? '<meta property="og:image" content="' + esc(image.startsWith('/') ? site.url + image : image) + '">' : '') +
@@ -325,6 +331,8 @@ function renderRepairDetailPage(page) {
   const priceText = page.price ? C.formatUGX(page.price) : (page.priceText || 'Ask for a quote');
   const description = page.model + ' ' + page.part + ' repair in Kampala. ' + (page.price ? 'Guide price ' + priceText + '.' : 'Price: ' + priceText + '.') + ' Confirm part availability, fitting and final price before booking.';
   const graph = [
+    business(), websiteNode(),
+    { '@type': 'WebPage', '@id': url + '#webpage', url, name: title, description, isPartOf: { '@id': WEBSITE }, about: { '@id': BUSINESS } },
     { '@type': 'BreadcrumbList', '@id': url + '#breadcrumb', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: site.url + '/' },
       { '@type': 'ListItem', position: 2, name: 'Repairs', item: site.url + '/repair-service.html' },
@@ -358,6 +366,7 @@ function renderRepairDetailPage(page) {
   let html = read('repair-detail.html');
   html = html.replace(/<title>[\s\S]*?<\/title>/, '<title>' + esc(title) + '</title>');
   html = html.replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + esc(description) + '">');
+  html = html.replace('<meta name="robots" content="noindex,follow">', '<meta name="robots" content="index,follow,max-image-preview:large">');
   const start = html.indexOf('<script>\n(function(){');
   if (start >= 0) {
     const end = html.indexOf('</script>', start);
@@ -373,8 +382,6 @@ fs.mkdirSync(path.join(root, 'repair-details'), { recursive: true });
 repairDetailPages.forEach(renderRepairDetailPage);
 
 /* ───── Structured data ───── */
-const BUSINESS = site.url + '/#business';
-const WEBSITE = site.url + '/#website';
 
 function business() {
   const node = {
@@ -393,7 +400,6 @@ function business() {
   if (site.email) node.email = site.email;
   return node;
 }
-const websiteNode = () => ({ '@type': 'WebSite', '@id': WEBSITE, name: site.name, url: site.url + '/', publisher: { '@id': BUSINESS }, inLanguage: 'en-UG' });
 
 /* Offers are published only for prices the owner has marked as confirmed. */
 function productNodes(list, pageUrl) {
@@ -406,15 +412,13 @@ function productNodes(list, pageUrl) {
       };
       const availability = { in_stock: 'InStock', out_of_stock: 'OutOfStock', on_request: 'BackOrder' }[v.stock];
       if (availability) offer.availability = 'https://schema.org/' + availability;
-      if (Number.isInteger(v.stock_quantity) && v.stock_quantity >= 0) {
-        offer.inventoryLevel = { '@type': 'QuantitativeValue', value: v.stock_quantity };
-      }
+      // Exact stock counts are omitted until quantities can be verified live.
       return offer;
     });
     if (!offers.length || !p.images.length) return null;
     const node = {
       '@type': 'Product', '@id': pageUrl + '#product-' + p.id, name: p.name + (p.storage ? ' ' + p.storage : ''),
-      brand: { '@type': 'Brand', name: p.brand }, description: p.description || p.specs, offers
+      brand: { '@type': 'Brand', name: p.brand }, description: productText(p), offers
     };
     if (p.images.length) node.image = p.images.map((u) => (u.startsWith('/') ? site.url + u : u));
     return node;
@@ -577,7 +581,7 @@ ${page.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${a}</p></de
       : '<a href="/#sell" class="btn-ghost">Sell Your Device</a><a href="/#catalog" class="btn-ghost">Search All Products</a>';
 
   write(page.path.slice(1), `<!DOCTYPE html>
-<html lang="en">
+<html lang="en-UG">
 <head>
 <!-- Generated by scripts/build.js from scripts/pages.js -->
 ${P.head(site, page)}
@@ -623,7 +627,7 @@ ${P.bottom(site, { waMessage: page.wa })}
 /* ───── 404, sitemap, robots, database seed ───── */
 const notFound = { path: '/404.html', title: 'Page not found | Apple Store Uganda', description: 'The page you asked for could not be found.', noindex: true, graph: [websiteNode()] };
 write('404.html', `<!DOCTYPE html>
-<html lang="en">
+<html lang="en-UG">
 <head>
 ${P.head(site, notFound)}
 </head>
@@ -640,7 +644,10 @@ const itemDetailUrls = productPages.map((page) => page.path);
 const detailUrls = ['/apple-device-services-uganda.html','/apple-accessories-uganda.html','/repair-service.html','/terms.html'].concat(itemDetailUrls,
   allPages.flatMap((p) => (p.tables || []).flatMap((t) => t.rows.map((r) => r.href).filter(Boolean)))
 );
-const urls = [...new Set(['/', ...allPages.map((p) => p.path), ...detailUrls])];
+const blogUrls = ['/apple-products-uganda-blog.html', ...fs.readdirSync(path.join(root, 'blog'))
+  .filter((file) => file.endsWith('.html'))
+  .map((file) => '/blog/' + file)];
+const urls = [...new Set(['/', ...allPages.map((p) => p.path), ...detailUrls, ...blogUrls])];
 
 // XML text must be escaped separately from HTML. Repair-detail URLs contain query
 // parameters joined with "&", which must be encoded as "&amp;" in XML.
@@ -652,8 +659,8 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://w
   const absolute = site.url + u;
   let parsed;
   try { parsed = new URL(absolute); } catch (e) { fail('invalid sitemap URL: ' + absolute); }
-  if (!/^https?:$/.test(parsed.protocol) || parsed.origin !== siteOrigin || parsed.hash) {
-    fail('sitemap URL must be an absolute same-site HTTP(S) URL without a fragment: ' + absolute);
+  if (!/^https?:$/.test(parsed.protocol) || parsed.origin !== siteOrigin || parsed.hash || parsed.search) {
+    fail('sitemap URL must be an absolute same-site HTTP(S) canonical URL without a query or fragment: ' + absolute);
   }
   return `  <url>\n    <loc>${xmlEscape(absolute)}</loc>\n    <lastmod>${xmlEscape(site.lastUpdated)}</lastmod>\n  </url>`;
 }).join('\n')}\n</urlset>`;

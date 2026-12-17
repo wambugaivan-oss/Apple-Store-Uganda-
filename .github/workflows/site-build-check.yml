@@ -43,11 +43,18 @@ jobs:
           for (const file of productFiles) {
             const html = fs.readFileSync(path.join('products', file), 'utf8');
             if (!/<title>[^<]+<\/title>/.test(html)) throw new Error(file + ': missing product title');
+            if (!/<meta name="robots" content="index,follow,max-image-preview:large">/.test(html)) throw new Error(file + ': missing indexable image-preview directive');
+            if (!/<html lang="en-UG">/.test(html)) throw new Error(file + ': missing Uganda English document language');
             if (!/<link rel="canonical" href="https:\/\/appleuganda\.store\/products\//.test(html)) throw new Error(file + ': missing static canonical');
             if (!/<h1 class="detail-title">[^<]+<\/h1>/.test(html)) throw new Error(file + ': missing visible product heading');
             const schemas = html.match(/<script[^>]*type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/g) || [];
             if (schemas.length !== 1) throw new Error(file + ': expected exactly one structured data block');
-            JSON.parse(schemas[0].replace(/^<script[^>]*>/, '').replace(/<\/script>$/, ''));
+            const productSchema = JSON.parse(schemas[0].replace(/^<script[^>]*>/, '').replace(/<\/script>$/, ''));
+            const productGraph = productSchema['@graph'] || [];
+            if (!productGraph.some(node => node['@id'] === 'https://appleuganda.store/#business')) throw new Error(file + ': missing shared business entity');
+            if (!productGraph.some(node => node['@type'] === 'Product' || node['@type'] === 'ProductGroup')) throw new Error(file + ': missing Product/ProductGroup structured data');
+            if (/inventoryLevel/.test(schemas[0])) throw new Error(file + ': must not publish unverified stock counts');
+            if (!/<meta name="description" content=".{40,}"/.test(html)) throw new Error(file + ': missing useful product meta description');
             if (html.includes('Loading product details')) throw new Error(file + ': generic loading content was not replaced');
             if (!sitemap.includes('/products/' + file)) throw new Error(file + ': not listed in sitemap');
           }
@@ -55,11 +62,16 @@ jobs:
             const file = path.basename(url);
             const html = fs.readFileSync(path.join('repair-details', file), 'utf8');
             if (!/<title>[^<]+<\/title>/.test(html)) throw new Error(file + ': missing repair title');
+            if (!/<meta name="robots" content="index,follow,max-image-preview:large">/.test(html)) throw new Error(file + ': missing indexable image-preview directive');
+            if (!/<html lang="en-UG">/.test(html)) throw new Error(file + ': missing Uganda English document language');
             if (!html.includes('<link rel="canonical" href="https://appleuganda.store' + url + '">')) throw new Error(file + ': wrong repair canonical');
             if (!html.includes('data-repair-model=') || !html.includes('data-repair-part=')) throw new Error(file + ': missing repair identity');
             const schemas = html.match(/<script[^>]*type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/g) || [];
             if (schemas.length !== 1) throw new Error(file + ': expected exactly one structured data block');
-            JSON.parse(schemas[0].replace(/^<script[^>]*>/, '').replace(/<\/script>$/, ''));
+            const repairSchema = JSON.parse(schemas[0].replace(/^<script[^>]*>/, '').replace(/<\/script>$/, ''));
+            const repairGraph = repairSchema['@graph'] || [];
+            if (!repairGraph.some(node => node['@id'] === 'https://appleuganda.store/#business')) throw new Error(file + ': missing shared business entity');
+            if (!repairGraph.some(node => node['@type'] === 'Service')) throw new Error(file + ': missing Service structured data');
             if (!sitemap.includes(url)) throw new Error(file + ': not listed in sitemap');
           }
           const productRedirects = config.redirects.filter(r => r.source === '/item.html');
@@ -68,7 +80,31 @@ jobs:
           if (productRedirects.length !== products.filter(p => p.seoUrl).length) throw new Error('Legacy product redirect count mismatch');
           if (repairRedirects.length === 0 || repairRedirects.length > Object.keys(repairMap).length) throw new Error('Legacy repair redirect count is invalid');
           if (/item\.html\?id=|repair-detail\.html\?model=/.test(sitemap)) throw new Error('Legacy query URLs remain in sitemap');
-          console.log('Verified ' + productFiles.length + ' product pages, ' + repairFiles.length + ' repair pages, and ' + config.redirects.length + ' redirects.');
+          const sitemapUrls = sitemap.split('<loc>').slice(1).map(entry => entry.split('</loc>')[0].replace(/&amp;/g, '&'));
+          if (new Set(sitemapUrls).size !== sitemapUrls.length) throw new Error('Sitemap contains duplicate URLs');
+          for (const value of sitemapUrls) {
+            const url = new URL(value);
+            if (url.origin !== 'https://appleuganda.store' || url.search || url.hash) throw new Error('Sitemap contains a non-canonical URL: ' + value);
+          }
+          for (const file of ['item.html','repair-detail.html']) {
+            const html = fs.readFileSync(file, 'utf8');
+            if (!/<meta name="robots" content="noindex,follow">/.test(html)) throw new Error(file + ': generic legacy endpoint must be noindex');
+          }
+          const blogFiles = fs.readdirSync('blog').filter(file => file.endsWith('.html'));
+          for (const file of ['apple-products-uganda-blog.html', ...blogFiles.map(file => 'blog/' + file)]) {
+            if (!fs.existsSync(file)) throw new Error('Missing blog page: ' + file);
+            if (!sitemap.includes('/' + file)) throw new Error('Blog page missing from sitemap: ' + file);
+            const html = fs.readFileSync(file, 'utf8');
+            if (!/<link rel="canonical" href="https:\/\/appleuganda\.store\//.test(html)) throw new Error(file + ': missing canonical URL');
+            if (!/<meta name="robots" content="index,follow,max-image-preview:large">/.test(html)) throw new Error(file + ': missing indexable directive');
+          }
+          const analytics = fs.readFileSync('assets/js/app.js', 'utf8');
+          for (const eventName of ['view_item','add_to_cart','begin_checkout','whatsapp_click','generate_lead','phone_click']) {
+            if (!analytics.includes("'" + eventName + "'")) throw new Error('Missing GA4 event hook: ' + eventName);
+          }
+          const site = JSON.parse(fs.readFileSync('data/site.json', 'utf8'));
+          if (!site.url || site.url !== 'https://appleuganda.store') throw new Error('Unexpected canonical site URL');
+          console.log('Verified ' + productFiles.length + ' product pages, ' + repairFiles.length + ' repair pages, ' + config.redirects.length + ' redirects and GA4 event hooks.');
           NODE
       - name: Check patch whitespace
         run: git diff --check

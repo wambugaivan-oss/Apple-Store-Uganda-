@@ -43,8 +43,11 @@ function head(site, page) {
     `<title>${esc(page.title)}</title>`,
     `<meta name="description" content="${esc(page.description)}">`
   ];
-  if (page.noindex) lines.push('<meta name="robots" content="noindex">');
-  else lines.push(`<link rel="canonical" href="${esc(url)}">`);
+  if (page.noindex) lines.push('<meta name="robots" content="noindex,follow">');
+  else {
+    lines.push('<meta name="robots" content="index,follow,max-image-preview:large">');
+    lines.push(`<link rel="canonical" href="${esc(url)}">`);
+  }
   if (page.path === '/' && site.googleSiteVerification) {
     lines.push(`<meta name="google-site-verification" content="${esc(site.googleSiteVerification)}">`);
   }
