@@ -21,6 +21,7 @@ const products = JSON.parse(read('data/products.json')).products;
 const repairs = JSON.parse(read('data/repairs.json'));
 const BUSINESS = site.url + '/#business';
 const WEBSITE = site.url + '/#website';
+const websiteNode = () => ({ '@type': 'WebSite', '@id': WEBSITE, name: site.name, url: site.url + '/', publisher: { '@id': BUSINESS }, inLanguage: 'en-UG' });
 
 function fail(msg) { console.error('Build stopped: ' + msg); process.exit(1); }
 
@@ -399,7 +400,6 @@ function business() {
   if (site.email) node.email = site.email;
   return node;
 }
-const websiteNode = () => ({ '@type': 'WebSite', '@id': WEBSITE, name: site.name, url: site.url + '/', publisher: { '@id': BUSINESS }, inLanguage: 'en-UG' });
 
 /* Offers are published only for prices the owner has marked as confirmed. */
 function productNodes(list, pageUrl) {
