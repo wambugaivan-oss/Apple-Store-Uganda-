@@ -286,7 +286,11 @@ function renderIphone(current){
   {'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Home','item':'https://appleuganda.store/'},{'@type':'ListItem','position':2,'name':'iPhones in Uganda','item':'https://appleuganda.store/iphones-uganda.html'},{'@type':'ListItem','position':3,'name':model+' price in Uganda','item':canonical}]}
  ];
  if(variants.length){
-  var productGroup={'@context':'https://schema.org','@type':'ProductGroup','@id':canonical+'#product-group','url':canonical,'name':model,'description':desc,'productGroupID':model.toLowerCase().replace(/[^a-z0-9]+/g,'-'),'brand':{'@type':'Brand','name':'Apple'},'variesBy':['https://schema.org/size','https://schema.org/itemCondition'],'hasVariant':variants};
+  // Declare only dimensions that are actually present on every variant.
+  // Older models such as iPhone 13 have no catalogue storage-size field.
+  var variesBy=['https://schema.org/itemCondition'];
+  if(variants.length&&variants.every(function(variant){return typeof variant.size==='string'&&variant.size.trim();}))variesBy.unshift('https://schema.org/size');
+  var productGroup={'@context':'https://schema.org','@type':'ProductGroup','@id':canonical+'#product-group','url':canonical,'name':model,'description':desc,'productGroupID':model.toLowerCase().replace(/[^a-z0-9]+/g,'-'),'brand':{'@type':'Brand','name':'Apple'},'variesBy':variesBy,'hasVariant':variants};
   if(groupImages.length)productGroup.image=groupImages;
   graph.unshift(productGroup);
  }
