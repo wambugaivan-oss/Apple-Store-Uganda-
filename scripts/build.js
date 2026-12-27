@@ -72,7 +72,18 @@ for (const page of productPages) {
   if (!slug || usedProductSlugs.has(slug)) slug = slug + '-' + page.primary.id.toLowerCase();
   usedProductSlugs.add(slug);
   page.path = '/products/' + slug + '.html';
-  page.products.forEach((p) => { p.seoUrl = page.path; });
+  page.products.forEach((p) => { p.modelSeoUrl = page.path; });
+}
+// Each catalogue record (including every iPhone storage SKU) gets its own
+// permanent HTML URL and canonical. The model overview pages above remain
+// available as useful comparison pages; individual product cards point here.
+const skuProductPages = products.map((p) => {
+  const label = p.name + (p.storage ? ' ' + p.storage : '');
+  const slug = slugify(label + '-' + p.id);
+  const page = { primary: p, products: [p], name: label, path: '/products/' + slug + '.html' };
+  p.seoUrl = page.path;
+  return page;
+});
 }
 
 /* ───── Browser data files ───── */
@@ -253,7 +264,9 @@ function renderProductPage(page) {
     const condition = C.CONDITION_LABEL[variant.condition] || variant.condition;
     const price = C.validPrice(variant.price) ? C.formatUGX(variant.price) : 'Price on request';
     const storage = product.storage ? ' · ' + product.storage : '';
-    return '<li><strong>' + esc(condition) + esc(storage) + ':</strong> ' + esc(price) + '</li>';
+    const skuLink = page.products.length > 1 && product.seoUrl
+      ? ' <a href="' + esc(product.seoUrl) + '">View this exact product</a>' : '';
+    return '<li><strong>' + esc(condition) + esc(storage) + ':</strong> ' + esc(price) + skuLink + '</li>';
   }).join('');
   const facts = productText(p);
   const image = p.images && p.images.length ? p.images[0] : '';
@@ -269,7 +282,9 @@ function renderProductPage(page) {
     { '@type': 'ListItem', position: 3, name: page.name, item: url }
   ];
   let productNode = null;
-  if (isIphone) {
+  if (isIphone && page.products.length > 1) {
+    // Model overview: expose priced configurations as ProductGroup variants.
+    // Each underlying catalogue SKU also has its own standalone Product page.
     // Only include variants with an owner-confirmed selling price. Guide prices
     // remain visible on the page but must not create invalid Product rich results.
     const hasVariant = page.products.flatMap((item) => item.variants.flatMap((v) => {
@@ -298,6 +313,7 @@ function renderProductPage(page) {
       productNode = { '@type': 'Product', '@id': url + '#product', url, name: page.name,
         sku: p.id, brand: { '@type': 'Brand', name: p.brand || 'Apple' },
         description: facts || description, category: p.category, offers };
+      if (p.storage) productNode.additionalProperty = [{ '@type': 'PropertyValue', name: 'Storage', value: p.storage }];
       if (image) productNode.image = [image.startsWith('/') ? site.url + image : image];
     }
   }
@@ -322,6 +338,7 @@ function renderProductPage(page) {
 }
 fs.mkdirSync(path.join(root, 'products'), { recursive: true });
 productPages.forEach(renderProductPage);
+skuProductPages.forEach(renderProductPage);
 
 
 /* ───── Pre-render priced repair detail pages ───── */
@@ -647,7 +664,7 @@ const detailUrls = ['/apple-device-services-uganda.html','/apple-accessories-uga
 const blogUrls = ['/apple-products-uganda-blog.html', ...fs.readdirSync(path.join(root, 'blog'))
   .filter((file) => file.endsWith('.html'))
   .map((file) => '/blog/' + file)];
-const urls = [...new Set(['/', ...allPages.map((p) => p.path), ...detailUrls, ...blogUrls])];
+const urls = [...new Set(['/', ...allPages.map((p) => p.path), ...productPages.map((p) => p.path), ...skuProductPages.map((p) => p.path), ...detailUrls, ...blogUrls])];
 
 // XML text must be escaped separately from HTML. Repair-detail URLs contain query
 // parameters joined with "&", which must be encoded as "&amp;" in XML.
@@ -698,4 +715,4 @@ on conflict do nothing;`);
 
 require('./extra-pages').build({ root, site, products, repairs, partials: P, catalog: C });
 
-console.log(`Built homepage, ${pages.length} landing pages, ${modelPages.length} iPhone repair pages, sitemap (${urls.length} URLs) and ${rows.length} seed rows from ${products.length} products.`);
+console.log(`Built homepage, ${pages.length} landing pages, ${modelPages.length} iPhone repair pages, ${productPages.length} model overview pages, ${skuProductPages.length} individual product pages, sitemap (${urls.length} URLs) and ${rows.length} seed rows from ${products.length} products.`);
