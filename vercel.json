@@ -27,7 +27,7 @@
           "value": "ip18pm-256gb"
         }
       ],
-      "destination": "/products/iphone-18-pro-max.html",
+      "destination": "/products/iphone-18-pro-max-256gb-ip18pm-256gb.html",
       "statusCode": 301
     },
     {
@@ -39,7 +39,7 @@
           "value": "ip18pm-512gb"
         }
       ],
-      "destination": "/products/iphone-18-pro-max.html",
+      "destination": "/products/iphone-18-pro-max-512gb-ip18pm-512gb.html",
       "statusCode": 301
     },
     {
@@ -51,7 +51,7 @@
           "value": "ip18pm-1tb"
         }
       ],
-      "destination": "/products/iphone-18-pro-max.html",
+      "destination": "/products/iphone-18-pro-max-1tb-ip18pm-1tb.html",
       "statusCode": 301
     },
     {
@@ -63,7 +63,7 @@
           "value": "ip18pm-2tb"
         }
       ],
-      "destination": "/products/iphone-18-pro-max.html",
+      "destination": "/products/iphone-18-pro-max-2tb-ip18pm-2tb.html",
       "statusCode": 301
     },
     {
@@ -75,7 +75,7 @@
           "value": "ip18p-256gb"
         }
       ],
-      "destination": "/products/iphone-18-pro.html",
+      "destination": "/products/iphone-18-pro-256gb-ip18p-256gb.html",
       "statusCode": 301
     },
     {
@@ -87,7 +87,7 @@
           "value": "ip18p-512gb"
         }
       ],
-      "destination": "/products/iphone-18-pro.html",
+      "destination": "/products/iphone-18-pro-512gb-ip18p-512gb.html",
       "statusCode": 301
     },
     {
@@ -99,7 +99,7 @@
           "value": "ip18p-1tb"
         }
       ],
-      "destination": "/products/iphone-18-pro.html",
+      "destination": "/products/iphone-18-pro-1tb-ip18p-1tb.html",
       "statusCode": 301
     },
     {
@@ -111,7 +111,7 @@
           "value": "ipduo-256gb"
         }
       ],
-      "destination": "/products/iphone-duo.html",
+      "destination": "/products/iphone-duo-256gb-ipduo-256gb.html",
       "statusCode": 301
     },
     {
@@ -123,7 +123,7 @@
           "value": "ipduo-512gb"
         }
       ],
-      "destination": "/products/iphone-duo.html",
+      "destination": "/products/iphone-duo-512gb-ipduo-512gb.html",
       "statusCode": 301
     },
     {
@@ -135,7 +135,7 @@
           "value": "ip17pm-256gb"
         }
       ],
-      "destination": "/products/iphone-17-pro-max.html",
+      "destination": "/products/iphone-17-pro-max-256gb-ip17pm-256gb.html",
       "statusCode": 301
     },
     {
@@ -147,7 +147,7 @@
           "value": "ip17pm-512gb"
         }
       ],
-      "destination": "/products/iphone-17-pro-max.html",
+      "destination": "/products/iphone-17-pro-max-512gb-ip17pm-512gb.html",
       "statusCode": 301
     },
     {
@@ -159,7 +159,7 @@
           "value": "ip17pm-1tb"
         }
       ],
-      "destination": "/products/iphone-17-pro-max.html",
+      "destination": "/products/iphone-17-pro-max-1tb-ip17pm-1tb.html",
       "statusCode": 301
     },
     {
@@ -171,7 +171,7 @@
           "value": "ip17p-256gb"
         }
       ],
-      "destination": "/products/iphone-17-pro.html",
+      "destination": "/products/iphone-17-pro-256gb-ip17p-256gb.html",
       "statusCode": 301
     },
     {
@@ -183,7 +183,7 @@
           "value": "ip17p-512gb"
         }
       ],
-      "destination": "/products/iphone-17-pro.html",
+      "destination": "/products/iphone-17-pro-512gb-ip17p-512gb.html",
       "statusCode": 301
     },
     {
@@ -195,7 +195,7 @@
           "value": "ip17p-1tb"
         }
       ],
-      "destination": "/products/iphone-17-pro.html",
+      "destination": "/products/iphone-17-pro-1tb-ip17p-1tb.html",
       "statusCode": 301
     },
     {
@@ -207,7 +207,7 @@
           "value": "ipair-256gb"
         }
       ],
-      "destination": "/products/iphone-air.html",
+      "destination": "/products/iphone-air-256gb-ipair-256gb.html",
       "statusCode": 301
     },
     {
@@ -219,7 +219,7 @@
           "value": "ipair-512gb"
         }
       ],
-      "destination": "/products/iphone-air.html",
+      "destination": "/products/iphone-air-512gb-ipair-512gb.html",
       "statusCode": 301
     },
     {
@@ -231,7 +231,7 @@
           "value": "ip17-256gb"
         }
       ],
-      "destination": "/products/iphone-17.html",
+      "destination": "/products/iphone-17-256gb-ip17-256gb.html",
       "statusCode": 301
     },
     {
@@ -243,7 +243,7 @@
           "value": "ip17-512gb"
         }
       ],
-      "destination": "/products/iphone-17.html",
+      "destination": "/products/iphone-17-512gb-ip17-512gb.html",
       "statusCode": 301
     },
     {
@@ -255,7 +255,7 @@
           "value": "ip17e-256gb"
         }
       ],
-      "destination": "/products/iphone-17e.html",
+      "destination": "/products/iphone-17e-256gb-ip17e-256gb.html",
       "statusCode": 301
     },
     {
@@ -267,7 +267,7 @@
           "value": "ip16pm-256gb"
         }
       ],
-      "destination": "/products/iphone-16-pro-max.html",
+      "destination": "/products/iphone-16-pro-max-256gb-ip16pm-256gb.html",
       "statusCode": 301
     },
     {
@@ -279,7 +279,7 @@
           "value": "ip16pm-512gb"
         }
       ],
-      "destination": "/products/iphone-16-pro-max.html",
+      "destination": "/products/iphone-16-pro-max-512gb-ip16pm-512gb.html",
       "statusCode": 301
     },
     {
@@ -291,7 +291,7 @@
           "value": "ip16pm-1tb"
         }
       ],
-      "destination": "/products/iphone-16-pro-max.html",
+      "destination": "/products/iphone-16-pro-max-1tb-ip16pm-1tb.html",
       "statusCode": 301
     },
     {
@@ -303,7 +303,7 @@
           "value": "ip16pm"
         }
       ],
-      "destination": "/products/iphone-16-pro-max.html",
+      "destination": "/products/iphone-16-pro-max-ip16pm.html",
       "statusCode": 301
     },
     {
@@ -315,7 +315,7 @@
           "value": "ip16p-256gb"
         }
       ],
-      "destination": "/products/iphone-16-pro.html",
+      "destination": "/products/iphone-16-pro-256gb-ip16p-256gb.html",
       "statusCode": 301
     },
     {
@@ -327,7 +327,7 @@
           "value": "ip16p"
         }
       ],
-      "destination": "/products/iphone-16-pro.html",
+      "destination": "/products/iphone-16-pro-ip16p.html",
       "statusCode": 301
     },
     {
@@ -339,7 +339,7 @@
           "value": "ip16plus-128gb"
         }
       ],
-      "destination": "/products/iphone-16-plus.html",
+      "destination": "/products/iphone-16-plus-128gb-ip16plus-128gb.html",
       "statusCode": 301
     },
     {
@@ -351,7 +351,7 @@
           "value": "ip16plus-256gb"
         }
       ],
-      "destination": "/products/iphone-16-plus.html",
+      "destination": "/products/iphone-16-plus-256gb-ip16plus-256gb.html",
       "statusCode": 301
     },
     {
@@ -363,7 +363,7 @@
           "value": "ip16plus"
         }
       ],
-      "destination": "/products/iphone-16-plus.html",
+      "destination": "/products/iphone-16-plus-ip16plus.html",
       "statusCode": 301
     },
     {
@@ -375,7 +375,7 @@
           "value": "ip16-128gb"
         }
       ],
-      "destination": "/products/iphone-16.html",
+      "destination": "/products/iphone-16-128gb-ip16-128gb.html",
       "statusCode": 301
     },
     {
@@ -387,7 +387,7 @@
           "value": "ip16-256gb"
         }
       ],
-      "destination": "/products/iphone-16.html",
+      "destination": "/products/iphone-16-256gb-ip16-256gb.html",
       "statusCode": 301
     },
     {
@@ -399,7 +399,7 @@
           "value": "ip16e"
         }
       ],
-      "destination": "/products/iphone-16e.html",
+      "destination": "/products/iphone-16e-ip16e.html",
       "statusCode": 301
     },
     {
@@ -411,7 +411,7 @@
           "value": "ip16"
         }
       ],
-      "destination": "/products/iphone-16.html",
+      "destination": "/products/iphone-16-ip16.html",
       "statusCode": 301
     },
     {
@@ -423,7 +423,7 @@
           "value": "ip15pm-256gb"
         }
       ],
-      "destination": "/products/iphone-15-pro-max.html",
+      "destination": "/products/iphone-15-pro-max-256gb-ip15pm-256gb.html",
       "statusCode": 301
     },
     {
@@ -435,7 +435,7 @@
           "value": "ip15pm-512gb"
         }
       ],
-      "destination": "/products/iphone-15-pro-max.html",
+      "destination": "/products/iphone-15-pro-max-512gb-ip15pm-512gb.html",
       "statusCode": 301
     },
     {
@@ -447,7 +447,7 @@
           "value": "ip15pm-1tb"
         }
       ],
-      "destination": "/products/iphone-15-pro-max.html",
+      "destination": "/products/iphone-15-pro-max-1tb-ip15pm-1tb.html",
       "statusCode": 301
     },
     {
@@ -459,7 +459,7 @@
           "value": "ip15pm"
         }
       ],
-      "destination": "/products/iphone-15-pro-max.html",
+      "destination": "/products/iphone-15-pro-max-ip15pm.html",
       "statusCode": 301
     },
     {
@@ -471,7 +471,7 @@
           "value": "ip15p-256gb"
         }
       ],
-      "destination": "/products/iphone-15-pro.html",
+      "destination": "/products/iphone-15-pro-256gb-ip15p-256gb.html",
       "statusCode": 301
     },
     {
@@ -483,7 +483,7 @@
           "value": "ip15p"
         }
       ],
-      "destination": "/products/iphone-15-pro.html",
+      "destination": "/products/iphone-15-pro-ip15p.html",
       "statusCode": 301
     },
     {
@@ -495,7 +495,7 @@
           "value": "ip15plus-128gb"
         }
       ],
-      "destination": "/products/iphone-15-plus.html",
+      "destination": "/products/iphone-15-plus-128gb-ip15plus-128gb.html",
       "statusCode": 301
     },
     {
@@ -507,7 +507,7 @@
           "value": "ip15plus-256gb"
         }
       ],
-      "destination": "/products/iphone-15-plus.html",
+      "destination": "/products/iphone-15-plus-256gb-ip15plus-256gb.html",
       "statusCode": 301
     },
     {
@@ -519,7 +519,7 @@
           "value": "ip15plus"
         }
       ],
-      "destination": "/products/iphone-15-plus.html",
+      "destination": "/products/iphone-15-plus-ip15plus.html",
       "statusCode": 301
     },
     {
@@ -531,7 +531,7 @@
           "value": "ip15-128gb"
         }
       ],
-      "destination": "/products/iphone-15.html",
+      "destination": "/products/iphone-15-128gb-ip15-128gb.html",
       "statusCode": 301
     },
     {
@@ -543,7 +543,7 @@
           "value": "ip15-256gb"
         }
       ],
-      "destination": "/products/iphone-15.html",
+      "destination": "/products/iphone-15-256gb-ip15-256gb.html",
       "statusCode": 301
     },
     {
@@ -555,7 +555,7 @@
           "value": "ip15"
         }
       ],
-      "destination": "/products/iphone-15.html",
+      "destination": "/products/iphone-15-ip15.html",
       "statusCode": 301
     },
     {
@@ -567,7 +567,7 @@
           "value": "ip14pm"
         }
       ],
-      "destination": "/products/iphone-14-pro-max.html",
+      "destination": "/products/iphone-14-pro-max-ip14pm.html",
       "statusCode": 301
     },
     {
@@ -579,7 +579,7 @@
           "value": "ip14p"
         }
       ],
-      "destination": "/products/iphone-14-pro.html",
+      "destination": "/products/iphone-14-pro-ip14p.html",
       "statusCode": 301
     },
     {
@@ -591,7 +591,7 @@
           "value": "ip14"
         }
       ],
-      "destination": "/products/iphone-14.html",
+      "destination": "/products/iphone-14-ip14.html",
       "statusCode": 301
     },
     {
@@ -603,7 +603,7 @@
           "value": "ip14plus"
         }
       ],
-      "destination": "/products/iphone-14-plus.html",
+      "destination": "/products/iphone-14-plus-ip14plus.html",
       "statusCode": 301
     },
     {
@@ -615,7 +615,7 @@
           "value": "ip13pm"
         }
       ],
-      "destination": "/products/iphone-13-pro-max.html",
+      "destination": "/products/iphone-13-pro-max-ip13pm.html",
       "statusCode": 301
     },
     {
@@ -627,7 +627,7 @@
           "value": "ip13p"
         }
       ],
-      "destination": "/products/iphone-13-pro.html",
+      "destination": "/products/iphone-13-pro-ip13p.html",
       "statusCode": 301
     },
     {
@@ -639,7 +639,7 @@
           "value": "ip13"
         }
       ],
-      "destination": "/products/iphone-13.html",
+      "destination": "/products/iphone-13-ip13.html",
       "statusCode": 301
     },
     {
@@ -651,7 +651,7 @@
           "value": "ip13mini"
         }
       ],
-      "destination": "/products/iphone-13-mini.html",
+      "destination": "/products/iphone-13-mini-ip13mini.html",
       "statusCode": 301
     },
     {
@@ -663,7 +663,7 @@
           "value": "ip12pm"
         }
       ],
-      "destination": "/products/iphone-12-pro-max.html",
+      "destination": "/products/iphone-12-pro-max-ip12pm.html",
       "statusCode": 301
     },
     {
@@ -675,7 +675,7 @@
           "value": "ip12p"
         }
       ],
-      "destination": "/products/iphone-12-pro.html",
+      "destination": "/products/iphone-12-pro-ip12p.html",
       "statusCode": 301
     },
     {
@@ -687,7 +687,7 @@
           "value": "ip12"
         }
       ],
-      "destination": "/products/iphone-12.html",
+      "destination": "/products/iphone-12-ip12.html",
       "statusCode": 301
     },
     {
@@ -699,7 +699,7 @@
           "value": "ip12mini"
         }
       ],
-      "destination": "/products/iphone-12-mini.html",
+      "destination": "/products/iphone-12-mini-ip12mini.html",
       "statusCode": 301
     },
     {
@@ -711,7 +711,7 @@
           "value": "ip11pm"
         }
       ],
-      "destination": "/products/iphone-11-pro-max.html",
+      "destination": "/products/iphone-11-pro-max-ip11pm.html",
       "statusCode": 301
     },
     {
@@ -723,7 +723,7 @@
           "value": "ip11p"
         }
       ],
-      "destination": "/products/iphone-11-pro.html",
+      "destination": "/products/iphone-11-pro-ip11p.html",
       "statusCode": 301
     },
     {
@@ -735,7 +735,7 @@
           "value": "ip11"
         }
       ],
-      "destination": "/products/iphone-11.html",
+      "destination": "/products/iphone-11-ip11.html",
       "statusCode": 301
     },
     {
@@ -747,7 +747,7 @@
           "value": "ipxsmax"
         }
       ],
-      "destination": "/products/iphone-xs-max.html",
+      "destination": "/products/iphone-xs-max-ipxsmax.html",
       "statusCode": 301
     },
     {
@@ -759,7 +759,7 @@
           "value": "ipxs"
         }
       ],
-      "destination": "/products/iphone-xs.html",
+      "destination": "/products/iphone-xs-ipxs.html",
       "statusCode": 301
     },
     {
@@ -771,7 +771,7 @@
           "value": "ipxr"
         }
       ],
-      "destination": "/products/iphone-xr.html",
+      "destination": "/products/iphone-xr-ipxr.html",
       "statusCode": 301
     },
     {
@@ -783,7 +783,7 @@
           "value": "ipx"
         }
       ],
-      "destination": "/products/iphone-x.html",
+      "destination": "/products/iphone-x-ipx.html",
       "statusCode": 301
     },
     {
@@ -795,7 +795,7 @@
           "value": "ip8plus"
         }
       ],
-      "destination": "/products/iphone-8-plus.html",
+      "destination": "/products/iphone-8-plus-ip8plus.html",
       "statusCode": 301
     },
     {
@@ -807,7 +807,7 @@
           "value": "ip8"
         }
       ],
-      "destination": "/products/iphone-8.html",
+      "destination": "/products/iphone-8-ip8.html",
       "statusCode": 301
     },
     {
@@ -819,7 +819,7 @@
           "value": "ip7plus"
         }
       ],
-      "destination": "/products/iphone-7-plus.html",
+      "destination": "/products/iphone-7-plus-ip7plus.html",
       "statusCode": 301
     },
     {
@@ -831,7 +831,19 @@
           "value": "ip7"
         }
       ],
-      "destination": "/products/iphone-7.html",
+      "destination": "/products/iphone-7-ip7.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/item.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "ip6s"
+        }
+      ],
+      "destination": "/products/iphone-6s-ip6s.html",
       "statusCode": 301
     },
     {
@@ -843,7 +855,7 @@
           "value": "ipse3"
         }
       ],
-      "destination": "/products/iphone-se-3rd-gen.html",
+      "destination": "/products/iphone-se-3rd-gen-ipse3.html",
       "statusCode": 301
     },
     {
@@ -855,7 +867,7 @@
           "value": "ipse2"
         }
       ],
-      "destination": "/products/iphone-se-2nd-gen.html",
+      "destination": "/products/iphone-se-2nd-gen-ipse2.html",
       "statusCode": 301
     },
     {
@@ -867,7 +879,7 @@
           "value": "mbp14m6"
         }
       ],
-      "destination": "/products/macbook-pro-14-m6.html",
+      "destination": "/products/macbook-pro-14-m6-mbp14m6.html",
       "statusCode": 301
     },
     {
@@ -879,7 +891,7 @@
           "value": "mbp14oled"
         }
       ],
-      "destination": "/products/macbook-pro-14-oled-m5-pro-m5-max.html",
+      "destination": "/products/macbook-pro-14-oled-m5-pro-m5-max-mbp14oled.html",
       "statusCode": 301
     },
     {
@@ -891,7 +903,7 @@
           "value": "mbp16oled"
         }
       ],
-      "destination": "/products/macbook-pro-16-oled-m5-pro-m5-max.html",
+      "destination": "/products/macbook-pro-16-oled-m5-pro-m5-max-mbp16oled.html",
       "statusCode": 301
     },
     {
@@ -903,7 +915,7 @@
           "value": "mbpm5max"
         }
       ],
-      "destination": "/products/macbook-pro-m5-max-2tb.html",
+      "destination": "/products/macbook-pro-m5-max-2tb-mbpm5max.html",
       "statusCode": 301
     },
     {
@@ -915,7 +927,7 @@
           "value": "mbp16m5pro"
         }
       ],
-      "destination": "/products/macbook-pro-16-m5-pro-2tb.html",
+      "destination": "/products/macbook-pro-16-m5-pro-2tb-mbp16m5pro.html",
       "statusCode": 301
     },
     {
@@ -927,7 +939,7 @@
           "value": "mbp14m5pro"
         }
       ],
-      "destination": "/products/macbook-pro-14-m5-pro-1tb.html",
+      "destination": "/products/macbook-pro-14-m5-pro-1tb-mbp14m5pro.html",
       "statusCode": 301
     },
     {
@@ -939,7 +951,7 @@
           "value": "mbp14m5-1tb"
         }
       ],
-      "destination": "/products/macbook-pro-14-m5-1tb.html",
+      "destination": "/products/macbook-pro-14-m5-1tb-mbp14m5-1tb.html",
       "statusCode": 301
     },
     {
@@ -951,7 +963,7 @@
           "value": "mbp14m5-512gb"
         }
       ],
-      "destination": "/products/macbook-pro-14-m5-512gb.html",
+      "destination": "/products/macbook-pro-14-m5-512gb-mbp14m5-512gb.html",
       "statusCode": 301
     },
     {
@@ -963,7 +975,7 @@
           "value": "mbp14m4pro"
         }
       ],
-      "destination": "/products/macbook-pro-14-m4-pro-512gb.html",
+      "destination": "/products/macbook-pro-14-m4-pro-512gb-mbp14m4pro.html",
       "statusCode": 301
     },
     {
@@ -975,7 +987,7 @@
           "value": "mba15m5"
         }
       ],
-      "destination": "/products/macbook-air-15-m5.html",
+      "destination": "/products/macbook-air-15-m5-mba15m5.html",
       "statusCode": 301
     },
     {
@@ -987,7 +999,7 @@
           "value": "mba13m5-1tb"
         }
       ],
-      "destination": "/products/macbook-air-13-m5-1tb.html",
+      "destination": "/products/macbook-air-13-m5-1tb-mba13m5-1tb.html",
       "statusCode": 301
     },
     {
@@ -999,7 +1011,7 @@
           "value": "mba13m5-512gb"
         }
       ],
-      "destination": "/products/macbook-air-13-m5-512gb.html",
+      "destination": "/products/macbook-air-13-m5-512gb-mba13m5-512gb.html",
       "statusCode": 301
     },
     {
@@ -1011,7 +1023,7 @@
           "value": "mbneo-512gb"
         }
       ],
-      "destination": "/products/macbook-neo-512gb.html",
+      "destination": "/products/macbook-neo-512gb-mbneo-512gb.html",
       "statusCode": 301
     },
     {
@@ -1023,7 +1035,7 @@
           "value": "mbneo-256gb"
         }
       ],
-      "destination": "/products/macbook-neo-256gb.html",
+      "destination": "/products/macbook-neo-256gb-mbneo-256gb.html",
       "statusCode": 301
     },
     {
@@ -1035,7 +1047,7 @@
           "value": "mbp16m4max"
         }
       ],
-      "destination": "/products/macbook-pro-16-m4-max-1tb.html",
+      "destination": "/products/macbook-pro-16-m4-max-1tb-mbp16m4max.html",
       "statusCode": 301
     },
     {
@@ -1047,7 +1059,7 @@
           "value": "mbp16m4pro"
         }
       ],
-      "destination": "/products/macbook-pro-16-m4-pro-512gb.html",
+      "destination": "/products/macbook-pro-16-m4-pro-512gb-mbp16m4pro.html",
       "statusCode": 301
     },
     {
@@ -1059,7 +1071,7 @@
           "value": "mbp14m4"
         }
       ],
-      "destination": "/products/macbook-pro-14-m4-512gb.html",
+      "destination": "/products/macbook-pro-14-m4-512gb-mbp14m4.html",
       "statusCode": 301
     },
     {
@@ -1071,7 +1083,7 @@
           "value": "mbp14m3pro"
         }
       ],
-      "destination": "/products/macbook-pro-14-m3-pro-512gb.html",
+      "destination": "/products/macbook-pro-14-m3-pro-512gb-mbp14m3pro.html",
       "statusCode": 301
     },
     {
@@ -1083,7 +1095,7 @@
           "value": "mba15m3"
         }
       ],
-      "destination": "/products/macbook-air-15-m3-256gb.html",
+      "destination": "/products/macbook-air-15-m3-256gb-mba15m3.html",
       "statusCode": 301
     },
     {
@@ -1095,7 +1107,7 @@
           "value": "mba13m3"
         }
       ],
-      "destination": "/products/macbook-air-13-m3-256gb.html",
+      "destination": "/products/macbook-air-13-m3-256gb-mba13m3.html",
       "statusCode": 301
     },
     {
@@ -1107,7 +1119,7 @@
           "value": "mba13m2"
         }
       ],
-      "destination": "/products/macbook-air-13-m2-256gb.html",
+      "destination": "/products/macbook-air-13-m2-256gb-mba13m2.html",
       "statusCode": 301
     },
     {
@@ -1119,7 +1131,7 @@
           "value": "mba13m1"
         }
       ],
-      "destination": "/products/macbook-air-13-m1-256gb.html",
+      "destination": "/products/macbook-air-13-m1-256gb-mba13m1.html",
       "statusCode": 301
     },
     {
@@ -1131,7 +1143,7 @@
           "value": "imacm6"
         }
       ],
-      "destination": "/products/imac-24-m6.html",
+      "destination": "/products/imac-24-m6-imacm6.html",
       "statusCode": 301
     },
     {
@@ -1143,7 +1155,7 @@
           "value": "macminim6"
         }
       ],
-      "destination": "/products/mac-mini-m6.html",
+      "destination": "/products/mac-mini-m6-macminim6.html",
       "statusCode": 301
     },
     {
@@ -1155,7 +1167,7 @@
           "value": "macminim5pro"
         }
       ],
-      "destination": "/products/mac-mini-m5-pro.html",
+      "destination": "/products/mac-mini-m5-pro-macminim5pro.html",
       "statusCode": 301
     },
     {
@@ -1167,7 +1179,7 @@
           "value": "macstudio"
         }
       ],
-      "destination": "/products/mac-studio-m5-max-m5-ultra.html",
+      "destination": "/products/mac-studio-m5-max-m5-ultra-macstudio.html",
       "statusCode": 301
     },
     {
@@ -1179,7 +1191,7 @@
           "value": "imac24m4"
         }
       ],
-      "destination": "/products/imac-24-m4-256gb.html",
+      "destination": "/products/imac-24-m4-256gb-imac24m4.html",
       "statusCode": 301
     },
     {
@@ -1191,7 +1203,7 @@
           "value": "macminm4"
         }
       ],
-      "destination": "/products/mac-mini-m4-256gb.html",
+      "destination": "/products/mac-mini-m4-256gb-macminm4.html",
       "statusCode": 301
     },
     {
@@ -1203,7 +1215,7 @@
           "value": "macminm4pro"
         }
       ],
-      "destination": "/products/mac-mini-m4-pro-512gb.html",
+      "destination": "/products/mac-mini-m4-pro-512gb-macminm4pro.html",
       "statusCode": 301
     },
     {
@@ -1215,7 +1227,7 @@
           "value": "ipadpro13m5-512gb"
         }
       ],
-      "destination": "/products/ipad-pro-13-m5-512gb.html",
+      "destination": "/products/ipad-pro-13-m5-512gb-ipadpro13m5-512gb.html",
       "statusCode": 301
     },
     {
@@ -1227,7 +1239,7 @@
           "value": "ipadpro13m5-256gb"
         }
       ],
-      "destination": "/products/ipad-pro-13-m5-wi-fi-cellular-256gb.html",
+      "destination": "/products/ipad-pro-13-m5-wi-fi-cellular-256gb-ipadpro13m5-256gb.html",
       "statusCode": 301
     },
     {
@@ -1239,7 +1251,7 @@
           "value": "ipadpro11m5c"
         }
       ],
-      "destination": "/products/ipad-pro-11-m5-wi-fi-cellular-256gb.html",
+      "destination": "/products/ipad-pro-11-m5-wi-fi-cellular-256gb-ipadpro11m5c.html",
       "statusCode": 301
     },
     {
@@ -1251,7 +1263,7 @@
           "value": "ipadpro11m5"
         }
       ],
-      "destination": "/products/ipad-pro-11-m5-wi-fi-256gb.html",
+      "destination": "/products/ipad-pro-11-m5-wi-fi-256gb-ipadpro11m5.html",
       "statusCode": 301
     },
     {
@@ -1263,7 +1275,7 @@
           "value": "ipadpro13m4"
         }
       ],
-      "destination": "/products/ipad-pro-13-m4.html",
+      "destination": "/products/ipad-pro-13-m4-ipadpro13m4.html",
       "statusCode": 301
     },
     {
@@ -1275,7 +1287,7 @@
           "value": "ipadpro11m4"
         }
       ],
-      "destination": "/products/ipad-pro-11-m4.html",
+      "destination": "/products/ipad-pro-11-m4-ipadpro11m4.html",
       "statusCode": 301
     },
     {
@@ -1287,7 +1299,7 @@
           "value": "ipadair13m4"
         }
       ],
-      "destination": "/products/ipad-air-13-m4.html",
+      "destination": "/products/ipad-air-13-m4-ipadair13m4.html",
       "statusCode": 301
     },
     {
@@ -1299,7 +1311,7 @@
           "value": "ipadair11m4"
         }
       ],
-      "destination": "/products/ipad-air-11-m4-128gb.html",
+      "destination": "/products/ipad-air-11-m4-128gb-ipadair11m4.html",
       "statusCode": 301
     },
     {
@@ -1311,7 +1323,7 @@
           "value": "ipadair13m3"
         }
       ],
-      "destination": "/products/ipad-air-13-m3.html",
+      "destination": "/products/ipad-air-13-m3-ipadair13m3.html",
       "statusCode": 301
     },
     {
@@ -1323,7 +1335,7 @@
           "value": "ipadair11m3"
         }
       ],
-      "destination": "/products/ipad-air-11-m3.html",
+      "destination": "/products/ipad-air-11-m3-ipadair11m3.html",
       "statusCode": 301
     },
     {
@@ -1335,7 +1347,7 @@
           "value": "ipadminia20"
         }
       ],
-      "destination": "/products/ipad-mini-a20-pro.html",
+      "destination": "/products/ipad-mini-a20-pro-ipadminia20.html",
       "statusCode": 301
     },
     {
@@ -1347,7 +1359,7 @@
           "value": "ipadminiA17"
         }
       ],
-      "destination": "/products/ipad-mini-a17-pro.html",
+      "destination": "/products/ipad-mini-a17-pro-ipadminia17.html",
       "statusCode": 301
     },
     {
@@ -1359,7 +1371,7 @@
           "value": "ipad11-128gb"
         }
       ],
-      "destination": "/products/ipad-11th-gen-a16-128gb.html",
+      "destination": "/products/ipad-11th-gen-a16-128gb-ipad11-128gb.html",
       "statusCode": 301
     },
     {
@@ -1371,7 +1383,7 @@
           "value": "ipad11-256gb"
         }
       ],
-      "destination": "/products/ipad-11th-gen-a16-256gb.html",
+      "destination": "/products/ipad-11th-gen-a16-256gb-ipad11-256gb.html",
       "statusCode": 301
     },
     {
@@ -1383,7 +1395,7 @@
           "value": "ipad10"
         }
       ],
-      "destination": "/products/ipad-10th-gen.html",
+      "destination": "/products/ipad-10th-gen-ipad10.html",
       "statusCode": 301
     },
     {
@@ -1395,7 +1407,7 @@
           "value": "ipad9"
         }
       ],
-      "destination": "/products/ipad-9th-gen-64gb.html",
+      "destination": "/products/ipad-9th-gen-64gb-ipad9.html",
       "statusCode": 301
     },
     {
@@ -1407,7 +1419,7 @@
           "value": "ipadmini6"
         }
       ],
-      "destination": "/products/ipad-mini-6th-gen.html",
+      "destination": "/products/ipad-mini-6th-gen-ipadmini6.html",
       "statusCode": 301
     },
     {
@@ -1419,7 +1431,7 @@
           "value": "ipadairs5"
         }
       ],
-      "destination": "/products/ipad-air-5th-gen-m1.html",
+      "destination": "/products/ipad-air-5th-gen-m1-ipadairs5.html",
       "statusCode": 301
     },
     {
@@ -1431,7 +1443,7 @@
           "value": "airpodspro3"
         }
       ],
-      "destination": "/products/airpods-pro-3.html",
+      "destination": "/products/airpods-pro-3-airpodspro3.html",
       "statusCode": 301
     },
     {
@@ -1443,7 +1455,7 @@
           "value": "airpods5"
         }
       ],
-      "destination": "/products/airpods-5.html",
+      "destination": "/products/airpods-5-airpods5.html",
       "statusCode": 301
     },
     {
@@ -1455,7 +1467,7 @@
           "value": "airpods5w"
         }
       ],
-      "destination": "/products/airpods-5-with-wireless-charging-case.html",
+      "destination": "/products/airpods-5-with-wireless-charging-case-airpods5w.html",
       "statusCode": 301
     },
     {
@@ -1467,7 +1479,7 @@
           "value": "airpodspro2"
         }
       ],
-      "destination": "/products/airpods-pro-2-usb-c.html",
+      "destination": "/products/airpods-pro-2-usb-c-airpodspro2.html",
       "statusCode": 301
     },
     {
@@ -1479,7 +1491,7 @@
           "value": "airpods4anc"
         }
       ],
-      "destination": "/products/airpods-4-anc.html",
+      "destination": "/products/airpods-4-anc-airpods4anc.html",
       "statusCode": 301
     },
     {
@@ -1491,7 +1503,7 @@
           "value": "airpods4"
         }
       ],
-      "destination": "/products/airpods-4.html",
+      "destination": "/products/airpods-4-airpods4.html",
       "statusCode": 301
     },
     {
@@ -1503,7 +1515,7 @@
           "value": "airpodsmax"
         }
       ],
-      "destination": "/products/airpods-max-2024.html",
+      "destination": "/products/airpods-max-2024-airpodsmax.html",
       "statusCode": 301
     },
     {
@@ -1515,7 +1527,7 @@
           "value": "airpods3"
         }
       ],
-      "destination": "/products/airpods-3rd-gen.html",
+      "destination": "/products/airpods-3rd-gen-airpods3.html",
       "statusCode": 301
     },
     {
@@ -1527,7 +1539,7 @@
           "value": "aws12"
         }
       ],
-      "destination": "/products/apple-watch-series-12-42mm.html",
+      "destination": "/products/apple-watch-series-12-42mm-aws12.html",
       "statusCode": 301
     },
     {
@@ -1539,7 +1551,7 @@
           "value": "awultra4"
         }
       ],
-      "destination": "/products/apple-watch-ultra-4.html",
+      "destination": "/products/apple-watch-ultra-4-awultra4.html",
       "statusCode": 301
     },
     {
@@ -1551,7 +1563,7 @@
           "value": "awultra3"
         }
       ],
-      "destination": "/products/apple-watch-ultra-3.html",
+      "destination": "/products/apple-watch-ultra-3-awultra3.html",
       "statusCode": 301
     },
     {
@@ -1563,7 +1575,7 @@
           "value": "awultra2"
         }
       ],
-      "destination": "/products/apple-watch-ultra-2.html",
+      "destination": "/products/apple-watch-ultra-2-awultra2.html",
       "statusCode": 301
     },
     {
@@ -1575,7 +1587,7 @@
           "value": "aws11"
         }
       ],
-      "destination": "/products/apple-watch-series-11-42mm.html",
+      "destination": "/products/apple-watch-series-11-42mm-aws11.html",
       "statusCode": 301
     },
     {
@@ -1587,7 +1599,7 @@
           "value": "aws10"
         }
       ],
-      "destination": "/products/apple-watch-series-10.html",
+      "destination": "/products/apple-watch-series-10-aws10.html",
       "statusCode": 301
     },
     {
@@ -1599,7 +1611,7 @@
           "value": "awse3"
         }
       ],
-      "destination": "/products/apple-watch-se-3-44mm.html",
+      "destination": "/products/apple-watch-se-3-44mm-awse3.html",
       "statusCode": 301
     },
     {
@@ -1611,7 +1623,7 @@
           "value": "awse2"
         }
       ],
-      "destination": "/products/apple-watch-se-2.html",
+      "destination": "/products/apple-watch-se-2-awse2.html",
       "statusCode": 301
     },
     {
@@ -1623,7 +1635,7 @@
           "value": "aws9"
         }
       ],
-      "destination": "/products/apple-watch-series-9.html",
+      "destination": "/products/apple-watch-series-9-aws9.html",
       "statusCode": 301
     },
     {
@@ -1635,7 +1647,7 @@
           "value": "earpods-usbc"
         }
       ],
-      "destination": "/products/apple-earpods-usb-c.html",
+      "destination": "/products/apple-earpods-usb-c-earpods-usbc.html",
       "statusCode": 301
     },
     {
@@ -1647,7 +1659,7 @@
           "value": "earpods-lightning"
         }
       ],
-      "destination": "/products/apple-earpods-lightning.html",
+      "destination": "/products/apple-earpods-lightning-earpods-lightning.html",
       "statusCode": 301
     },
     {
@@ -1659,7 +1671,7 @@
           "value": "magicmouse"
         }
       ],
-      "destination": "/products/apple-magic-mouse-usb-c.html",
+      "destination": "/products/apple-magic-mouse-usb-c-magicmouse.html",
       "statusCode": 301
     },
     {
@@ -1671,7 +1683,7 @@
           "value": "magsafe"
         }
       ],
-      "destination": "/products/apple-magsafe-charger-1m.html",
+      "destination": "/products/apple-magsafe-charger-1m-magsafe.html",
       "statusCode": 301
     },
     {
@@ -1683,7 +1695,7 @@
           "value": "magsafe-duo"
         }
       ],
-      "destination": "/products/apple-magsafe-duo-charger.html",
+      "destination": "/products/apple-magsafe-duo-charger-magsafe-duo.html",
       "statusCode": 301
     },
     {
@@ -1695,7 +1707,7 @@
           "value": "charger30w"
         }
       ],
-      "destination": "/products/apple-30w-usb-c-power-adapter.html",
+      "destination": "/products/apple-30w-usb-c-power-adapter-charger30w.html",
       "statusCode": 301
     },
     {
@@ -1707,7 +1719,7 @@
           "value": "charger70w"
         }
       ],
-      "destination": "/products/apple-70w-usb-c-power-adapter.html",
+      "destination": "/products/apple-70w-usb-c-power-adapter-charger70w.html",
       "statusCode": 301
     },
     {
@@ -1719,7 +1731,7 @@
           "value": "charger140w"
         }
       ],
-      "destination": "/products/apple-140w-usb-c-power-adapter.html",
+      "destination": "/products/apple-140w-usb-c-power-adapter-charger140w.html",
       "statusCode": 301
     },
     {
@@ -1731,7 +1743,7 @@
           "value": "usbc-cable2m"
         }
       ],
-      "destination": "/products/apple-usb-c-cable-2m.html",
+      "destination": "/products/apple-usb-c-cable-2m-usbc-cable2m.html",
       "statusCode": 301
     },
     {
@@ -1743,7 +1755,7 @@
           "value": "lightning-cable"
         }
       ],
-      "destination": "/products/apple-lightning-to-usb-c-cable.html",
+      "destination": "/products/apple-lightning-to-usb-c-cable-lightning-cable.html",
       "statusCode": 301
     },
     {
@@ -1755,7 +1767,7 @@
           "value": "case-ip16pm-clear"
         }
       ],
-      "destination": "/products/apple-clear-case-iphone-16-pro-max.html",
+      "destination": "/products/apple-clear-case-iphone-16-pro-max-case-ip16pm-clear.html",
       "statusCode": 301
     },
     {
@@ -1767,7 +1779,7 @@
           "value": "case-ip16pm-silicone"
         }
       ],
-      "destination": "/products/apple-silicone-case-iphone-16-pro-max.html",
+      "destination": "/products/apple-silicone-case-iphone-16-pro-max-case-ip16pm-silicone.html",
       "statusCode": 301
     },
     {
@@ -1779,7 +1791,7 @@
           "value": "leather-wallet"
         }
       ],
-      "destination": "/products/apple-magsafe-leather-wallet.html",
+      "destination": "/products/apple-magsafe-leather-wallet-leather-wallet.html",
       "statusCode": 301
     },
     {
@@ -1791,7 +1803,7 @@
           "value": "screenguard-ip"
         }
       ],
-      "destination": "/products/iphone-tempered-glass-screen-guard.html",
+      "destination": "/products/iphone-tempered-glass-screen-guard-screenguard-ip.html",
       "statusCode": 301
     },
     {
@@ -1803,7 +1815,7 @@
           "value": "pencil-pro"
         }
       ],
-      "destination": "/products/apple-pencil-pro.html",
+      "destination": "/products/apple-pencil-pro-pencil-pro.html",
       "statusCode": 301
     },
     {
@@ -1815,7 +1827,7 @@
           "value": "pencil-usbc"
         }
       ],
-      "destination": "/products/apple-pencil-usb-c.html",
+      "destination": "/products/apple-pencil-usb-c-pencil-usbc.html",
       "statusCode": 301
     },
     {
@@ -1827,7 +1839,7 @@
           "value": "magic-kb-ipad"
         }
       ],
-      "destination": "/products/magic-keyboard-for-ipad-pro-13.html",
+      "destination": "/products/magic-keyboard-for-ipad-pro-13-magic-kb-ipad.html",
       "statusCode": 301
     },
     {
@@ -1839,7 +1851,7 @@
           "value": "smart-folio"
         }
       ],
-      "destination": "/products/apple-smart-folio-ipad-pro-13.html",
+      "destination": "/products/apple-smart-folio-ipad-pro-13-smart-folio.html",
       "statusCode": 301
     },
     {

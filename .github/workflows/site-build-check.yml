@@ -38,7 +38,9 @@ jobs:
           const repairFiles = fs.readdirSync('repair-details').filter(f => f.endsWith('.html'));
           const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
           const config = JSON.parse(fs.readFileSync('vercel.json', 'utf8'));
-          if (productFiles.length !== 124) throw new Error('Expected 124 static product pages, got ' + productFiles.length);
+          if (productFiles.length !== 124 + products.length) throw new Error('Expected 124 model overview plus ' + products.length + ' individual SKU pages, got ' + productFiles.length);
+          const individualProductPages = products.filter(p => p.seoUrl);
+          if (individualProductPages.length !== products.length) throw new Error('Every catalogue product must have an individual SEO URL');
           if (repairFiles.length !== Object.keys(repairMap).length) throw new Error('Repair page count does not match repair URL map');
           for (const file of productFiles) {
             const html = fs.readFileSync(path.join('products', file), 'utf8');
@@ -54,6 +56,21 @@ jobs:
             if (!productGraph.some(node => node['@id'] === 'https://appleuganda.store/#business')) throw new Error(file + ': missing shared business entity');
             if (!productGraph.some(node => node['@type'] === 'Product' || node['@type'] === 'ProductGroup')) throw new Error(file + ': missing Product/ProductGroup structured data');
             if (/inventoryLevel/.test(schemas[0])) throw new Error(file + ': must not publish unverified stock counts');
+            // Product variant URLs must resolve to the clean static page, never
+            // to parameterised duplicate URLs.
+            for (const node of productGraph) {
+              const variants = node['@type'] === 'ProductGroup' ? (node.hasVariant || []) : [node];
+              for (const product of variants) {
+                if (product.url && new URL(product.url).search) throw new Error(file + ': Product variant URL contains query parameters');
+                const offers = Array.isArray(product.offers) ? product.offers : (product.offers ? [product.offers] : []);
+                for (const offer of offers) if (offer.url && new URL(offer.url).search) throw new Error(file + ': Offer URL contains query parameters');
+              }
+              if (node['@type'] === 'ProductGroup' && (node.variesBy || []).includes('https://schema.org/size')) {
+                if (!(node.hasVariant || []).length || node.hasVariant.some(v => typeof v.size !== 'string' || !v.size.trim())) {
+                  throw new Error(file + ': ProductGroup declares size variation but a variant has no size');
+                }
+              }
+            }
             if (!/<meta name="description" content=".{40,}"/.test(html)) throw new Error(file + ': missing useful product meta description');
             if (html.includes('Loading product details')) throw new Error(file + ': generic loading content was not replaced');
             if (!sitemap.includes('/products/' + file)) throw new Error(file + ': not listed in sitemap');
@@ -76,8 +93,8 @@ jobs:
           }
           const productRedirects = config.redirects.filter(r => r.source === '/item.html');
           const repairRedirects = config.redirects.filter(r => r.source === '/repair-detail.html');
-          if (products.some(p => p.id !== 'ip6s' && !p.seoUrl)) throw new Error('A supported product is missing its static URL');
-          if (productRedirects.length !== products.filter(p => p.seoUrl).length) throw new Error('Legacy product redirect count mismatch');
+          if (products.some(p => !p.seoUrl)) throw new Error('A catalogue product is missing its individual static URL');
+          if (productRedirects.length !== products.length) throw new Error('Legacy product redirect count mismatch');
           if (repairRedirects.length === 0 || repairRedirects.length > Object.keys(repairMap).length) throw new Error('Legacy repair redirect count is invalid');
           if (/item\.html\?id=|repair-detail\.html\?model=/.test(sitemap)) throw new Error('Legacy query URLs remain in sitemap');
           const sitemapUrls = sitemap.split('<loc>').slice(1).map(entry => entry.split('</loc>')[0].replace(/&amp;/g, '&'));
@@ -98,13 +115,16 @@ jobs:
             if (!/<link rel="canonical" href="https:\/\/appleuganda\.store\//.test(html)) throw new Error(file + ': missing canonical URL');
             if (!/<meta name="robots" content="index,follow,max-image-preview:large">/.test(html)) throw new Error(file + ': missing indexable directive');
           }
+          const itemDetail = fs.readFileSync('assets/js/item-detail.js', 'utf8');
+          if (!itemDetail.includes("var variesBy=['https://schema.org/itemCondition']")) throw new Error('Runtime ProductGroup must default to real condition variation only');
+          if (!itemDetail.includes("variants.every(function(variant){return typeof variant.size==='string'&&variant.size.trim();})")) throw new Error('Runtime ProductGroup must declare size only when every variant has a real size');
           const analytics = fs.readFileSync('assets/js/app.js', 'utf8');
           for (const eventName of ['view_item','add_to_cart','begin_checkout','whatsapp_click','generate_lead','phone_click']) {
             if (!analytics.includes("'" + eventName + "'")) throw new Error('Missing GA4 event hook: ' + eventName);
           }
           const site = JSON.parse(fs.readFileSync('data/site.json', 'utf8'));
           if (!site.url || site.url !== 'https://appleuganda.store') throw new Error('Unexpected canonical site URL');
-          console.log('Verified ' + productFiles.length + ' product pages, ' + repairFiles.length + ' repair pages, ' + config.redirects.length + ' redirects and GA4 event hooks.');
+          console.log('Verified ' + productFiles.length + ' product pages (' + products.length + ' individual SKUs), ' + repairFiles.length + ' repair pages, ' + config.redirects.length + ' redirects and GA4 event hooks.');
           NODE
       - name: Check patch whitespace
         run: git diff --check
