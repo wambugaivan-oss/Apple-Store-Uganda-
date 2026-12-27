@@ -21,6 +21,7 @@ function render(){
   return '<article class="accessory-card">'+
    '<div class="accessory-card-top"><span class="accessory-category">'+esc(x.category)+'</span><span class="accessory-mark" aria-hidden="true">ACCESSORY</span></div>'+
    '<h2>'+esc(x.name)+'</h2><p>'+esc(x.detail)+'</p>'+
+   (x.seoUrl?'<p><a class="accessory-detail-link" href="'+esc(x.seoUrl)+'">View product details</a></p>':'')+
    '<div class="accessory-card-price"><strong>'+money(x.price)+'</strong><small>Highest credible local listing found</small></div>'+
    '<div class="accessory-card-actions">'+
     '<a class="accessory-buy" href="'+esc(link(x,'buy'))+'" target="_blank" rel="noopener">Buy</a>'+

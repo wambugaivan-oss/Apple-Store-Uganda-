@@ -35,6 +35,9 @@ jobs:
           const repairSource = fs.readFileSync('assets/js/repair-data.js', 'utf8');
           const repairMap = JSON.parse(repairSource.match(/window\.ASU_REPAIR_DETAIL_URLS\s*=\s*(\{[\s\S]*?\});/)[1]);
           const productFiles = fs.readdirSync('products').filter(f => f.endsWith('.html'));
+          const accessoriesSource = fs.readFileSync('assets/js/accessories-data.js', 'utf8');
+          const accessories = JSON.parse(accessoriesSource.match(/window\.ASU_ACCESSORIES\s*=\s*(\{[\s\S]*?\});/)[1]);
+          const accessoryFiles = fs.readdirSync('accessories').filter(f => f.endsWith('.html'));
           const repairFiles = fs.readdirSync('repair-details').filter(f => f.endsWith('.html'));
           const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
           const config = JSON.parse(fs.readFileSync('vercel.json', 'utf8'));
@@ -42,6 +45,16 @@ jobs:
           const individualProductPages = products.filter(p => p.seoUrl);
           if (individualProductPages.length !== products.length) throw new Error('Every catalogue product must have an individual SEO URL');
           if (repairFiles.length !== Object.keys(repairMap).length) throw new Error('Repair page count does not match repair URL map');
+          if (accessoryFiles.length !== accessories.items.length) throw new Error('Expected one individual page for each accessory-directory item');
+          for (const item of accessories.items) {
+            if (!item.seoUrl) throw new Error(item.name + ': missing individual accessory URL');
+            const file = path.basename(item.seoUrl);
+            const html = fs.readFileSync(path.join('accessories', file), 'utf8');
+            if (!/<meta name="robots" content="index,follow,max-image-preview:large">/.test(html)) throw new Error(file + ': accessory page is not indexable');
+            if (!html.includes('<link rel="canonical" href="https://appleuganda.store' + item.seoUrl + '">')) throw new Error(file + ': wrong accessory canonical');
+            if (!/<h1>[^<]+<\/h1>/.test(html)) throw new Error(file + ': missing visible accessory heading');
+            if (!sitemap.includes(item.seoUrl)) throw new Error(file + ': missing from sitemap');
+          }
           for (const file of productFiles) {
             const html = fs.readFileSync(path.join('products', file), 'utf8');
             if (!/<title>[^<]+<\/title>/.test(html)) throw new Error(file + ': missing product title');
@@ -124,7 +137,8 @@ jobs:
           }
           const site = JSON.parse(fs.readFileSync('data/site.json', 'utf8'));
           if (!site.url || site.url !== 'https://appleuganda.store') throw new Error('Unexpected canonical site URL');
-          console.log('Verified ' + productFiles.length + ' product pages (' + products.length + ' individual SKUs), ' + repairFiles.length + ' repair pages, ' + config.redirects.length + ' redirects and GA4 event hooks.');
+          if (!fs.readFileSync('assets/js/accessories.js', 'utf8').includes('View product details')) throw new Error('Accessory directory cards must link to their individual detail pages');
+          console.log('Verified ' + productFiles.length + ' product pages (' + products.length + ' individual SKUs), ' + accessoryFiles.length + ' individual accessory pages, ' + repairFiles.length + ' repair pages, ' + config.redirects.length + ' redirects and GA4 event hooks.');
           NODE
       - name: Check patch whitespace
         run: git diff --check
