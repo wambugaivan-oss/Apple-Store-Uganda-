@@ -38,7 +38,9 @@ jobs:
           const repairFiles = fs.readdirSync('repair-details').filter(f => f.endsWith('.html'));
           const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
           const config = JSON.parse(fs.readFileSync('vercel.json', 'utf8'));
-          if (productFiles.length !== 124) throw new Error('Expected 124 static product pages, got ' + productFiles.length);
+          if (productFiles.length !== 124 + products.length) throw new Error('Expected 124 model overview plus ' + products.length + ' individual SKU pages, got ' + productFiles.length);
+          const individualProductPages = products.filter(p => p.seoUrl);
+          if (individualProductPages.length !== products.length) throw new Error('Every catalogue product must have an individual SEO URL');
           if (repairFiles.length !== Object.keys(repairMap).length) throw new Error('Repair page count does not match repair URL map');
           for (const file of productFiles) {
             const html = fs.readFileSync(path.join('products', file), 'utf8');
@@ -91,8 +93,8 @@ jobs:
           }
           const productRedirects = config.redirects.filter(r => r.source === '/item.html');
           const repairRedirects = config.redirects.filter(r => r.source === '/repair-detail.html');
-          if (products.some(p => p.id !== 'ip6s' && !p.seoUrl)) throw new Error('A supported product is missing its static URL');
-          if (productRedirects.length !== products.filter(p => p.seoUrl).length) throw new Error('Legacy product redirect count mismatch');
+          if (products.some(p => !p.seoUrl)) throw new Error('A catalogue product is missing its individual static URL');
+          if (productRedirects.length !== products.length) throw new Error('Legacy product redirect count mismatch');
           if (repairRedirects.length === 0 || repairRedirects.length > Object.keys(repairMap).length) throw new Error('Legacy repair redirect count is invalid');
           if (/item\.html\?id=|repair-detail\.html\?model=/.test(sitemap)) throw new Error('Legacy query URLs remain in sitemap');
           const sitemapUrls = sitemap.split('<loc>').slice(1).map(entry => entry.split('</loc>')[0].replace(/&amp;/g, '&'));
@@ -122,7 +124,7 @@ jobs:
           }
           const site = JSON.parse(fs.readFileSync('data/site.json', 'utf8'));
           if (!site.url || site.url !== 'https://appleuganda.store') throw new Error('Unexpected canonical site URL');
-          console.log('Verified ' + productFiles.length + ' product pages, ' + repairFiles.length + ' repair pages, ' + config.redirects.length + ' redirects and GA4 event hooks.');
+          console.log('Verified ' + productFiles.length + ' product pages (' + products.length + ' individual SKUs), ' + repairFiles.length + ' repair pages, ' + config.redirects.length + ' redirects and GA4 event hooks.');
           NODE
       - name: Check patch whitespace
         run: git diff --check
