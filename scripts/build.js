@@ -165,11 +165,11 @@ function productText(p) {
   const base = p.description || (p.name + storage + ' product listing from Apple Store Uganda in Kampala, Uganda. Confirm the exact configuration, condition, current availability and final price before purchase.');
   return [base, p.specs, p.tag].filter(Boolean).join(' · ');
 }
-function productVariantUrl(url, item, variant) {
-  const variantUrl = new URL(url);
-  if (item.storage) variantUrl.searchParams.set('storage', item.storage);
-  if (variant.condition) variantUrl.searchParams.set('condition', variant.condition);
-  return variantUrl.toString();
+function productVariantUrl(url) {
+  // Every configuration is described on the same clean product page. Do not
+  // publish parameterised variant URLs in Product/Offer markup: they create
+  // crawlable duplicate URLs with no independent HTML landing page.
+  return url;
 }
 function productOffer(p, v, url) {
   if (v.price_confirmed !== true || !C.validPrice(v.price)) return null;
@@ -273,7 +273,7 @@ function renderProductPage(page) {
     // Only include variants with an owner-confirmed selling price. Guide prices
     // remain visible on the page but must not create invalid Product rich results.
     const hasVariant = page.products.flatMap((item) => item.variants.flatMap((v) => {
-      const variantUrl = productVariantUrl(url, item, v);
+      const variantUrl = productVariantUrl(url);
       const offer = productOffer(item, v, variantUrl);
       if (!offer) return [];
       const conditionName = C.CONDITION_LABEL[v.condition] || v.condition;
@@ -289,7 +289,7 @@ function renderProductPage(page) {
     if (hasVariant.length) {
       productNode = { '@type': 'ProductGroup', '@id': url + '#product-group', url, name: page.name,
         description, productGroupID: slugify(page.name), brand: { '@type': 'Brand', name: 'Apple' },
-        variesBy: hasVariant.some((variant) => variant.size) ? ['https://schema.org/size'] : undefined, hasVariant };
+        variesBy: hasVariant.every((variant) => typeof variant.size === 'string' && variant.size.trim()) ? ['https://schema.org/size'] : undefined, hasVariant };
       if (image) productNode.image = [image.startsWith('/') ? site.url + image : image];
     }
   } else {
