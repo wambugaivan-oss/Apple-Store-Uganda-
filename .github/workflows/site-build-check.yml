@@ -36,7 +36,7 @@ jobs:
           const repairMap = JSON.parse(repairSource.match(/window\.ASU_REPAIR_DETAIL_URLS\s*=\s*(\{[\s\S]*?\});/)[1]);
           const productFiles = fs.readdirSync('products').filter(f => f.endsWith('.html'));
           const accessoriesSource = fs.readFileSync('assets/js/accessories-data.js', 'utf8');
-          const accessories = JSON.parse(accessoriesSource.match(/window\\.ASU_ACCESSORIES\\s*=\\s*(\\{[\\s\\S]*?\\});/)[1]);
+          const accessories = JSON.parse(accessoriesSource.match(/window\.ASU_ACCESSORIES\s*=\s*(\{[\s\S]*?\});/)[1]);
           const accessoryFiles = fs.readdirSync('accessories').filter(f => f.endsWith('.html'));
           const repairFiles = fs.readdirSync('repair-details').filter(f => f.endsWith('.html'));
           const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
@@ -52,7 +52,7 @@ jobs:
             const html = fs.readFileSync(path.join('accessories', file), 'utf8');
             if (!/<meta name="robots" content="index,follow,max-image-preview:large">/.test(html)) throw new Error(file + ': accessory page is not indexable');
             if (!html.includes('<link rel="canonical" href="https://appleuganda.store' + item.seoUrl + '">')) throw new Error(file + ': wrong accessory canonical');
-            if (!/<h1>[^<]+<\\/h1>/.test(html)) throw new Error(file + ': missing visible accessory heading');
+            if (!/<h1>[^<]+<\/h1>/.test(html)) throw new Error(file + ': missing visible accessory heading');
             if (!sitemap.includes(item.seoUrl)) throw new Error(file + ': missing from sitemap');
           }
           for (const file of productFiles) {
