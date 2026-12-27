@@ -84,7 +84,6 @@ const skuProductPages = products.map((p) => {
   p.seoUrl = page.path;
   return page;
 });
-}
 
 /* ───── Browser data files ───── */
 const clientConfig = {
